@@ -51,7 +51,8 @@ order = "".join(f'<div class="step {c}"><i>{e(n)}</i><span><b>{e(t)}</b><small>{
 # compare data: skills of this pack that sit in a comparison group
 _cmp = json.loads(rd("compare.json"))["groups"]
 PACKS = {"pstack": ("pstack", "assets/logos/poteto.png", "../pstack/"), "mattpocock": ("Matt Pocock", "assets/logos/mattpocock.png", "../mattpocock/"),
-         "impeccable": ("Impeccable", "assets/logos/impeccable.png", "../impeccable/"), "superpowers": ("Superpowers", "assets/logos/obra.png", None)}
+         "impeccable": ("Impeccable", "assets/logos/impeccable.png", "../impeccable/"), "addyosmani": ("Addy Osmani", "assets/logos/addyosmani.png", "../addyosmani/"),
+         "superpowers": ("Superpowers", "assets/logos/obra.png", None)}
 _by = {}
 for g in _cmp:
     for mem in g["members"]:

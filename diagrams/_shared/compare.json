@@ -19,6 +19,14 @@
      "url": "https://github.com/obra/superpowers/blob/bb92a77741419a4ab5f06e711a283343f1ada0c3/skills/brainstorming/SKILL.md",
      "onMap": false,
      "strict": 3
+    },
+    {
+     "pack": "addyosmani",
+     "skill": "interview-me",
+     "name": "interview-me",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/interview-me/SKILL.md",
+     "onMap": true,
+     "strict": 3
     }
    ],
    "rows": [
@@ -26,94 +34,111 @@
      "aspect": "When",
      "values": {
       "mattpocock": "Poke holes in ==any== plan",
-      "superpowers": "Before ==anything new== gets built"
+      "superpowers": "Before ==anything new== gets built",
+      "addyosmani": "Your ask leaves out ==who or why=="
      },
      "details": {
       "mattpocock": "Use it when you already have a plan or idea and want it questioned hard. E.g. you say 'I want a billing page' and it quizzes you on every choice inside that.",
-      "superpowers": "Its rules say to use it before building anything new or changing how something works. E.g. 'add a dark mode switch' starts it, but a fully clear ask like 'make the icon cornflower blue' just gets done."
+      "superpowers": "Its rules say to use it before building anything new or changing how something works. E.g. 'add a dark mode switch' starts it, but a fully clear ask like 'make the icon cornflower blue' just gets done.",
+      "addyosmani": "Use it when a request misses who it is for, why, what success looks like, or the main limit. It also answers to 'grill me'. E.g. 'build me a dashboard' is a reason to start it, while 'fix this typo' is not."
      }
     },
     {
      "aspect": "Strict",
      "values": {
       "mattpocock": "Waits for your ==OK==",
-      "superpowers": "==Locked== until you approve"
+      "superpowers": "==Locked== until you approve",
+      "addyosmani": "Only an ==explicit yes== passes"
      },
      "details": {
       "mattpocock": "It does nothing until you both agree you see the plan the same way. That one rule is all; there is no formal checkpoint. E.g. even after a great round 3, it waits for you to say 'yes, we agree'.",
-      "superpowers": "Nothing gets built until you approve the written description: no code, no installs, not even a project folder. Reading and looking around are fine. E.g. it will not create the project folder until you say the design doc is good."
+      "superpowers": "Nothing gets built until you approve the written description: no code, no installs, not even a project folder. Reading and looking around are fine. E.g. it will not create the project folder until you say the design doc is good.",
+      "addyosmani": "'Sounds good', 'sure, let's go' or 'whatever you think' do not count, so it asks again. After your yes it starts no work in that same turn. E.g. you say 'sounds good' and it asks if there is anything you would refine."
      }
     },
     {
      "aspect": "Steps",
      "values": {
       "mattpocock": "Ask a ==batch==, repeat",
-      "superpowers": "Ask, ==retell==, pick size"
+      "superpowers": "Ask, ==retell==, pick size",
+      "addyosmani": "Guess, ==score==, ask, restate"
      },
      "details": {
       "mattpocock": "Each round it asks every question it can ask right now, waits for your answers, then asks the next batch. E.g. your answer 'use Stripe' opens new questions for round 2, like 'monthly or yearly plans?'",
-      "superpowers": "It asks open questions, then retells each part back to you in about 200-300 words, and repeats. At the end it picks how big the job is and writes it up. E.g. after a few answers it sums up who the app is for and asks 'what did I get wrong?'"
+      "superpowers": "It asks open questions, then retells each part back to you in about 200-300 words, and repeats. At the end it picks how big the job is and writes it up. E.g. after a few answers it sums up who the app is for and asks 'what did I get wrong?'",
+      "addyosmani": "It states its guess of what you want with a confidence number, asks until it can predict your next three reactions, then restates the goal for you to confirm. E.g. 'You want a view for the daily standup. Confidence: 30%.'"
      }
     },
     {
      "aspect": "Asks you?",
      "values": {
       "mattpocock": "==Many== questions at once",
-      "superpowers": "==One== question at a time"
+      "superpowers": "==One== question at a time",
+      "addyosmani": "One question, ==with a guess=="
      },
      "details": {
       "mattpocock": "You get a numbered batch of questions in one message, each with its suggested answer. E.g. Q1 to Q5 arrive together, and you reply 'yes, yes, no, yes, yes'.",
-      "superpowers": "Every message ends with one open, plain question and no list of choices. E.g. 'What is the moment you wish this existed?'"
+      "superpowers": "Every message ends with one open, plain question and no list of choices. E.g. 'What is the moment you wish this existed?'",
+      "addyosmani": "Each message holds one question plus its guessed answer and the reason for it, then it waits. Three or more questions at once is listed as a warning sign. E.g. 'Who reads this? My guess: your team, at standup.'"
      }
     },
     {
      "aspect": "Output",
      "values": {
       "mattpocock": "Agreement in chat, ==no file==",
-      "superpowers": "A written ==design doc=="
+      "superpowers": "A written ==design doc==",
+      "addyosmani": "A confirmed ==statement of intent=="
      },
      "details": {
       "mattpocock": "It saves nothing; what you get is the answers you both agreed on in the chat. E.g. you leave with 'yes, use Stripe, no free plan' but no document.",
-      "superpowers": "For a project it writes a design doc and saves it in the project. E.g. a file listing the goals, what is out of scope, the limits, and what you decided."
+      "superpowers": "For a project it writes a design doc and saves it in the project. E.g. a file listing the goals, what is out of scope, the limits, and what you decided.",
+      "addyosmani": "You get six short lines: outcome, user, why now, success, limit and out of scope. It offers to save them to a file and saves only if you say yes. E.g. 'Out of scope: a dashboard for managers.'"
      }
     },
     {
      "aspect": "Calls",
      "values": {
       "mattpocock": "Helpers ==look up== facts",
-      "superpowers": "A helper ==checks the doc=="
+      "superpowers": "A helper ==checks the doc==",
+      "addyosmani": "==None==, only offers next steps"
      },
      "details": {
       "mattpocock": "When a question needs a fact from your files or tools, it sends a helper AI to look it up instead of asking you. E.g. 'which database library do we use?' gets looked up, not asked.",
-      "superpowers": "A fresh helper AI reads the finished doc as a stranger who must build from it, and lists what it would still have to guess. After you approve, it hands off to the writing-plans skill. E.g. 'Which payment company? A wrong guess changes the plan.'"
+      "superpowers": "A fresh helper AI reads the finished doc as a stranger who must build from it, and lists what it would still have to guess. After you approve, it hands off to the writing-plans skill. E.g. 'Which payment company? A wrong guess changes the plan.'",
+      "addyosmani": "Its steps run no other skill or helper AI. At the end it offers next steps, such as writing a spec, and you choose. Brainstorming options is a separate skill, idea-refine. E.g. after your yes it names those paths and stops."
      }
     },
     {
      "aspect": "Best size",
      "values": {
       "mattpocock": "Any size, ==quick==",
-      "superpowers": "Sizes the ==job== first"
+      "superpowers": "Sizes the ==job== first",
+      "addyosmani": "Unclear asks, ==live user only=="
      },
      "details": {
       "mattpocock": "It works for one small choice or a whole product, because it is just rounds of questions. E.g. you can check one small choice, like a button label, in a single round.",
-      "superpowers": "It sorts the work: a quick task it just does, a small change is agreed in chat, a project gets a written doc. E.g. 'make the icon blue' skips the questions; a new app gets a design doc."
+      "superpowers": "It sorts the work: a quick task it just does, a small change is agreed in chat, a project gets a written doc. E.g. 'make the icon blue' skips the questions; a new app gets a design doc.",
+      "addyosmani": "It needs a person who can answer, so it is not for CI, scheduled runs or unattended loops. Skip it for clear asks and mechanical edits. E.g. in a nightly job, a vague ask is flagged as a blocker instead of guessed."
      }
     },
     {
      "aspect": "Edge",
      "values": {
       "mattpocock": "==Suggested answer== on each",
-      "superpowers": "==Mockups== and throwaway builds"
+      "superpowers": "==Mockups== and throwaway builds",
+      "addyosmani": "==Challenges== buzzword answers"
      },
      "details": {
       "mattpocock": "Every question comes with its own suggested answer, worded so a plain 'yes' accepts it. E.g. 'Use Postgres? Suggested: yes, you already run it.'",
-      "superpowers": "It can open a browser tab with picture mockups, and offer a quick throwaway build to try an idea. E.g. three page layouts side by side before you pick one."
+      "superpowers": "It can open a browser tab with picture mockups, and offer a quick throwaway build to try an idea. E.g. three page layouts side by side before you pick one.",
+      "addyosmani": "When answers sound like best practice, such as 'scalable' or 'the standard way', it asks what you would want if you did not have to justify it. E.g. you say 'make it modern' and it probes what you really mean."
      }
     }
    ],
    "pick": {
     "mattpocock": "Fast question rounds",
-    "superpowers": "Written design first"
+    "superpowers": "Written design first",
+    "addyosmani": "Unsure what you want"
    },
    "sources": [
     {
@@ -127,6 +152,10 @@
     {
      "label": "mattpocock grill-with-docs",
      "url": "https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/engineering/grill-with-docs/SKILL.md"
+    },
+    {
+     "label": "Addy Osmani interview-me",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/interview-me/SKILL.md"
     }
    ],
    "best": {
@@ -157,6 +186,11 @@
       "case": "Hurry, many decisions",
       "winner": "mattpocock",
       "why": "Asks every ready question each round"
+     },
+     {
+      "case": "You say what sounds right",
+      "winner": "addyosmani",
+      "why": "Asks what you want, not what sounds good"
      }
     ]
    },
@@ -171,7 +205,182 @@
     "throwaway builds": "Quick rough versions made only to learn, then thrown away. Like a cardboard model of a chair before you build the real one.",
     "writing-plans": "The superpowers skill that turns an approved design doc into a step-by-step build plan. It is the next step after this one.",
     "Stripe": "A popular service apps use to take online payments. Like a card machine for websites.",
-    "Postgres": "A popular database, the place an app stores its data. Like a very organized filing cabinet."
+    "Postgres": "A popular database, the place an app stores its data. Like a very organized filing cabinet.",
+    "confidence number": "The AI's own score, 0 to 100%, of how well it knows what you want. Like a friend saying 'I am only 30% sure'.",
+    "statement of intent": "A few lines saying what you want, for whom and why, that you confirm. Like a waiter reading your order back.",
+    "idea-refine": "A separate skill in this pack that turns a rough idea into options and then narrows them. Like sketching several routes before choosing one.",
+    "CI": "An automated system that builds and tests code with no person watching. Like a night-shift machine."
+   }
+  },
+  {
+   "id": "write-the-spec",
+   "topic": "Write down what to build",
+   "members": [
+    {
+     "pack": "mattpocock",
+     "skill": "to-spec",
+     "name": "to-spec",
+     "url": "https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/engineering/to-spec/SKILL.md",
+     "onMap": true,
+     "strict": 2
+    },
+    {
+     "pack": "addyosmani",
+     "skill": "spec-driven-development",
+     "name": "spec-driven-development",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/spec-driven-development/SKILL.md",
+     "onMap": true,
+     "strict": 3
+    }
+   ],
+   "rows": [
+    {
+     "aspect": "When",
+     "values": {
+      "mattpocock": "After you ==talked it through==",
+      "addyosmani": "New or changed work, ==before code=="
+     },
+     "details": {
+      "mattpocock": "You type /to-spec once the idea has been discussed and you want it written up. The agent does not start it on its own. E.g. after a long chat about a billing page, you type it to keep the decisions.",
+      "addyosmani": "Use it for a new project, a vague feature or a follow-up change to a shipped spec. It is not for typo or one-line fixes. E.g. 'let users export reports' gets questions first, then a spec."
+     }
+    },
+    {
+     "aspect": "Strict",
+     "values": {
+      "mattpocock": "==One check== on test points",
+      "addyosmani": "==Stops== until you approve"
+     },
+     "details": {
+      "mattpocock": "It must not interview you, and it checks with you where the feature will be tested. It has no step where you approve the finished spec before it is posted. E.g. you confirm the test points, then it writes and publishes.",
+      "addyosmani": "After saving the spec it asks you to approve or change it, and ends its turn. Planning and code wait until you approve in a later message. E.g. it does not write the task list in the same reply as the spec."
+     }
+    },
+    {
+     "aspect": "Steps",
+     "values": {
+      "mattpocock": "Read code, ==seams==, write, post",
+      "addyosmani": "==Ask==, list guesses, write, stop"
+     },
+     "details": {
+      "mattpocock": "It reads the code if it has not yet, picks test seams (as few as it can), checks them with you, then fills a set template and publishes it. E.g. it proposes testing a whole checkout at one point.",
+      "addyosmani": "It asks until the needs are concrete, lists its assumptions, writes the spec and stops for your OK. Plan, tasks and build are later phases of the same skill. E.g. 'I assume this is a web app. Correct?'"
+     }
+    },
+    {
+     "aspect": "Asks you?",
+     "values": {
+      "mattpocock": "==No interview==, uses the chat",
+      "addyosmani": "==Questions== until it is clear"
+     },
+     "details": {
+      "mattpocock": "It writes from what was already said and the code it has read, without questioning you about the need. The question left is whether the test seams match what you expect. E.g. it does not ask again who the users are.",
+      "addyosmani": "It asks clarifying questions and does not silently fill gaps. The /spec command names four topics: goal and users, features and done checks, tech choices, and limits. E.g. 'Who will use the export, and what counts as done?'"
+     }
+    },
+    {
+     "aspect": "Output",
+     "values": {
+      "mattpocock": "Spec ==posted== to your tracker",
+      "addyosmani": "A spec ==file== in your project"
+     },
+     "details": {
+      "mattpocock": "The spec goes to your issue tracker, marked ready-for-agent. It leaves out file paths and most code. E.g. you split it with /to-tickets, then remove that label, because unattended agents may try to build the whole spec at once.",
+      "addyosmani": "It covers goal, commands, folder layout, code style, testing and boundaries; the /spec command names it SPEC.md. Projects with another spec tool keep that format. E.g. 'Never: commit secrets' sits under boundaries."
+     }
+    },
+    {
+     "aspect": "Calls",
+     "values": {
+      "mattpocock": "==No== skills, needs setup first",
+      "addyosmani": "Later phases ==use other skills=="
+     },
+     "details": {
+      "mattpocock": "It runs no other skill. If no tracker is set up, it tells you to run /setup-matt-pocock-skills. The tracker can be GitHub or plain files in your project. E.g. a solo project keeps its specs as text files, with no GitHub issues.",
+      "addyosmani": "Writing the spec runs no other skill. Later phases follow planning-and-task-breakdown, then incremental-implementation, test-driven-development and context-engineering. E.g. once you approve, planning rules shape the tasks."
+     }
+    },
+    {
+     "aspect": "Best size",
+     "values": {
+      "mattpocock": "Builds longer than ==one session==",
+      "addyosmani": "Work over ==30 minutes== to build"
+     },
+     "details": {
+      "mattpocock": "The pack's guide sends you here when a build will take more than one AI session; a smaller one goes straight to building. E.g. a new accounts area gets a spec, while a one-sitting change skips it.",
+      "addyosmani": "It lists multi-file changes, design decisions and work over 30 minutes. A request with separately testable parts gets one spec per part, after you approve a capability map. E.g. 'accounts plus billing' becomes two specs."
+     }
+    },
+    {
+     "aspect": "Edge",
+     "values": {
+      "mattpocock": "Very long ==user story== list",
+      "addyosmani": "==Delta specs== for later changes"
+     },
+     "details": {
+      "mattpocock": "It asks for an extremely thorough numbered list of user stories, each saying who wants what and why, to cover the whole feature. E.g. 'As a shopper, I want to save my cart, so that I can finish later.'",
+      "addyosmani": "Once a spec has shipped, a change gets its own small spec. After that change ships, the main spec is updated to match. Ideas cut from a version are listed as deferred. E.g. a database move gets SPEC-postgres-migration.md."
+     }
+    }
+   ],
+   "pick": {
+    "mattpocock": "Record a finished discussion",
+    "addyosmani": "Questions and approval first"
+   },
+   "sources": [
+    {
+     "label": "mattpocock to-spec",
+     "url": "https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/engineering/to-spec/SKILL.md"
+    },
+    {
+     "label": "Addy Osmani spec-driven-development",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/spec-driven-development/SKILL.md"
+    },
+    {
+     "label": "Addy Osmani /spec command",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/.claude/commands/spec.md"
+    }
+   ],
+   "best": {
+    "overall": "addyosmani",
+    "why": "Works from a vague idea; you approve the spec",
+    "cases": [
+     {
+      "case": "Long chat needs writing down",
+      "winner": "mattpocock",
+      "why": "Writes up the chat, no new interview"
+     },
+     {
+      "case": "Only a one-line idea so far",
+      "winner": "addyosmani",
+      "why": "Asks until the needs are concrete"
+     },
+     {
+      "case": "Team works from a tracker",
+      "winner": "mattpocock",
+      "why": "Posts the spec to your issue tracker"
+     },
+     {
+      "case": "Sign-off needed before code",
+      "winner": "addyosmani",
+      "why": "Stops until you approve the spec"
+     },
+     {
+      "case": "Another agent will build it",
+      "winner": "addyosmani",
+      "why": "Lists commands, limits and done checks"
+     }
+    ]
+   },
+   "glossary": {
+    "spec": "A written description of what to build. Like a recipe card before you cook.",
+    "seams": "Spots where a test can reach in and check behaviour without changing the code there. Like the test port on a machine.",
+    "tracker": "The place tickets live, like GitHub Issues. Like a shared to-do board on the wall.",
+    "ready-for-agent": "A label that says an AI agent can pick this up with no further sorting. Like a tray marked 'ready to go'.",
+    "user story": "One sentence saying who wants what, and why. Like 'as a diner, I want a menu so that I can choose'.",
+    "capability map": "A small table of the separate parts, which depends on which, and the build order. Like a floor plan of rooms.",
+    "boundaries": "Rules for what the agent may always do, must ask about first, and must never do. Like house rules for a guest.",
+    "Delta specs": "Short specs that describe only what changes from the earlier one. Like a list of edits instead of a reprinted book."
    }
   },
   {
@@ -201,6 +410,14 @@
      "url": "https://github.com/obra/superpowers/blob/bb92a77741419a4ab5f06e711a283343f1ada0c3/skills/writing-plans/SKILL.md",
      "onMap": false,
      "strict": 3
+    },
+    {
+     "pack": "addyosmani",
+     "skill": "planning-and-task-breakdown",
+     "name": "planning-and-task-breakdown",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/planning-and-task-breakdown/SKILL.md",
+     "onMap": true,
+     "strict": 2
     }
    ],
    "rows": [
@@ -209,12 +426,14 @@
      "values": {
       "pstack": "==Huge== job, no skill fits",
       "mattpocock": "Plan into ==tickets==",
-      "superpowers": "Spec into ==exact steps=="
+      "superpowers": "Spec into ==exact steps==",
+      "addyosmani": "Spec into ==tasks with checks=="
      },
      "details": {
       "pstack": "Use it for a big move or a many-part change when no narrower skill covers it. E.g. moving a whole app to a new database over several days.",
       "mattpocock": "Use it when you already have a spec, or a chat about the work, and want it cut into tickets. E.g. a 'user accounts' spec becomes 6 tickets, each saying which ones must finish first.",
-      "superpowers": "Use it when you have a spec and need an exact task list before touching code. E.g. 'add a download button' becomes 5 tasks, each with its own test and commit step."
+      "superpowers": "Use it when you have a spec and need an exact task list before touching code. E.g. 'add a download button' becomes 5 tasks, each with its own test and commit step.",
+      "addyosmani": "Use it when you have a spec or clear needs, a task feels too big to start, or work must be split up. It is not for a one-file change with obvious scope. E.g. an accounts feature becomes a register task and a log-in task."
      }
     },
     {
@@ -222,12 +441,14 @@
      "values": {
       "pstack": "Care ==grows with risk==",
       "mattpocock": "You ==approve== tickets first",
-      "superpowers": "Every step ==exact==, checkable"
+      "superpowers": "Every step ==exact==, checkable",
+      "addyosmani": "==Read-only==, then you approve"
      },
      "details": {
       "pstack": "It picks how many checks and records to use based on how risky the work is, and leans toward more. E.g. deleting a database table gets more checks than fixing a typo.",
       "mattpocock": "It will not post the tickets until you approve the breakdown. E.g. you say 'merge tickets 3 and 4' and it redoes the list before posting.",
-      "superpowers": "Each step must leave the builder only one sensible thing to write. E.g. 'Run the test file, expect it to FAIL with function not defined.'"
+      "superpowers": "Each step must leave the builder only one sensible thing to write. E.g. 'Run the test file, expect it to FAIL with function not defined.'",
+      "addyosmani": "It writes no code while planning, and its final checklist asks that you have reviewed and approved the plan before building starts. E.g. a task saying 'implement the feature' with no pass conditions is a red flag."
      }
     },
     {
@@ -235,12 +456,14 @@
      "values": {
       "pstack": "Frame, plan, ==loop==, log, check",
       "mattpocock": "Read, slice, ==quiz you==, post",
-      "superpowers": "File map, ==tasks==, self-check"
+      "superpowers": "File map, ==tasks==, self-check",
+      "addyosmani": "Read, map ==dependencies==, slice"
      },
      "details": {
       "pstack": "Five phases: define done, design the steps, run each step as an experiment, write down decisions, then check the whole thing. E.g. one step: guess 'saving in groups is faster', make the smallest change, measure, keep it or undo it.",
       "mattpocock": "It reads the code, drafts thin end-to-end slices, quizzes you on size and order, then posts them. E.g. it asks 'are these too big or too small?' before posting.",
-      "superpowers": "It first lists which files will change, then writes small tasks, then checks the plan against the spec itself. E.g. it catches a function called one name in task 3 and another name in task 7."
+      "superpowers": "It first lists which files will change, then writes small tasks, then checks the plan against the spec itself. E.g. it catches a function called one name in task 3 and another name in task 7.",
+      "addyosmani": "It reads the spec and code, maps what depends on what, cuts vertical slices, writes each task, then orders them with a checkpoint every 2 to 3 tasks. E.g. the database table comes before the screen that needs its data."
      }
     },
     {
@@ -248,12 +471,14 @@
      "values": {
       "pstack": "One ==check-in== on long runs",
       "mattpocock": "==Quizzes== you until approved",
-      "superpowers": "==Review==, then pick builder"
+      "superpowers": "==Review==, then pick builder",
+      "addyosmani": "Review; ==stops== on old tasks"
      },
      "details": {
       "pstack": "Before a run of many hours it shows you the plan and the trade-offs once, then keeps going. E.g. 'here is how careful I will be and the phase list, go?'",
       "mattpocock": "It keeps asking about size, order, and merge-or-split until you approve. E.g. 'Does ticket 2 really have to wait for ticket 1?'",
-      "superpowers": "After saving, it asks you to review the plan and pick how it gets built: a fresh helper AI per task, or itself in this chat. E.g. it recommends one with a one-sentence reason."
+      "superpowers": "After saving, it asks you to review the plan and pick how it gets built: a fresh helper AI per task, or itself in this chat. E.g. it recommends one with a one-sentence reason.",
+      "addyosmani": "You approve the plan first, and its checkpoints ask for your review again during the build. If another job's plan still has unchecked tasks, it stops and asks before writing. E.g. it will not replace a half-built export plan on its own."
      }
     },
     {
@@ -261,12 +486,14 @@
      "values": {
       "pstack": "Plan + ==decision log==",
       "mattpocock": "==Tickets== with wait-for links",
-      "superpowers": "A ==plan file== of steps"
+      "superpowers": "A ==plan file== of steps",
+      "addyosmani": "Plan file + ==task checklist=="
      },
      "details": {
       "pstack": "You get the step list plus a written trail of choices a person can check later. E.g. one log line per step, saved with the code so the reviewer can read it.",
       "mattpocock": "One ticket per slice, each naming the tickets it must wait for. E.g. ticket 03 'login screen' says 'Blocked by: 01, 02'.",
-      "superpowers": "A text file in the project with exact file paths, function names, and test steps. E.g. 'Task 2: create src/export.py, test it in tests/test_export.py'."
+      "superpowers": "A text file in the project with exact file paths, function names, and test steps. E.g. 'Task 2: create src/export.py, test it in tests/test_export.py'.",
+      "addyosmani": "It saves tasks/plan.md plus a checklist in tasks/todo.md, or one item per task in a tracker your project names. Each task says how to know it is done. E.g. 'Task 2: log in', with its checks and the files likely touched."
      }
     },
     {
@@ -274,12 +501,14 @@
      "values": {
       "pstack": "Design and ==log== skills",
       "mattpocock": "Posts to ==your tracker==",
-      "superpowers": "Names the ==builder skill=="
+      "superpowers": "Names the ==builder skill==",
+      "addyosmani": "==No== other skills"
      },
      "details": {
       "pstack": "It runs the architect skill on choices that are hard to undo, and the show-me-your-work skill to keep the log. E.g. the log gets saved with the code so a reviewer can read it.",
       "mattpocock": "It posts to whatever ticket list was set up: plain files in the project, or a real board like GitHub Issues. E.g. on GitHub it uses real 'blocked by' links.",
-      "superpowers": "The top of the plan tells the builder to use one of two build skills: a fresh helper AI per task, or one session doing every task. E.g. it marks the fresh-helper one as recommended."
+      "superpowers": "The top of the plan tells the builder to use one of two build skills: a fresh helper AI per task, or one session doing every task. E.g. it marks the fresh-helper one as recommended.",
+      "addyosmani": "Planning runs no other skill and no helper AI. The pack's plan command simply loads this skill, and the pack's build command expects its task list. E.g. you ask for a plan and only this skill does the work."
      }
     },
     {
@@ -287,12 +516,14 @@
      "values": {
       "pstack": "==Big move==, many hours",
       "mattpocock": "==Feature==, many small tickets",
-      "superpowers": "One ==part== at a time"
+      "superpowers": "One ==part== at a time",
+      "addyosmani": "==Multi-file== work, small tasks"
      },
      "details": {
       "pstack": "Built for big jobs you start, walk away from, and check later. E.g. start it, go to lunch, come back to a trail you can read.",
       "mattpocock": "Each ticket fits in one fresh AI chat, so several AIs can grab tickets that are ready. E.g. tickets 1 and 2 start now, ticket 3 waits for them.",
-      "superpowers": "If the spec covers several separate parts of the app, it tells you to write one plan per part. E.g. login and billing become two plans."
+      "superpowers": "If the spec covers several separate parts of the app, it tells you to write one plan per part. E.g. login and billing become two plans.",
+      "addyosmani": "It is not for an obvious one-file change. Tasks of 1 to 5 files suit it best, bigger ones should be split, and so should work on two separate parts. E.g. an 8-file search feature becomes several smaller tasks."
      }
     },
     {
@@ -300,19 +531,22 @@
      "values": {
       "pstack": "==Scariest unknown== first",
       "mattpocock": "Big renames in ==safe batches==",
-      "superpowers": "Lists ==five risks== to test"
+      "superpowers": "Lists ==five risks== to test",
+      "addyosmani": "==Guards== unfinished plans"
      },
      "details": {
       "pstack": "It does the riskiest unknown part first, and builds the check before the feature. E.g. it records today's numbers before the move, so it can compare after.",
       "mattpocock": "For a rename that touches thousands of spots, it adds the new name, moves code over in batches, then deletes the old name. E.g. renaming a database column becomes add, move-in-batches, and remove tickets.",
-      "superpowers": "It lists five likely problem inputs the spec forgot, and adds a test for each to the right task. E.g. someone uploads an empty file to an import feature."
+      "superpowers": "It lists five likely problem inputs the spec forgot, and adds a test for each to the right task. E.g. someone uploads an empty file to an import feature.",
+      "addyosmani": "It never overwrites a plan that still has unchecked tasks for different work, because another session may be building it. It also puts risky tasks early. E.g. the shaky third-party hookup is tried in the first tasks."
      }
     }
    ],
    "pick": {
     "pstack": "Huge job, review later",
     "mattpocock": "Parallel small tickets",
-    "superpowers": "Exact tasks, fresh engineer"
+    "superpowers": "Exact tasks, fresh engineer",
+    "addyosmani": "Checked task list first"
    },
    "sources": [
     {
@@ -334,6 +568,14 @@
     {
      "label": "mattpocock wayfinder (plans work too big for one session)",
      "url": "https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/engineering/wayfinder/SKILL.md"
+    },
+    {
+     "label": "Addy Osmani planning-and-task-breakdown",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/planning-and-task-breakdown/SKILL.md"
+    },
+    {
+     "label": "Addy Osmani /plan command",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/.claude/commands/plan.md"
     }
    ],
    "best": {
@@ -384,7 +626,10 @@
     "database column": "One named field in a database table. Like the 'email' column in a spreadsheet.",
     "codebase": "All the code for one project. Like every page of one book.",
     "Parallel agents": "Several AI helpers working on different tickets at the same time. Like three cooks each making a different dish.",
-    "fresh engineer": "A builder who has never seen this code or this plan. The plan must spell out everything they cannot guess."
+    "fresh engineer": "A builder who has never seen this code or this plan. The plan must spell out everything they cannot guess.",
+    "dependencies": "What has to exist before something else can be built. Like needing the walls before the roof.",
+    "vertical slices": "Pieces that each work end to end, from screen to saved data. Like full slices of cake with every layer.",
+    "checkpoint": "A planned pause to check that everything so far still works. Like a rest stop where you check the map."
    }
   },
   {
@@ -406,6 +651,14 @@
      "url": "https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/engineering/codebase-design/SKILL.md",
      "onMap": true,
      "strict": 1
+    },
+    {
+     "pack": "addyosmani",
+     "skill": "api-and-interface-design",
+     "name": "api-and-interface-design",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/api-and-interface-design/SKILL.md",
+     "onMap": true,
+     "strict": 2
     }
    ],
    "rows": [
@@ -413,94 +666,111 @@
      "aspect": "When",
      "values": {
       "pstack": "Big change, ==new shape==",
-      "mattpocock": "Unsure where ==parts connect=="
+      "mattpocock": "Unsure where ==parts connect==",
+      "addyosmani": "Design an API or public ==contract=="
      },
      "details": {
       "pstack": "Use it when jumping straight into code could lock in the wrong structure. E.g. adding payments that touch orders, users, and emails.",
-      "mattpocock": "Use it when you design how other code talks to a module, or where one piece plugs into another. E.g. should 'checkout' offer three functions or just one?"
+      "mattpocock": "Use it when you design how other code talks to a module, or where one piece plugs into another. E.g. should 'checkout' offer three functions or just one?",
+      "addyosmani": "Use it for new web endpoints, contracts between modules, a frontend and backend split, or changes to a public interface. It designs interfaces, not a whole architecture. E.g. the endpoints for a task list."
      }
     },
     {
      "aspect": "Strict",
      "values": {
       "pstack": "==Two designs== required",
-      "mattpocock": "==Word list== only, no steps"
+      "mattpocock": "==Word list== only, no steps",
+      "addyosmani": "Firm rules, ==no approval stop=="
      },
      "details": {
       "pstack": "It must come up with at least two truly different designs before picking, even if the first looks fine. E.g. one where parts send each other messages, and one where they call each other directly.",
-      "mattpocock": "It is a set of terms and rules of thumb, not a step-by-step process; you just use them. E.g. you always say 'seam', never 'boundary' or 'service'."
+      "mattpocock": "It is a set of terms and rules of thumb, not a step-by-step process; you just use them. E.g. you always say 'seam', never 'boundary' or 'service'.",
+      "addyosmani": "It sets rules such as one error format everywhere and paginated lists, and ends with a checklist. It has no step where you must approve the design. E.g. a list endpoint without pagination counts as a warning sign."
      }
     },
     {
      "aspect": "Steps",
      "values": {
       "pstack": "Map, sketch, agree, build, ==scrap==",
-      "mattpocock": "Learn words, ==apply== them"
+      "mattpocock": "Learn words, ==apply== them",
+      "addyosmani": "==Contract== first, then check"
      },
      "details": {
       "pstack": "Five phases: map the code it touches, sketch rival designs, optionally get your OK, build to the sketch, and throw the sketch out if it proves wrong. E.g. in the sketch phase, several AI models each draft a design.",
-      "mattpocock": "Read the terms and rules, then shape your code with them. E.g. check a module with the deletion test."
+      "mattpocock": "Read the terms and rules, then shape your code with them. E.g. check a module with the deletion test.",
+      "addyosmani": "It is principles and patterns, not numbered phases: define the contract before the code, keep errors and names consistent, then run the checklist. E.g. you write the type for 'create a task' before building that endpoint."
      }
     },
     {
      "aspect": "Asks you?",
      "values": {
       "pstack": "Only ==if you ask==",
-      "mattpocock": "Shows designs, ==picks one=="
+      "mattpocock": "Shows designs, ==picks one==",
+      "addyosmani": "==No== question round"
      },
      "details": {
       "pstack": "By default it goes straight to building; it stops for your OK only if you ask it to. E.g. you type '/architect with checkpoint'.",
-      "mattpocock": "In its optional design-it-twice mode it shows each design, compares them, and says which it likes best. E.g. 'design 2 is strongest; borrow how design 3 handles errors.'"
+      "mattpocock": "In its optional design-it-twice mode it shows each design, compares them, and says which it likes best. E.g. 'design 2 is strongest; borrow how design 3 handles errors.'",
+      "addyosmani": "The skill has no step that questions you, offers rival designs or waits for sign-off. You bring the need and it shapes the contract around it. E.g. for a task endpoint it goes to the inputs, outputs and errors."
      }
     },
     {
      "aspect": "Output",
      "values": {
       "pstack": "==Outline== of code + reasons",
-      "mattpocock": "No file, ==shared words=="
+      "mattpocock": "No file, ==shared words==",
+      "addyosmani": "==Typed== contract kept with code"
      },
      "details": {
       "pstack": "A file of function names and types with empty bodies, plus a note on why this design won. E.g. 'createOrder(items) returns Order', with the body saying 'not implemented' for now.",
-      "mattpocock": "It gives you a shared set of words, not a file. E.g. everyone on the team means the same thing by 'deep module' and 'adapter'."
+      "mattpocock": "It gives you a shared set of words, not a file. E.g. everyone on the team means the same thing by 'deep module' and 'adapter'.",
+      "addyosmani": "The goal is typed input and output for each endpoint, one error format, and docs or types committed with the code. No separate design report is asked for. E.g. 'createTask' takes a title and returns a saved task."
      }
     },
     {
      "aspect": "Calls",
      "values": {
       "pstack": "Helper skills, ==design race==",
-      "mattpocock": "Helpers draft ==3+ designs=="
+      "mattpocock": "Helpers draft ==3+ designs==",
+      "addyosmani": "==None==, only pointers"
      },
      "details": {
       "pstack": "It uses the skills named how and why to trace the existing code, the arena skill to race designs, and can use interrogate to attack the winner. E.g. arena returns one combined best design.",
-      "mattpocock": "Its optional design-it-twice guide sends out 3 or more helper AIs, each with a different goal. E.g. one keeps the interface tiny, another makes it as flexible as possible."
+      "mattpocock": "Its optional design-it-twice guide sends out 3 or more helper AIs, each with a different goal. E.g. one keeps the interface tiny, another makes it as flexible as possible.",
+      "addyosmani": "It runs no other skill and no helper AI. It points to deprecation-and-migration for removing things later, which is a reference rather than a step. E.g. you follow that pointer when retiring an old endpoint."
      }
     },
     {
      "aspect": "Best size",
      "values": {
       "pstack": "==Big==, crosses many parts",
-      "mattpocock": "==Small== to mid module"
+      "mattpocock": "==Small== to mid module",
+      "addyosmani": "==Interfaces==, not architecture"
      },
      "details": {
       "pstack": "Fits work that spans several modules and could set the pattern for the whole project. E.g. a new layer that every request passes through.",
-      "mattpocock": "Fits one module, a few thin modules to merge, or one plug-in point to decide. E.g. merge three thin pass-along pieces into one module that does real work."
+      "mattpocock": "Fits one module, a few thin modules to merge, or one plug-in point to decide. E.g. merge three thin pass-along pieces into one module that does real work.",
+      "addyosmani": "It fits an API, a module boundary, the inputs of a screen component or a database shape that feeds an API. It does not plan how every layer of a system fits together. E.g. the routes for one comments feature."
      }
     },
     {
      "aspect": "Edge",
      "values": {
       "pstack": "==Scraps== sketch when wrong",
-      "mattpocock": "==Deletion test== for value"
+      "mattpocock": "==Deletion test== for value",
+      "addyosmani": "==Safe retry== rules"
      },
      "details": {
       "pstack": "If the same kind of workaround keeps showing up, it throws the sketch away and redesigns it smaller. E.g. the same ugly hack keeps appearing in unrelated files.",
-      "mattpocock": "Imagine deleting the module: if the code using it would get more complex, it was useful. Only make a plug-in point when two different adapter versions exist. E.g. a real payment adapter for the live app and a fake one for tests."
+      "mattpocock": "Imagine deleting the module: if the code using it would get more complex, it was useful. Only make a plug-in point when two different adapter versions exist. E.g. a real payment adapter for the live app and a fake one for tests.",
+      "addyosmani": "It spells out how to honor an idempotency key: one key per intended action, claimed in one step, and the same key with new data fails loudly. E.g. a retried 'pay' click reuses its key, so the card is charged once."
      }
     }
    ],
    "pick": {
     "pstack": "Rival designs first",
-    "mattpocock": "Shared design vocabulary"
+    "mattpocock": "Shared design vocabulary",
+    "addyosmani": "API contracts, safe retries"
    },
    "sources": [
     {
@@ -518,6 +788,10 @@
     {
      "label": "mattpocock improve-codebase-architecture",
      "url": "https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/engineering/improve-codebase-architecture/SKILL.md"
+    },
+    {
+     "label": "Addy Osmani api-and-interface-design",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/api-and-interface-design/SKILL.md"
     }
    ],
    "best": {
@@ -548,6 +822,11 @@
       "case": "Compare rival interfaces",
       "winner": "mattpocock",
       "why": "3+ helpers each draft a different design"
+     },
+     {
+      "case": "An API others already use",
+      "winner": "addyosmani",
+      "why": "Adds to it without breaking its users"
      }
     ]
    },
@@ -564,7 +843,12 @@
     "types": "Labels that say what kind of data something is, like number or text. They let code check it gets the right thing.",
     "arena": "A pstack skill that has several AI models solve the same task, then combines the best parts. Like a cook-off with one final dish.",
     "interrogate": "A pstack skill that attacks a design to find its weak spots. Like a friend trying hard to break your plan.",
-    "friction": "Code that keeps fighting the design, needing hacks and special cases. Like a drawer that sticks every time you open it."
+    "friction": "Code that keeps fighting the design, needing hacks and special cases. Like a drawer that sticks every time you open it.",
+    "contract": "The promise of what goes in, what comes out and which errors can happen. Like a menu that says what you get for your order.",
+    "API": "The set of requests one program can send another. Like the order window of a kitchen.",
+    "endpoint": "One address in an API that does one job. Like one counter window at a bank.",
+    "paginated": "Sent one page at a time instead of all at once. Like search results split into pages.",
+    "idempotency key": "A ticket number sent with a request, so sending it twice has the effect once. Like a claim ticket at a coat check."
    }
   },
   {
@@ -594,6 +878,14 @@
      "url": "https://github.com/obra/superpowers/blob/bb92a77741419a4ab5f06e711a283343f1ada0c3/skills/test-driven-development/SKILL.md",
      "onMap": false,
      "strict": 3
+    },
+    {
+     "pack": "addyosmani",
+     "skill": "test-driven-development",
+     "name": "test-driven-development",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/test-driven-development/SKILL.md",
+     "onMap": true,
+     "strict": 2
     }
    ],
    "rows": [
@@ -602,12 +894,14 @@
      "values": {
       "pstack": "Bugs with an ==easy== test",
       "mattpocock": "Features or fixes, ==test-first==",
-      "superpowers": "==Every== feature and fix"
+      "superpowers": "==Every== feature and fix",
+      "addyosmani": "Any change to ==behavior=="
      },
      "details": {
       "pstack": "Use it when you ask for test-first, or when a bug is easy to catch with one small test. E.g. a price function returns 0 instead of 5, and a test file for it already exists.",
       "mattpocock": "Use it when you want to build or fix something by writing the test first. E.g. you say 'build the checkout page test-first'.",
-      "superpowers": "It says use it every time: new features, bug fixes, cleanups, any change in behavior. E.g. even a one-line fix starts with a test; only throwaway demos, generated code and config files may skip, and only with your OK."
+      "superpowers": "It says use it every time: new features, bug fixes, cleanups, any change in behavior. E.g. even a one-line fix starts with a test; only throwaway demos, generated code and config files may skip, and only with your OK.",
+      "addyosmani": "Use it for new logic, bug fixes and any change in behavior, but not for config or docs. For web pages it adds a live check in Chrome through DevTools. E.g. a user reports that finished tasks show no completion time."
      }
     },
     {
@@ -615,12 +909,14 @@
      "values": {
       "pstack": "==Soft==, skips bad tests",
       "mattpocock": "==Firm== rules every round",
-      "superpowers": "==No exceptions== at all"
+      "superpowers": "==No exceptions== at all",
+      "addyosmani": "==Firm==, but no delete-code rule"
      },
      "details": {
       "pstack": "If a test would be slow, fragile, or need lots of setup, it skips it and checks the fix another way. E.g. it runs a tiny script that shows the bug is gone.",
       "mattpocock": "The test fails first, then the code; one small piece at a time; tests only at spots you agreed on. E.g. it will not test a spot you never said yes to.",
-      "superpowers": "No real code until a test has failed first. E.g. if you wrote the function before its test, you delete it and start over."
+      "superpowers": "No real code until a test has failed first. E.g. if you wrote the function before its test, you delete it and start over.",
+      "addyosmani": "The test must fail first, and a bug fix waits until a test shows the bug. No rule says to delete code written too early. E.g. a new test that passes right away is a warning that it may test the wrong thing."
      }
     },
     {
@@ -628,12 +924,14 @@
      "values": {
       "pstack": "Test, ==show== fail, fix, rerun",
       "mattpocock": "Agree spots, ==one piece== each",
-      "superpowers": "Fail, pass, ==tidy==, repeat"
+      "superpowers": "Fail, pass, ==tidy==, repeat",
+      "addyosmani": "==Find tools==, fail, pass, tidy"
      },
      "details": {
       "pstack": "It writes one small test, runs it, and copies the error to prove it fails for the right reason, then fixes and reruns. E.g. it shows 'expected 5, got 0', not just 'test failed'.",
       "mattpocock": "First you agree where to test, then it repeats: one test, just enough code to pass it. E.g. spot 'checkout()', first test 'a full cart can check out'.",
-      "superpowers": "Write a test and watch it fail, write just enough code to pass, then tidy up. E.g. once it passes, it merges two copies of the same email check, and the tests still pass."
+      "superpowers": "Write a test and watch it fail, write just enough code to pass, then tidy up. E.g. once it passes, it merges two copies of the same email check, and the tests still pass.",
+      "addyosmani": "It first finds how this project runs tests, then writes a failing test, writes the least code to pass, tidies up and reruns. E.g. in a Gradle project it uses the project's Gradle command, not a guessed 'npm test'."
      }
     },
     {
@@ -641,12 +939,14 @@
      "values": {
       "pstack": "==Never==, shows proof",
       "mattpocock": "==Yes==, where to test",
-      "superpowers": "==Only== to skip tests"
+      "superpowers": "==Only== to skip tests",
+      "addyosmani": "==No== question step"
      },
      "details": {
       "pstack": "It does not stop to ask; at the end it shows the test failing before the fix and passing after. E.g. its last message pastes the error it saw before the fix.",
       "mattpocock": "Before any test, it lists the spots it wants to test, what each one catches and misses, and waits for your OK. E.g. 'test checkout(): catches price bugs, misses the screen layout'.",
-      "superpowers": "It only asks when you want to skip tests or when it is stuck. E.g. 'This is just a config file. Skip tests?'"
+      "superpowers": "It only asks when you want to skip tests or when it is stuck. E.g. 'This is just a config file. Skip tests?'",
+      "addyosmani": "No step stops for your OK before writing tests. If the full test run is put off, it reports what did run and why. E.g. only the focused tests ran, because the project leaves the full run to CI."
      }
     },
     {
@@ -654,12 +954,14 @@
      "values": {
       "pstack": "One test ==for the bug==",
       "mattpocock": "Tests that ==survive cleanups==",
-      "superpowers": "Tests + ==checklist=="
+      "superpowers": "Tests + ==checklist==",
+      "addyosmani": "Tests + ==coverage== checklist"
      },
      "details": {
       "pstack": "One small test that fails before the fix and passes after, so the bug cannot sneak back. E.g. a test named 'empty email is rejected'.",
       "mattpocock": "Tests that use the code the way a caller would, so they still pass when you rewrite the insides. E.g. 'a user can check out with a full cart'.",
-      "superpowers": "Tests plus a tick-box list: every function has a test, each one failed first, all tests pass. E.g. one empty box means you skipped a step and start over."
+      "superpowers": "Tests plus a tick-box list: every function has a test, each one failed first, all tests pass. E.g. one empty box means you skipped a step and start over.",
+      "addyosmani": "Code with tests that check results, plus an end checklist: new behavior is tested, no test is skipped, tracked coverage did not drop. E.g. a bug fix keeps the test that failed before the fix."
      }
     },
     {
@@ -667,12 +969,14 @@
      "values": {
       "pstack": "==Tiny== bug fix",
       "mattpocock": "==Feature==, many pieces",
-      "superpowers": "==Any== size, strict team"
+      "superpowers": "==Any== size, strict team",
+      "addyosmani": "Any size, ==mostly small tests=="
      },
      "details": {
       "pstack": "Fits one bug that needs one small test. E.g. a wrong default, like a timeout set to 0.",
       "mattpocock": "Fits a feature built as several small pieces, each one working end to end. E.g. checkout built as cart, then payment, then receipt.",
-      "superpowers": "Applies to everything, big or small. E.g. even a one-line fix needs a failing test first."
+      "superpowers": "Applies to everything, big or small. E.g. even a one-line fix needs a failing test first.",
+      "addyosmani": "It works for small or large changes, and aims for many tiny fast tests and only a few full user-flow tests. E.g. out of 100 tests, about 80 small, 15 joining parts and 5 in a real browser."
      }
     },
     {
@@ -680,12 +984,14 @@
      "values": {
       "pstack": "==Fastest==, little fuss",
       "mattpocock": "==Medium==, agree first",
-      "superpowers": "==Slowest==, runs all tests"
+      "superpowers": "==Slowest==, runs all tests",
+      "addyosmani": "Focused runs, ==project sets== rest"
      },
      "details": {
       "pstack": "One test, one fix, a short report, and no test at all when writing it costs more than the fix. E.g. a typo fix gets checked another way, with no new test.",
       "mattpocock": "You spend a few minutes agreeing where to test before the first test. E.g. a short chat about which functions matter most.",
-      "superpowers": "It watches every test fail and pass, then runs all the project's tests before it says done. E.g. it runs the full 'npm test', not just your one file."
+      "superpowers": "It watches every test fail and pass, then runs all the project's tests before it says done. E.g. it runs the full 'npm test', not just your one file.",
+      "addyosmani": "It runs focused tests in the loop, and all tests when the project's rules say, or before finishing if unsaid. The /test command runs them all for bug fixes. E.g. if the full run is left to CI, it says so."
      }
     },
     {
@@ -693,19 +999,22 @@
      "values": {
       "pstack": "==No test== beats bad test",
       "mattpocock": "Never ==all tests first==",
-      "superpowers": "Code first? ==Delete== it"
+      "superpowers": "Code first? ==Delete== it",
+      "addyosmani": "Hard bug: ==helper== writes test"
      },
      "details": {
       "pstack": "A test that mostly checks fakes or timing is worse than no test. E.g. it will not open a whole browser just to test a typo fix.",
       "mattpocock": "Do not write every test first and then all the code; do one test, then its code, then repeat. E.g. not 20 tests before any code exists.",
-      "superpowers": "If code came before its test, delete it and start again from the test. E.g. you cannot even keep it open 'for reference'."
+      "superpowers": "If code came before its test, delete it and start again from the test. E.g. you cannot even keep it open 'for reference'.",
+      "addyosmani": "For a complex bug it says to have a helper agent write the failing test without knowing the fix, so the test is not shaped around it. E.g. the helper gets only the bug report, then the main agent fixes."
      }
     }
    ],
    "pick": {
     "pstack": "Quick bug fix, cheap test",
     "mattpocock": "Agreed seams, vertical slices",
-    "superpowers": "Zero exceptions"
+    "superpowers": "Zero exceptions",
+    "addyosmani": "Test-first with browser checks"
    },
    "sources": [
     {
@@ -719,6 +1028,14 @@
     {
      "label": "superpowers test-driven-development",
      "url": "https://github.com/obra/superpowers/blob/bb92a77741419a4ab5f06e711a283343f1ada0c3/skills/test-driven-development/SKILL.md"
+    },
+    {
+     "label": "Addy Osmani test-driven-development",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/test-driven-development/SKILL.md"
+    },
+    {
+     "label": "Addy Osmani /test command",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/.claude/commands/test.md"
     }
    ],
    "best": {
@@ -749,6 +1066,11 @@
       "case": "Big refactor safety net",
       "winner": "mattpocock",
       "why": "Tests survive rewrites of the insides"
+     },
+     {
+      "case": "Bug you only see in the browser",
+      "winner": "addyosmani",
+      "why": "Checks the live page, console and network"
      }
     ]
    },
@@ -766,7 +1088,11 @@
     "tautological test": "A test that checks the code against itself, so it can never fail. Like grading your own quiz with your own answers.",
     "tracer bullet": "A first tiny piece that runs all the way through the app to prove the path works. Like pulling one string through a pipe before the real cable.",
     "mock": "A fake version of a real thing, used only in tests. Like a toy cash register instead of a real bank.",
-    "verification checklist": "A list of boxes to tick before you call the work done. Like a pilot's checklist before takeoff."
+    "verification checklist": "A list of boxes to tick before you call the work done. Like a pilot's checklist before takeoff.",
+    "CI": "Robot checks that run your tests every time code is pushed. Red means something failed.",
+    "coverage": "How much of the code the tests actually run. Like checking how many rooms an inspector walked into.",
+    "helper agent": "A second AI started for one job, with a fresh memory. Like asking someone else to write the exam.",
+    "/test": "A short command in Claude Code that starts this skill. Like a shortcut button."
    }
   },
   {
@@ -796,6 +1122,14 @@
      "url": "https://github.com/obra/superpowers/blob/bb92a77741419a4ab5f06e711a283343f1ada0c3/skills/systematic-debugging/SKILL.md",
      "onMap": false,
      "strict": 3
+    },
+    {
+     "pack": "addyosmani",
+     "skill": "debugging-and-error-recovery",
+     "name": "debugging-and-error-recovery",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/debugging-and-error-recovery/SKILL.md",
+     "onMap": true,
+     "strict": 2
     }
    ],
    "rows": [
@@ -804,12 +1138,14 @@
      "values": {
       "pstack": "Any time you ==debug==",
       "mattpocock": "==Hard== or slow bugs",
-      "superpowers": "Any bug, ==before== fixing"
+      "superpowers": "Any bug, ==before== fixing",
+      "addyosmani": "Anything ==broke unexpectedly=="
      },
      "details": {
       "pstack": "It is a background rule the AI follows whenever it debugs; you do not run it yourself. E.g. the app crashes because a value is empty.",
       "mattpocock": "Use it when something is broken, throws errors, fails, or is slow, or when you say 'diagnose'. E.g. checkout fails one time in twenty.",
-      "superpowers": "Use it for any failing test, live bug, slow code, or broken build, most of all when you are in a rush. E.g. CI is red and you want a quick patch."
+      "superpowers": "Use it for any failing test, live bug, slow code, or broken build, most of all when you are in a rush. E.g. CI is red and you want a quick patch.",
+      "addyosmani": "Use it when tests fail, a build breaks, an error shows up in logs, or something that worked before stops working. E.g. a feature worked yesterday and today the page throws an error."
      }
     },
     {
@@ -817,12 +1153,14 @@
      "values": {
       "pstack": "==Light== rules, no steps",
       "mattpocock": "==Six phases==, skip with reason",
-      "superpowers": "==No exceptions==, four phases"
+      "superpowers": "==No exceptions==, four phases",
+      "addyosmani": "==Stop the line==, steps in order"
      },
      "details": {
       "pstack": "Six short rules and no fixed process. E.g. reproduce the bug first, and never add a check just to hide a crash.",
       "mattpocock": "A full process; it may skip a phase only with a stated reason. E.g. it skips the shrinking phase only if the bug is already tiny.",
-      "superpowers": "No fix until the real cause is found, and each phase must finish before the next. E.g. no patch until it has traced where the bad value came from."
+      "superpowers": "No fix until the real cause is found, and each phase must finish before the next. E.g. no patch until it has traced where the bad value came from.",
+      "addyosmani": "New feature work stops until the problem is fixed and checked, and the triage steps run in order with no skipping. E.g. a test fails halfway through a feature, so it fixes that before building the next part."
      }
     },
     {
@@ -830,12 +1168,14 @@
      "values": {
       "pstack": "Reproduce, ask ==why==, search",
       "mattpocock": "Loop, shrink, ==guess==, fix",
-      "superpowers": "Evidence, compare, ==one guess==, fix"
+      "superpowers": "Evidence, compare, ==one guess==, fix",
+      "addyosmani": "Reproduce, ==locate==, shrink, fix"
      },
      "details": {
       "pstack": "Make the bug happen again, keep asking 'why?', then fix every copy of the same mistake. E.g. search the code for the same missing check in other files.",
       "mattpocock": "Build a quick pass-fail check first, shrink the example, rank 3-5 guesses, test them, fix with a test, then clean up. E.g. a 2-second script that fails only when this bug happens.",
-      "superpowers": "Read the errors, compare with code that works, test one guess at a time, then make one fix. E.g. log what goes in and out of each part to see where the data breaks."
+      "superpowers": "Read the errors, compare with code that works, test one guess at a time, then make one fix. E.g. log what goes in and out of each part to see where the data breaks.",
+      "addyosmani": "It makes the bug happen again, finds which layer fails, cuts to the smallest failing case, fixes the cause, adds a test, then checks it all. E.g. it uses 'git bisect' to find which commit broke a test."
      }
     },
     {
@@ -843,12 +1183,14 @@
      "values": {
       "pstack": "==Never== stops to ask",
       "mattpocock": "Shows ==ranked guesses==",
-      "superpowers": "Asks after ==3 failed fixes=="
+      "superpowers": "Asks after ==3 failed fixes==",
+      "addyosmani": "==Only== before obeying error text"
      },
      "details": {
       "pstack": "It has no check-ins; the rules just apply while the AI works. E.g. it fixes the crash without asking you anything.",
       "mattpocock": "Before testing, it shows you its ranked guesses, but keeps going if you are away. E.g. you reply 'we changed #3 yesterday' and it moves that guess up.",
-      "superpowers": "After three fixes fail, it stops and talks with you about the overall design. E.g. each fix breaks something new somewhere else."
+      "superpowers": "After three fixes fail, it stops and talks with you about the overall design. E.g. each fix breaks something new somewhere else.",
+      "addyosmani": "It has no check-in step. It does want your OK before running a command or opening a link found inside an error message. E.g. an error says 'run this to fix', so it shows you the text instead."
      }
     },
     {
@@ -856,12 +1198,14 @@
      "values": {
       "pstack": "Fix at the ==root==, everywhere",
       "mattpocock": "Test + ==cause noted==",
-      "superpowers": "Failing test, ==one== fix"
+      "superpowers": "Failing test, ==one== fix",
+      "addyosmani": "Fix, guard test, ==green build=="
      },
      "details": {
       "pstack": "A fix at the real cause, applied everywhere the same mistake shows up. E.g. fix all the places that pass the empty value, not just one.",
       "mattpocock": "A test that fails before the fix, if there is a good spot for it, and the cause written in the commit message. E.g. 'Cause: a saved settings file went stale after restart.'",
-      "superpowers": "First a test that shows the bug, then one single change. E.g. no 'while I'm here' cleanups bundled in."
+      "superpowers": "First a test that shows the bug, then one single change. E.g. no 'while I'm here' cleanups bundled in.",
+      "addyosmani": "A fix at the real cause and a test that fails without it, then all tests, a build and a check of the first scenario. E.g. duplicate users get fixed in the database query, not just hidden on screen."
      }
     },
     {
@@ -869,12 +1213,14 @@
      "values": {
       "pstack": "==None==, just a mindset",
       "mattpocock": "Reads ==project notes== first",
-      "superpowers": "==Test and check== skills"
+      "superpowers": "==Test and check== skills",
+      "addyosmani": "==No== skill run, pointers only"
      },
      "details": {
       "pstack": "It points to no other skills; it is just a way of thinking. E.g. it shapes how the AI fixes a crash, with no extra tools.",
       "mattpocock": "It first reads the project's word list and past decision notes for that area. E.g. it uses the same names for parts of the code that the project already uses.",
-      "superpowers": "It uses the test-driven-development skill for the failing test, and verification-before-completion before saying it worked. E.g. it reruns the test before saying 'fixed'."
+      "superpowers": "It uses the test-driven-development skill for the failing test, and verification-before-completion before saying it worked. E.g. it reruns the test before saying 'fixed'.",
+      "addyosmani": "It runs no other skill or helper agent. It points to one file on command output, and to its testing skill for finding the test command. E.g. it takes the project's own command, not a guessed 'npm test'."
      }
     },
     {
@@ -882,12 +1228,14 @@
      "values": {
       "pstack": "==Any== size, light",
       "mattpocock": "==Hard==, flaky or slow",
-      "superpowers": "==Stubborn== bug, in a rush"
+      "superpowers": "==Stubborn== bug, in a rush",
+      "addyosmani": "Test, build or ==live== failures"
      },
      "details": {
       "pstack": "Light enough for a quick crash. E.g. a one-line fix for an empty value.",
       "mattpocock": "Strongest when a bug only happens sometimes, or when something got slower. E.g. it makes a bug that shows up 1 time in 100 show up much more often, so it can be studied.",
-      "superpowers": "Meant for repeat failures and 'just one quick fix' moments. E.g. your second fix did not work either."
+      "superpowers": "Meant for repeat failures and 'just one quick fix' moments. E.g. your second fix did not work either.",
+      "addyosmani": "Made for test failures, build errors, runtime bugs and live incidents, with a short triage chart for the first three. E.g. an empty value crashes the page, so it traces where that value came from."
      }
     },
     {
@@ -895,19 +1243,22 @@
      "values": {
       "pstack": "Hiding checks are ==band-aids==",
       "mattpocock": "==Tagged== debug logs",
-      "superpowers": "==3 fails== means bad design"
+      "superpowers": "==3 fails== means bad design",
+      "addyosmani": "Allows ==fallbacks== in a rush"
      },
      "details": {
       "pstack": "An 'if empty, skip' check that only stops a crash hides the bug instead of fixing it. E.g. find out why the value was empty instead.",
       "mattpocock": "Every temporary log line gets a unique tag like [DEBUG-a4f2], so one search finds them all. E.g. when done, it searches for the tag and deletes every match.",
-      "superpowers": "Three failed fixes mean the design is wrong, not just the guess. E.g. data shared between parts causes a new problem each time."
+      "superpowers": "Three failed fixes mean the design is wrong, not just the guess. E.g. data shared between parts causes a new problem each time.",
+      "addyosmani": "Under time pressure it allows a safe default with a warning, or an error screen instead of a crash. The main rule is still to fix the root. E.g. a missing setting logs a warning and uses a default."
      }
     }
    ],
    "pick": {
     "pstack": "Fix cause, not symptom",
     "mattpocock": "Hard bug, tight loop",
-    "superpowers": "Strict steps, no guessing"
+    "superpowers": "Strict steps, no guessing",
+    "addyosmani": "Triage a broken build"
    },
    "sources": [
     {
@@ -925,6 +1276,10 @@
     {
      "label": "pstack bug-fix playbook",
      "url": "https://github.com/michael-denyer/pstack-claude/blob/main/plugins/pstack/skills/poteto-mode/playbooks/bug-fix.md"
+    },
+    {
+     "label": "Addy Osmani debugging-and-error-recovery",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/debugging-and-error-recovery/SKILL.md"
     }
    ],
    "best": {
@@ -955,6 +1310,11 @@
       "case": "Bug across CI and services",
       "winner": "superpowers",
       "why": "Logs each handoff between parts first"
+     },
+     {
+      "case": "Error message says run a command",
+      "winner": "addyosmani",
+      "why": "Asks you before obeying error text"
      }
     ]
    },
@@ -973,7 +1333,11 @@
     "verification-before-completion": "The superpowers skill that makes the AI rerun its checks before it says done. Like checking the stove is off before you leave.",
     "CI": "Robot checks that run your tests every time code is pushed. Red means something failed.",
     "services": "Separate programs that make up one app and talk to each other. Like kitchen stations in one restaurant.",
-    "Performance regression": "Code that got slower after a change. Like a car that used to do 60 now struggling at 40."
+    "Performance regression": "Code that got slower after a change. Like a car that used to do 60 now struggling at 40.",
+    "triage": "Sorting a problem step by step to find where it is. Like a nurse checking a patient before the doctor.",
+    "layer": "One level of an app, such as the screen, the server or the database. Like the floors of a building.",
+    "git bisect": "A git tool that halves the history again and again to find the change that broke things. Like guessing a number by halves.",
+    "fallback": "A backup behavior used when something is missing or fails. Like a torch when the power goes out."
    }
   },
   {
@@ -1003,6 +1367,14 @@
      "url": "https://github.com/obra/superpowers/blob/bb92a77741419a4ab5f06e711a283343f1ada0c3/skills/subagent-driven-development/SKILL.md",
      "onMap": false,
      "strict": 3
+    },
+    {
+     "pack": "addyosmani",
+     "skill": "incremental-implementation",
+     "name": "incremental-implementation",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/incremental-implementation/SKILL.md",
+     "onMap": true,
+     "strict": 2
     }
    ],
    "rows": [
@@ -1011,12 +1383,14 @@
      "values": {
       "pstack": "Many ==helpers== at once",
       "mattpocock": "Plan already cut into ==tickets==",
-      "superpowers": "Plan with ==separate== tasks"
+      "superpowers": "Plan with ==separate== tasks",
+      "addyosmani": "==Any== change over one file"
      },
      "details": {
       "pstack": "Use it to send many helper agents out at the same time. They each take one part of the job, or all try the same job. E.g. five helpers each check a different folder of your app.",
       "mattpocock": "Use it after /to-spec and /to-tickets have written the plan and cut it into tickets. E.g. 8 tickets on GitHub, where some tickets must wait for others.",
-      "superpowers": "Use it when you have a plan whose tasks barely depend on each other. Tasks that are tangled together need a different approach. E.g. 'add login', 'add logout' and 'add password reset' can each be built alone."
+      "superpowers": "Use it when you have a plan whose tasks barely depend on each other. Tasks that are tangled together need a different approach. E.g. 'add login', 'add logout' and 'add password reset' can each be built alone.",
+      "addyosmani": "The skill fits any change touching more than one file, or the next task from a plan, so an approved plan is not required. Running a whole plan is the /build auto command, which needs a spec. E.g. task sharing, slice by slice."
      }
     },
     {
@@ -1024,12 +1398,14 @@
      "values": {
       "pstack": "==Proof== or it is missing",
       "mattpocock": "==Order== first, review last",
-      "superpowers": "==Review== after every task"
+      "superpowers": "==Review== after every task",
+      "addyosmani": "Each slice ==builds and passes=="
      },
      "details": {
       "pstack": "Each helper must report PASS, ISSUES or BLOCKED and show proof. No proof counts as a gap, never as a pass. E.g. a helper forgets to say which commit it checked, so it gets sent again, once.",
       "mattpocock": "Tickets are built in the order their links allow, and one code-review runs after all the work is in. E.g. ticket 3 waits until ticket 1 is done.",
-      "superpowers": "After each task, a fresh reviewer checks it matches the plan and is well built, before the next task starts. E.g. the reviewer says no, the builder fixes it, and the reviewer checks just that fix."
+      "superpowers": "After each task, a fresh reviewer checks it matches the plan and is well built, before the next task starts. E.g. the reviewer says no, the builder fixes it, and the reviewer checks just that fix.",
+      "addyosmani": "After each slice the project must build and old tests must pass, and the change is committed. The agent checks its own work; the skill adds no reviewer. E.g. a test broken by slice 1 gets fixed before slice 2 starts."
      }
     },
     {
@@ -1037,12 +1413,14 @@
      "values": {
       "pstack": "Plan, send, ==collect==, report",
       "mattpocock": "Branch, build, ==merge==, review",
-      "superpowers": "Each task: ==build==, review, fix"
+      "superpowers": "Each task: ==build==, review, fix",
+      "addyosmani": "Build, test, verify, ==commit=="
      },
      "details": {
       "pstack": "It says what 'done' looks like, starts all helpers at once, gathers what they found, and hands back one table. E.g. 5 helpers go out, 1 summary comes back.",
       "mattpocock": "It makes one shared branch, builds each ready ticket, adds it to the shared branch, starts tickets that are now free, then reviews the whole thing. E.g. ticket 1 is done, so ticket 3 can now start.",
-      "superpowers": "A builder does the task, a reviewer checks it, and they get up to five fix rounds; at the end, one last review covers everything. E.g. from fix round 4 it switches to a stronger AI model."
+      "superpowers": "A builder does the task, a reviewer checks it, and they get up to five fix rounds; at the end, one last review covers everything. E.g. from fix round 4 it switches to a stronger AI model.",
+      "addyosmani": "For each slice it builds the smallest complete piece, tests it, checks it works, commits, then moves on. It prefers one full path through the app, or the riskiest part first. E.g. slice 1 is 'create a task', screen to database."
      }
     },
     {
@@ -1050,12 +1428,14 @@
      "values": {
       "pstack": "==No==, just the report",
       "mattpocock": "==No== check-ins at all",
-      "superpowers": "Only for ==four== reasons"
+      "superpowers": "Only for ==four== reasons",
+      "addyosmani": "==No== gate; /build does one task"
      },
      "details": {
       "pstack": "It does not stop to ask you anything while it runs. It waits for the helpers and hands back one report. E.g. you start it, walk away, and read the table later.",
       "mattpocock": "It works without stopping to check with you. If your setup needs one, it opens a draft PR once the first ticket lands. E.g. you only look at the PR at the end.",
-      "superpowers": "It stops only for something that cannot be undone, something security-related, something that reaches outside its folder (like a push or a publish), or a plan too broken to guess. E.g. it asks before a force-push."
+      "superpowers": "It stops only for something that cannot be undone, something security-related, something that reaches outside its folder (like a push or a publish), or a plan too broken to guess. E.g. it asks before a force-push.",
+      "addyosmani": "The skill sets no approval step. The /build command does one task and stops. /build auto needs one clear yes to the plan, then stops only for failures, spec gaps or risky tasks. E.g. 'looks reasonable' does not count as a yes."
      }
     },
     {
@@ -1063,12 +1443,14 @@
      "values": {
       "pstack": "One ==results== table",
       "mattpocock": "One ==shared branch==, PR",
-      "superpowers": "==Progress log== plus branch"
+      "superpowers": "==Progress log== plus branch",
+      "addyosmani": "Working code, ==commit per slice=="
      },
      "details": {
       "pstack": "A short table of results, one line per problem with proof, and a list of gaps. E.g. '4 PASS, 1 ISSUES'.",
       "mattpocock": "The whole spec ends up built on one branch, with every ticket closed. E.g. a branch called feature/spec-42, ready for review.",
-      "superpowers": "A progress file listing each task, each decision it made on its own, and each commit, plus a reviewed branch. E.g. a line that says 'Task 3: complete'."
+      "superpowers": "A progress file listing each task, each decision it made on its own, and each commit, plus a reviewed branch. E.g. a line that says 'Task 3: complete'.",
+      "addyosmani": "The skill leaves small commits you can undo one by one. /build auto makes one commit per task and ends with a summary of what was done, skipped or flagged. E.g. six tasks give six task commits to check or roll back."
      }
     },
     {
@@ -1076,12 +1458,14 @@
      "values": {
       "pstack": "Plain ==helper== agents",
       "mattpocock": "==tdd== then code-review",
-      "superpowers": "==Worktree== setup, branch finish"
+      "superpowers": "==Worktree== setup, branch finish",
+      "addyosmani": "==None==; /build adds test skill"
      },
      "details": {
       "pstack": "Each helper is a general AI agent running in the background. Each one gets its own copy of the code or its own output folder. E.g. helper 2 only writes to its own folder.",
       "mattpocock": "Each builder uses the tdd skill to build its ticket, and the finished branch gets the code-review skill. E.g. one builder then fixes everything the review found.",
-      "superpowers": "It uses the using-git-worktrees skill to set up and the finishing-a-development-branch skill to wrap up. E.g. it starts in its own separate copy of the code."
+      "superpowers": "It uses the using-git-worktrees skill to set up and the finishing-a-development-branch skill to wrap up. E.g. it starts in its own separate copy of the code.",
+      "addyosmani": "The skill alone starts no helper AI. /build pairs it with test-driven-development; /build auto can also use the planning, debugging and doubt-driven-development skills. E.g. with no plan file yet, it writes one first."
      }
     },
     {
@@ -1089,12 +1473,14 @@
      "values": {
       "pstack": "All at once, ==costly==",
       "mattpocock": "==Many== tickets at once",
-      "superpowers": "==Costly==, fresh helper each"
+      "superpowers": "==Costly==, fresh helper each",
+      "addyosmani": "==One at a time==, one session"
      },
      "details": {
       "pstack": "All helpers run at the same time, so the cost grows with how many you send. E.g. 5 helpers use about 5 times the tokens.",
       "mattpocock": "Every ticket that is ready runs at the same time, each in its own copy of the code. E.g. tickets 1 and 2 get built side by side.",
-      "superpowers": "Every task gets a brand-new builder and reviewer; its sister skill executing-plans does it all in one session for less. E.g. 10 tasks means about 20 helper runs."
+      "superpowers": "Every task gets a brand-new builder and reviewer; its sister skill executing-plans does it all in one session for less. E.g. 10 tasks means about 20 helper runs.",
+      "addyosmani": "Slices run in turn and the skill starts no parallel builders, though its contract-first slicing lets two sides be built at once. /build auto is no faster per task; it drops your step between tasks. E.g. ten tasks run in order."
      }
     },
     {
@@ -1102,19 +1488,22 @@
      "values": {
       "pstack": "Helpers ==race== one job",
       "mattpocock": "Own ==copy== per ticket",
-      "superpowers": "==Moves on== after 5 rounds"
+      "superpowers": "==Moves on== after 5 rounds",
+      "addyosmani": "==Notes== side issues, no edits"
      },
      "details": {
       "pstack": "Several helpers try the same job, and a rule you set first picks the winner: first to pass, rank them all, or best-of. E.g. three AI models each try the same bug fix.",
       "mattpocock": "Each builder works in its own copy of the code on its own branch, and a separate helper adds the work back in. E.g. two builders never share the same copy.",
-      "superpowers": "After five fix rounds it makes a call on each open problem and keeps going. E.g. small leftover problems get written in the progress log for later."
+      "superpowers": "After five fix rounds it makes a call on each open problem and keeps going. E.g. small leftover problems get written in the progress log for later.",
+      "addyosmani": "If it spots something worth fixing outside the task, it writes it down and asks, instead of changing it. E.g. it reports an unused import in another file and asks whether you want a separate task for it."
      }
     }
    ],
    "pick": {
     "pstack": "Many racing workers",
     "mattpocock": "Ticket graph on tracker",
-    "superpowers": "Fresh reviewer each task"
+    "superpowers": "Fresh reviewer each task",
+    "addyosmani": "Small, reversible steps"
    },
    "sources": [
     {
@@ -1140,6 +1529,14 @@
     {
      "label": "superpowers dispatching-parallel-agents",
      "url": "https://github.com/obra/superpowers/blob/bb92a77741419a4ab5f06e711a283343f1ada0c3/skills/dispatching-parallel-agents/SKILL.md"
+    },
+    {
+     "label": "Addy Osmani incremental-implementation",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/incremental-implementation/SKILL.md"
+    },
+    {
+     "label": "Addy Osmani /build command",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/.claude/commands/build.md"
     }
    ],
    "best": {
@@ -1170,6 +1567,11 @@
       "case": "Many parallel checks",
       "winner": "pstack",
       "why": "Splits the job, one report with proof"
+     },
+     {
+      "case": "Pause after every task",
+      "winner": "addyosmani",
+      "why": "/build does the next task, then stops"
      }
     ]
    },
@@ -1199,7 +1601,12 @@
     "racing": "Several helpers try the same job and you keep the best one. Like three bakers making the same cake and you pick one.",
     "parallel": "Running at the same time, not one after another. Like several checkout lanes open at once.",
     "race": "Several helpers try the same job at once, and a rule picks the winner. Like a running race where first across the line wins.",
-    "GitHub": "A website where code is stored and shared, with tickets and reviews built in. Like Google Drive, but for code."
+    "GitHub": "A website where code is stored and shared, with tickets and reviews built in. Like Google Drive, but for code.",
+    "slice": "One thin piece of work that runs and can be checked on its own. Like one full slice of cake, every layer included.",
+    "/build": "A pack command that does the next task and stops. Commands work only in some tools, for example Claude Code; in Codex you name the skill instead.",
+    "/build auto": "The same command set to run the whole plan after one approval. Like telling a driver the full route instead of each turn.",
+    "test-driven-development": "A skill that has a failing test written first, then the code that passes it. Like setting the finish line before you run.",
+    "doubt-driven-development": "A skill that has a fresh reviewer try to knock down an important decision. Like asking a friend to argue against you."
    }
   },
   {
@@ -1237,6 +1644,14 @@
      "url": "https://github.com/pbakaus/impeccable/blob/c63b8dd7dd5a5f3c32eaabe1af76d0694f863ed2/skill/reference/critique.md",
      "onMap": true,
      "strict": 2
+    },
+    {
+     "pack": "addyosmani",
+     "skill": "code-review-and-quality",
+     "name": "code-review-and-quality",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/code-review-and-quality/SKILL.md",
+     "onMap": true,
+     "strict": 2
     }
    ],
    "rows": [
@@ -1246,13 +1661,15 @@
       "pstack": "==Risky== or argued-over change",
       "mattpocock": "Everything since a ==starting point==",
       "superpowers": "After ==each task==",
-      "impeccable": "How a ==screen== looks"
+      "impeccable": "How a ==screen== looks",
+      "addyosmani": "Before ==every merge=="
      },
      "details": {
       "pstack": "Use it when people disagree about a change, or when a mistake would be costly. Its own words are 'find blind spots' and 'tear this apart'. E.g. before you ship new code that retries failed payments.",
       "mattpocock": "You name a starting point, like a commit, branch or tag, and it reviews everything after it. E.g. 'review everything since main' before you open a PR.",
       "superpowers": "It is required after every task in a plan, after a big feature, and before the work goes into main. E.g. you finish task 2 of 5, so you review before task 3.",
-      "impeccable": "It judges how a screen looks and feels to use, not whether the code works. E.g. 'critique the settings popup', or a link to your homepage."
+      "impeccable": "It judges how a screen looks and feels to use, not whether the code works. E.g. 'critique the settings popup', or a link to your homepage.",
+      "addyosmani": "Use it before merging any change, or to judge code another agent wrote. It also has rules for library upgrades: read the changelog, and upgrade one at a time. E.g. another model wrote a new endpoint and you want it judged."
      }
     },
     {
@@ -1261,13 +1678,15 @@
       "pstack": "Many models, ==one judge==",
       "mattpocock": "Two ==separate== checks",
       "superpowers": "Problems ==ranked== by badness",
-      "impeccable": "==Scored== 0 to 4 each"
+      "impeccable": "==Scored== 0 to 4 each",
+      "addyosmani": "Approves if code ==gets better=="
      },
      "details": {
       "pstack": "Several different AI models review the same change, then the lead agent sorts what they found and throws out nitpicks. E.g. one model flags a missing check, the lead agent looks closer and dismisses it.",
       "mattpocock": "It judges Standards (follows the team's rules) and Spec (builds what was asked) apart, and never mixes the two results. E.g. code can follow every rule yet build the wrong thing: pass one, fail the other.",
       "superpowers": "Each problem is labeled Critical, Important or Minor, and Critical and Important must be fixed before you move on. E.g. a missing loading bar is Important; a random unexplained number is Minor.",
-      "impeccable": "Ten ease-of-use checks each get a score from 0 to 4, so the total is out of 40 when all ten apply. E.g. 'stops users making mistakes' scores 1, so it goes on the fix-first list."
+      "impeccable": "Ten ease-of-use checks each get a score from 0 to 4, so the total is out of 40 when all ten apply. E.g. 'stops users making mistakes' scores 1, so it goes on the fix-first list.",
+      "addyosmani": "It approves a change that clearly improves the code, even if not perfect. Critical issues block the merge; required ones are fixed or put off with a reason. E.g. no block just for a different style."
      }
     },
     {
@@ -1276,13 +1695,15 @@
       "pstack": "Scope, goal, ==launch==, judge",
       "mattpocock": "Pin, spec, ==two checks==, report",
       "superpowers": "Get IDs, ==send==, fix",
-      "impeccable": "Two ==blind== checks, combine, ask"
+      "impeccable": "Two ==blind== checks, combine, ask",
+      "addyosmani": "Intent, ==tests first==, then code"
      },
      "details": {
       "pstack": "It picks the change, writes one paragraph on what it is for, launches all reviewers together, combines their findings, then sorts them into four piles. E.g. the change is everything on your branch, and the goal is 'retry a payment when it fails'.",
       "mattpocock": "It checks the starting point is real, finds the spec and the team's rules, runs two helpers at once, then shows both reports. E.g. it finds the spec in issue #45, named in a commit message.",
       "superpowers": "It grabs the commit IDs for the start and the end, fills in a form, sends one reviewer, then acts on what comes back. E.g. start a7981ec, end 3df7661.",
-      "impeccable": "One helper reviews the design and another runs a problem scanner, and neither sees the other's work. Then the lead agent writes one report and asks you questions. E.g. the scanner flags gray text that is hard to read."
+      "impeccable": "One helper reviews the design and another runs a problem scanner, and neither sees the other's work. Then the lead agent writes one report and asks you questions. E.g. the scanner flags gray text that is hard to read.",
+      "addyosmani": "It learns what the change is for, reads tests before code, checks five areas including security and speed, tags each finding, then checks the proof. E.g. it looks for which tests ran and if the build passed."
      }
     },
     {
@@ -1291,13 +1712,15 @@
       "pstack": "Only if ==goal unclear==",
       "mattpocock": "Asks for ==start point==, spec",
       "superpowers": "==No== questions for you",
-      "impeccable": "==2-4 questions== after report"
+      "impeccable": "==2-4 questions== after report",
+      "addyosmani": "==Only== before deleting code"
      },
      "details": {
       "pstack": "It asks only when it cannot tell what the change is meant to do. It never edits your code itself. E.g. a branch with no commit message and no PR text.",
       "mattpocock": "If you gave no starting point, or it cannot find a spec, it asks you. E.g. you say 'review my branch' and it asks which commit to compare against.",
       "superpowers": "The skill never stops to ask you; the lead agent decides what to fix and may argue back. E.g. the reviewer says rename a function, and the agent shows tests that prove it is fine and says no.",
-      "impeccable": "After the report it asks what to fix first and how much to take on. It may skip this only when it found fewer than 3 top problems. E.g. 'Fix the top 3 only, or everything?'"
+      "impeccable": "After the report it asks what to fix first and how much to take on. It may skip this only when it found fewer than 3 top problems. E.g. 'Fix the top 3 only, or everything?'",
+      "addyosmani": "The review steps have no question for you. It does ask before removing code that is now unused, and lists it first. E.g. 'Should I remove formatLegacyDate(), which formatDate() replaced?'"
      }
     },
     {
@@ -1306,13 +1729,15 @@
       "pstack": "==Four== different AI models",
       "mattpocock": "==Two== helpers, one each",
       "superpowers": "==One== fresh reviewer",
-      "impeccable": "==Two== separate helpers"
+      "impeccable": "==Two== separate helpers",
+      "addyosmani": "==Itself==, no helper started"
      },
      "details": {
       "pstack": "By default Opus, Fable, Sonnet and Haiku all get the same instructions, so the value comes from how differently they think. E.g. you can change the list in a settings file.",
       "mattpocock": "One helper checks Standards and one checks Spec, side by side, so neither sways the other. E.g. the Standards helper never sees the Spec helper's notes.",
       "superpowers": "One helper gets only the commit range, a short summary and the plan, never your chat history. It is even told not to start more reviewers. E.g. it reviews a7981ec to 3df7661 and knows nothing else.",
-      "impeccable": "One helper reviews the design; the other runs a problem scanner and checks the live page in a browser when it can. E.g. if it cannot split the work, the report must start with a DEGRADED warning."
+      "impeccable": "One helper reviews the design; the other runs a problem scanner and checks the live page in a browser when it can. E.g. if it cannot split the work, the report must start with a DEGRADED warning.",
+      "addyosmani": "The agent running the skill does the review. One section shows a two-model pattern as an idea, not a step, and /review does not add it. E.g. one model writes, a second reviews, and you make the final call."
      }
     },
     {
@@ -1321,13 +1746,15 @@
       "pstack": "==Highest==: four models",
       "mattpocock": "==Medium==: two helpers",
       "superpowers": "==Lowest==: one reviewer",
-      "impeccable": "==Heavy==: browser plus scanner"
+      "impeccable": "==Heavy==: browser plus scanner",
+      "addyosmani": "==Low==: one agent, test runs"
      },
      "details": {
       "pstack": "Four reviewer runs plus a judging pass, so it costs the most and takes longest (our guess from the steps). E.g. worth it when a missed bug would really hurt.",
       "mattpocock": "Two helpers with reports under 400 words each, plus one summary step (our guess). E.g. fine to run on every branch.",
       "superpowers": "One helper and a few git commands (our guess). E.g. cheap enough to run after every task.",
-      "impeccable": "Two helpers, a code scan, a browser check, a saved report and a score history (our guess). E.g. save it for a screen that really matters."
+      "impeccable": "Two helpers, a code scan, a browser check, a saved report and a score history (our guess). E.g. save it for a screen that really matters.",
+      "addyosmani": "No helpers are started, so the main cost is reading code and running tests (our guess from the steps). The /review command also loads security and speed skills. E.g. fine for a small pull request."
      }
     },
     {
@@ -1336,13 +1763,15 @@
       "pstack": "Verdict, ==no edits==",
       "mattpocock": "Two ==reports==, one summary",
       "superpowers": "Praise, ==problems==, verdict",
-      "impeccable": "Report + ==saved copy=="
+      "impeccable": "Report + ==saved copy==",
+      "addyosmani": "Tagged notes, ==approve or not=="
      },
      "details": {
       "pstack": "A report sorted into Act On, Consider, Noted and Dismissed, plus a map of where the models agreed. It never changes your code. E.g. 'Act On: no time limit on a call, raised by 3 of 4 models'.",
       "mattpocock": "A Standards section and a Spec section, kept as written, then one summary line for each. E.g. 'Standards: 3 findings. Spec: 1 finding, missing input check'.",
       "superpowers": "Good points first, then problems from worst to mildest, then ready or not. E.g. 'Important: no loading bar. Ready to go on.'",
-      "impeccable": "In chat: a score table, the top problems, and red flags for pretend users; plus a saved copy in .impeccable/critique/. E.g. a score history like 24, 28, 32 out of 40."
+      "impeccable": "In chat: a score table, the top problems, and red flags for pretend users; plus a saved copy in .impeccable/critique/. E.g. a score history like 24, 28, 32 out of 40.",
+      "addyosmani": "Each note is tagged: Critical, no tag (required), Nit, Optional or FYI. The checklist ends in approve or request changes, and /review adds file and line. E.g. a 'Nit:' on a name is yours to ignore."
      }
     },
     {
@@ -1351,13 +1780,15 @@
       "pstack": "Agreeing models ==matter most==",
       "mattpocock": "Built-in ==code smell== list",
       "superpowers": "Lists what it ==skipped==",
-      "impeccable": "Design only, ==not code=="
+      "impeccable": "Design only, ==not code==",
+      "addyosmani": "==Flips a condition== to test tests"
      },
      "details": {
       "pstack": "A problem that two or more models find on their own is the strongest signal. E.g. three models flag the same timing bug, so it goes under Act On.",
       "mattpocock": "It always checks 12 classic warning signs of messy code, even if the team wrote no rules, and the team's own rules win. E.g. it says 'possible Feature Envy', never a hard error.",
       "superpowers": "The reviewer writes down what it left out as off-topic, so nothing vanishes silently. E.g. 'Skipped: database change timing, not in the plan'.",
-      "impeccable": "It judges look, flow and ease of use, and a scanner flags known design mistakes. It will not tell you if your logic is right. E.g. it catches hard-to-read gray text, not a wrong total."
+      "impeccable": "It judges look, flow and ease of use, and a scanner flags known design mistakes. It will not tell you if your logic is right. E.g. it catches hard-to-read gray text, not a wrong total.",
+      "addyosmani": "It turns one new condition around, runs the tests, then restores the file. If the tests still pass, a test case is missing and it names it. E.g. swap '&&' for '||' and every test stays green."
      }
     }
    ],
@@ -1365,7 +1796,8 @@
     "pstack": "Many-model teardown",
     "mattpocock": "Standards and spec check",
     "superpowers": "Quick fresh-eyes check",
-    "impeccable": "Reviewing an interface"
+    "impeccable": "Reviewing an interface",
+    "addyosmani": "Five-angle check before merge"
    },
    "sources": [
     {
@@ -1391,6 +1823,14 @@
     {
      "label": "impeccable audit (accessibility and performance check)",
      "url": "https://github.com/pbakaus/impeccable/blob/c63b8dd7dd5a5f3c32eaabe1af76d0694f863ed2/skill/reference/audit.md"
+    },
+    {
+     "label": "Addy Osmani code-review-and-quality",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/code-review-and-quality/SKILL.md"
+    },
+    {
+     "label": "Addy Osmani /review command",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/.claude/commands/review.md"
     }
    ],
    "best": {
@@ -1421,6 +1861,11 @@
       "case": "Polishing a UI screen",
       "winner": "impeccable",
       "why": "Scores ease of use, checks live page"
+     },
+     {
+      "case": "Upgrading a third-party library",
+      "winner": "addyosmani",
+      "why": "One upgrade at a time, reads the changelog"
      }
     ]
    },
@@ -1450,7 +1895,348 @@
     "teardown": "A tough review that pulls a change apart to find every weak point. Like a mechanic taking an engine apart.",
     "sanity check": "A quick look to catch obvious mistakes. Like glancing at the oven before you leave the house.",
     "DEGRADED": "A warning that the review took a shortcut and is less reliable. Like a 'low battery' light.",
-    "issue": "A note on GitHub that describes a bug or a job to do, with a number like #45. Like a numbered ticket at the deli counter."
+    "issue": "A note on GitHub that describes a bug or a job to do, with a number like #45. Like a numbered ticket at the deli counter.",
+    "diff": "The list of lines added and removed by a change. Like tracked changes in a document.",
+    "Nit": "A tiny, optional comment. Like pointing out a crooked stamp on a good letter.",
+    "FYI": "A note for information only, with nothing to do. Short for 'for your information'.",
+    "/review": "A short command in Claude Code that starts this review. Like a shortcut button."
+   }
+  },
+  {
+   "id": "challenge-a-decision",
+   "topic": "Challenging a risky decision",
+   "members": [
+    {
+     "pack": "pstack",
+     "skill": "interrogate",
+     "name": "interrogate",
+     "url": "https://github.com/michael-denyer/pstack-claude/blob/b0bffae6ed3bc6cef37e5b54cb500fdf00913b5d/plugins/pstack/skills/interrogate/SKILL.md",
+     "onMap": true,
+     "strict": 3
+    },
+    {
+     "pack": "addyosmani",
+     "skill": "doubt-driven-development",
+     "name": "doubt-driven-development",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/doubt-driven-development/SKILL.md",
+     "onMap": true,
+     "strict": 3
+    }
+   ],
+   "rows": [
+    {
+     "aspect": "When",
+     "values": {
+      "pstack": "A code ==change== already written",
+      "addyosmani": "Risky decision ==still open=="
+     },
+     "details": {
+      "pstack": "Use it on a diff, a branch or named files when you want hard criticism, as in 'tear this apart'. The pack also sends disputed designs to it, even a sketch before the code. E.g. before you ship new code that retries failed payments.",
+      "addyosmani": "Use it while working, before a big or unsure choice is locked in: new logic branches, links between modules, or steps you cannot undo. E.g. before the agent claims a new cache is safe under many reads."
+     }
+    },
+    {
+     "aspect": "Strict",
+     "values": {
+      "pstack": "Many models, ==one judge==",
+      "addyosmani": "Reviewer ==never sees== the claim"
+     },
+     "details": {
+      "pstack": "Several AI models review the same change with the same prompt, then the lead agent sorts the findings and throws out weak ones. E.g. one model flags a missing check, the lead traces it and dismisses it.",
+      "addyosmani": "The reviewer gets only the work and what it must satisfy, not the claim or the reasoning, and is told to find faults. E.g. it gets the cache code and its requirements, but not 'this is thread-safe'."
+     }
+    },
+    {
+     "aspect": "Steps",
+     "values": {
+      "pstack": "Scope, goal, ==launch==, judge",
+      "addyosmani": "Claim, cut, ==doubt==, sort, stop"
+     },
+     "details": {
+      "pstack": "It picks the change, writes one paragraph on what it is for, launches all reviewers at once, merges findings, then sorts them into four piles. E.g. the goal is 'retry a payment when it fails'.",
+      "addyosmani": "It writes down the claim, cuts out the smallest piece to check, sends a fresh reviewer, sorts the findings against that piece, then repeats or stops. E.g. it sends one function and its rules."
+     }
+    },
+    {
+     "aspect": "Asks you?",
+     "values": {
+      "pstack": "Only if ==goal unclear==",
+      "addyosmani": "==Offers== a second AI each round"
+     },
+     "details": {
+      "pstack": "It asks only when it cannot tell what the change is meant to do. It never applies fixes by itself. E.g. a branch with no commit message and no PR text.",
+      "addyosmani": "In a live chat it must ask each round if a different AI model should check too, and runs no outside model tool without your OK. E.g. 'Gemini CLI, Codex CLI, paste it elsewhere, or skip?'"
+     }
+    },
+    {
+     "aspect": "Output",
+     "values": {
+      "pstack": "Verdict, ==no edits==",
+      "addyosmani": "Fixes plus noted ==trade-offs=="
+     },
+     "details": {
+      "pstack": "A report sorted into Act On, Consider, Noted and Dismissed, plus a map of where the models agreed. It never changes your code. E.g. 'Act On: no time limit on a call, raised by 3 of 4 models'.",
+      "addyosmani": "Each finding is sorted: unclear brief, real issue, trade-off or noise. Real issues are changed and checked again. E.g. a real issue that costs more to fix than to live with is written down for you."
+     }
+    },
+    {
+     "aspect": "Calls",
+     "values": {
+      "pstack": "==Four== model reviewers",
+      "addyosmani": "==One== fresh reviewer per round"
+     },
+     "details": {
+      "pstack": "It starts one read-only reviewer per set model, by default Opus, Fable, Sonnet and Haiku, and runs no other skill. E.g. you can change the list of models in a settings file.",
+      "addyosmani": "It starts a reviewer with a clean memory, plus an outside model tool if you pick one. Run it in your main chat, because a helper agent may not be able to start a reviewer. E.g. a confirmed timing bug then goes to its debugging skill."
+     }
+    },
+    {
+     "aspect": "Best size",
+     "values": {
+      "pstack": "A ==branch== or set of files",
+      "addyosmani": "==One decision== at a time"
+     },
+     "details": {
+      "pstack": "It takes a whole branch diff against the main branch, or the files you point at, plus nearby code for context. E.g. all the changes on your feature branch.",
+      "addyosmani": "The piece must be small enough to read in one go, such as one function or a short proposal. A 500-line change is split first. E.g. check the new cache function, not the whole file."
+     }
+    },
+    {
+     "aspect": "Edge",
+     "values": {
+      "pstack": "Agreeing models ==matter most==",
+      "addyosmani": "==Stops== after three rounds"
+     },
+     "details": {
+      "pstack": "A problem two or more models find on their own counts most. Reviewers accept your goal but do attack the way you chose to reach it. E.g. they accept that payments must recover, but may say your retry only hides the real bug.",
+      "addyosmani": "It ends when findings turn trivial, you say 'ship it', or after 3 rounds. If real issues remain after 3, it tells you the work may not be ready. E.g. round three still finds a data race."
+     }
+    }
+   ],
+   "pick": {
+    "pstack": "Stress a finished change",
+    "addyosmani": "Test a choice mid-build"
+   },
+   "sources": [
+    {
+     "label": "pstack interrogate",
+     "url": "https://github.com/michael-denyer/pstack-claude/blob/b0bffae6ed3bc6cef37e5b54cb500fdf00913b5d/plugins/pstack/skills/interrogate/SKILL.md"
+    },
+    {
+     "label": "Addy Osmani doubt-driven-development",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/doubt-driven-development/SKILL.md"
+    }
+   ],
+   "best": {
+    "overall": "addyosmani",
+    "why": "Tests a decision while it can still change",
+    "cases": [
+     {
+      "case": "Finished branch before merge",
+      "winner": "pstack",
+      "why": "Several AI models attack the whole branch"
+     },
+     {
+      "case": "Unsure of a choice you just made",
+      "winner": "addyosmani",
+      "why": "A fresh reviewer tests just that one choice"
+     },
+     {
+      "case": "Plan for a data migration",
+      "winner": "addyosmani",
+      "why": "Checks a short plan before code exists"
+     },
+     {
+      "case": "Team disagrees on a change",
+      "winner": "pstack",
+      "why": "Shows where the AI models agree and differ"
+     },
+     {
+      "case": "Login code just written",
+      "winner": "pstack",
+      "why": "Many models, with a security checklist"
+     }
+    ]
+   },
+   "glossary": {
+    "diff": "The list of lines added and removed by a change. Like tracked changes in a document.",
+    "branch": "A separate copy of the code where you make changes safely. Like a draft kept apart from the final essay.",
+    "claim": "A statement believed true, written in a line or two before it is checked. E.g. 'this cache is safe'.",
+    "trade-off": "A known downside you accept because fixing it costs more. Like taking the slower road to avoid a toll.",
+    "read-only": "Allowed to look but not to change anything. Like a museum visitor.",
+    "CLI": "A tool you run by typing commands. Gemini CLI and Codex CLI run other companies' AI models that way.",
+    "data race": "Two parts changing the same data at once, so the result depends on timing. Like two people editing one sentence."
+   }
+  },
+  {
+   "id": "simplify-code",
+   "topic": "Simplifying code, same behavior",
+   "members": [
+    {
+     "pack": "pstack",
+     "skill": "deslop",
+     "name": "deslop",
+     "url": "https://github.com/michael-denyer/pstack-claude/blob/b0bffae6ed3bc6cef37e5b54cb500fdf00913b5d/plugins/pstack/skills/deslop/SKILL.md",
+     "onMap": true,
+     "strict": 1
+    },
+    {
+     "pack": "addyosmani",
+     "skill": "code-simplification",
+     "name": "code-simplification",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/code-simplification/SKILL.md",
+     "onMap": true,
+     "strict": 2
+    }
+   ],
+   "rows": [
+    {
+     "aspect": "When",
+     "values": {
+      "pstack": "==AI-made clutter== on a branch",
+      "addyosmani": "Working code, ==hard to read=="
+     },
+     "details": {
+      "pstack": "Use it to strip AI-written slop that a branch added, compared with main. The pack's main work mode says to run it before a commit. E.g. a branch adds extra comments and needless try/catch blocks.",
+      "addyosmani": "Use it when code works but is harder to read or change than it should be. It skips code that is already clean or not yet understood. E.g. a working function with ifs nested three deep."
+     }
+    },
+    {
+     "aspect": "Strict",
+     "values": {
+      "pstack": "==Short== list, light rules",
+      "addyosmani": "Behavior must stay ==identical=="
+     },
+     "details": {
+      "pstack": "Three short guardrails: keep behavior unless fixing a clear bug, prefer small edits, and sum up in 1 to 3 sentences. E.g. it trims a clumsy block instead of rewriting the whole file.",
+      "addyosmani": "Outputs, side effects, errors and edge cases must not change, and tests must pass unedited. If unsure, it leaves the code alone. E.g. a cleanup that needs a test rewritten likely changed behavior."
+     }
+    },
+    {
+     "aspect": "Steps",
+     "values": {
+      "pstack": "Read diff, ==remove slop==",
+      "addyosmani": "==Understand== first, then one edit"
+     },
+     "details": {
+      "pstack": "No numbered steps: it checks the diff against main and removes slop in five areas, such as casts to 'any' and deep nesting. E.g. it replaces nested ifs with early returns.",
+      "addyosmani": "It first learns what the code does, who calls it and why, then changes one thing, runs tests and repeats. A failed change is undone. E.g. it reads the git history before removing an odd check."
+     }
+    },
+    {
+     "aspect": "Asks you?",
+     "values": {
+      "pstack": "==No== question step",
+      "addyosmani": "==No==, stays in recent code"
+     },
+     "details": {
+      "pstack": "The skill has no step that asks you anything. It edits, then ends with a very short summary. E.g. 'Removed six extra comments and one needless try/catch.'",
+      "addyosmani": "It has no approval step. By default it sticks to recently changed code and goes wider only if you ask. E.g. it leaves an old messy file alone unless you name it."
+     }
+    },
+    {
+     "aspect": "Output",
+     "values": {
+      "pstack": "Less slop, ==short summary==",
+      "addyosmani": "Small ==tested== changes"
+     },
+     "details": {
+      "pstack": "A cleaner diff plus a summary of one to three sentences. The skill itself does not say to run tests. E.g. the branch loses its odd extra checks and you get two lines saying what went.",
+      "addyosmani": "Small changes you can review one by one, kept apart from feature work, with tests and build passing and no dead code left. E.g. a refactor goes in its own PR, not with the new feature."
+     }
+    },
+    {
+     "aspect": "Calls",
+     "values": {
+      "pstack": "==None==",
+      "addyosmani": "==None==; its command adds review"
+     },
+     "details": {
+      "pstack": "It calls no other skill or agent. Other parts of the pack call it, for example before a commit. E.g. the guide for opening a PR says to run it over the diff before committing.",
+      "addyosmani": "The skill itself calls nothing. The /code-simplify command adds one step: review the result with the pack's code review skill. E.g. you type /code-simplify and the cleaned code is then reviewed."
+     }
+    },
+    {
+     "aspect": "Best size",
+     "values": {
+      "pstack": "One ==branch== of changes",
+      "addyosmani": "Recent code; ==automate== 500+"
+     },
+     "details": {
+      "pstack": "It works on what the current branch added compared with main, and prefers small focused edits over broad rewrites. E.g. the files your feature branch touched, not the whole project.",
+      "addyosmani": "By default it takes recently changed code. If a refactor would touch over 500 lines, it says to use automated tools, not hand edits. E.g. a codemod script does a 600-line change."
+     }
+    },
+    {
+     "aspect": "Edge",
+     "values": {
+      "pstack": "May also fix a ==clear bug==",
+      "addyosmani": "Finds ==why it exists== first"
+     },
+     "details": {
+      "pstack": "It keeps behavior the same unless it is fixing a clear bug, so an obvious fix can go in with the cleanup. E.g. it spots a plain mistake in the new code and corrects it while trimming comments.",
+      "addyosmani": "Before removing anything it learns why it is there, a rule called Chesterton's Fence: know what a fence is for before tearing it down. E.g. an odd retry may cover a flaky service."
+     }
+    }
+   ],
+   "pick": {
+    "pstack": "Strip AI clutter fast",
+    "addyosmani": "Careful refactor with tests"
+   },
+   "sources": [
+    {
+     "label": "pstack deslop",
+     "url": "https://github.com/michael-denyer/pstack-claude/blob/b0bffae6ed3bc6cef37e5b54cb500fdf00913b5d/plugins/pstack/skills/deslop/SKILL.md"
+    },
+    {
+     "label": "Addy Osmani code-simplification",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/code-simplification/SKILL.md"
+    },
+    {
+     "label": "Addy Osmani /code-simplify command",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/.claude/commands/code-simplify.md"
+    }
+   ],
+   "best": {
+    "overall": "addyosmani",
+    "why": "Same behavior, tests after each edit",
+    "cases": [
+     {
+      "case": "AI-written branch before a PR",
+      "winner": "pstack",
+      "why": "Made to strip AI clutter from a branch"
+     },
+     {
+      "case": "Old function nobody can follow",
+      "winner": "addyosmani",
+      "why": "Learns what the code does before editing"
+     },
+     {
+      "case": "Deeply nested but working code",
+      "winner": "addyosmani",
+      "why": "Lists nesting fixes and tests each one"
+     },
+     {
+      "case": "Extra comments and checks",
+      "winner": "pstack",
+      "why": "Targets needless comments and checks"
+     },
+     {
+      "case": "Odd workaround you want gone",
+      "winner": "addyosmani",
+      "why": "Finds out why it exists before removal"
+     }
+    ]
+   },
+   "glossary": {
+    "diff": "The list of lines added and removed by a change. Like tracked changes in a document.",
+    "slop": "Filler that AI tends to add: needless comments, checks and odd style. Like padding in an essay.",
+    "refactor": "Tidying code without changing what it does. Like cleaning your room: same stuff, easier to find.",
+    "try/catch": "Code that traps an error so the program does not crash. Like a net under a tightrope.",
+    "early returns": "Leaving a function as soon as the answer is known, instead of nesting more ifs. Like turning back at a locked door.",
+    "codemod": "A script that makes the same code change in many places. Like find and replace that understands code.",
+    "side effects": "Things code does besides giving back an answer, such as saving a file or sending an email.",
+    "dead code": "Code that nothing uses any more. Like a light switch wired to nothing."
    }
   },
   {
@@ -1824,6 +2610,14 @@
      "url": "https://github.com/obra/superpowers/blob/bb92a77741419a4ab5f06e711a283343f1ada0c3/skills/finishing-a-development-branch/SKILL.md",
      "onMap": false,
      "strict": 3
+    },
+    {
+     "pack": "addyosmani",
+     "skill": "git-workflow-and-versioning",
+     "name": "git-workflow-and-versioning",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/git-workflow-and-versioning/SKILL.md",
+     "onMap": true,
+     "strict": 2
     }
    ],
    "rows": [
@@ -1832,12 +2626,14 @@
      "values": {
       "pstack": "PR is ==messy==",
       "mattpocock": "Writing the ==PR text==",
-      "superpowers": "Work ==done==, tests pass"
+      "superpowers": "Work ==done==, tests pass",
+      "addyosmani": "==Every== code change, as you go"
      },
      "details": {
       "pstack": "Use it when a PR is hard to read: messy commits, an old description, or mixed-up changes. E.g. 14 commits all named 'wip' and 'fix'.",
       "mattpocock": "Use it any time the agent writes the text that explains a PR. E.g. you finished a login feature and need the PR description.",
-      "superpowers": "Use it when the code is finished, tests pass, and you must pick how to add it to the main code. E.g. the feature works and you wonder: merge now, or open a PR?"
+      "superpowers": "Use it when the code is finished, tests pass, and you must pick how to add it to the main code. E.g. the feature works and you wonder: merge now, or open a PR?",
+      "addyosmani": "Use it while you work, not only at the end: committing, branching, fixing conflicts and cutting a release. E.g. your uncommitted work mixes a bug fix and a new feature, and you want clean commits."
      }
     },
     {
@@ -1845,12 +2641,14 @@
      "values": {
       "pstack": "Shows a ==plan== first",
       "mattpocock": "Fixed ==form==, few words",
-      "superpowers": "==Tests== must pass first"
+      "superpowers": "==Tests== must pass first",
+      "addyosmani": "==Checks== before every commit"
      },
      "details": {
       "pstack": "It must show you a plan before it rewrites commits or force-pushes. E.g. 'combine 14 commits into 5, in the order they were built'.",
       "mattpocock": "No intro, short sentences, and only three set sections. E.g. Summary, Evidence, Merge Danger.",
-      "superpowers": "If tests fail, it stops and shows them, and no choices appear until all tests pass. E.g. 2 tests fail, so it does not offer to merge."
+      "superpowers": "If tests fail, it stops and shows them, and no choices appear until all tests pass. E.g. 2 tests fail, so it does not offer to merge.",
+      "addyosmani": "Before each commit it reads the staged changes, looks for secrets, and runs tests, lint and type checks. Each commit does one thing. E.g. a file that mentions 'api_key' is flagged for a closer look."
      }
     },
     {
@@ -1858,12 +2656,14 @@
      "values": {
       "pstack": "Look, plan, ==fix==, double-check",
       "mattpocock": "Fill ==three== sections",
-      "superpowers": "Test, check, ==menu==, do, tidy"
+      "superpowers": "Test, check, ==menu==, do, tidy",
+      "addyosmani": "Build, test, ==commit==, repeat"
      },
      "details": {
       "pstack": "It reads the PR, finds problems, plans a fix, applies it, then checks the code itself did not change. E.g. it compares a fingerprint of all the files before and after.",
       "mattpocock": "It draws a small picture of the change, shows proof before and after, then rates the risk. E.g. a short map of which function calls which, a test failing then passing, and 'one-way door'.",
-      "superpowers": "It runs all tests, checks what kind of folder it is in, offers three choices, does the one you pick, then cleans up. E.g. you pick option 2: push the code and open a PR."
+      "superpowers": "It runs all tests, checks what kind of folder it is in, offers three choices, does the one you pick, then cleans up. E.g. you pick option 2: push the code and open a PR.",
+      "addyosmani": "It builds one small slice, tests it and commits it, then starts the next. After changes it sums up what it did, left alone and worries about. E.g. 'Did not touch auth.ts: similar gap, out of scope'."
      }
     },
     {
@@ -1871,12 +2671,14 @@
      "values": {
       "pstack": "==Yes==, before rewriting commits",
       "mattpocock": "==No==, just writes",
-      "superpowers": "==Always==: pick one of three"
+      "superpowers": "==Always==: pick one of three",
+      "addyosmani": "==No== set question step"
      },
      "details": {
       "pstack": "It only rewrites commits if you ask, or say yes to its plan. E.g. it shows how it will group the commits and waits for your yes.",
       "mattpocock": "The form has no questions, so it writes the PR text right away. E.g. you get the full PR text in one reply.",
-      "superpowers": "You pick: merge, push and open a PR, or leave it. To throw the work away you must ask, then type 'discard'. E.g. it also asks which branch to merge into if it is not sure."
+      "superpowers": "You pick: merge, push and open a PR, or leave it. To throw the work away you must ask, then type 'discard'. E.g. it also asks which branch to merge into if it is not sure.",
+      "addyosmani": "It has no menu or approval step. Doubts go into the change summary for you to check. E.g. 'The new check rejects extra fields. Confirm this is wanted.'"
      }
     },
     {
@@ -1884,12 +2686,14 @@
      "values": {
       "pstack": "Changes ==commits==, not code",
       "mattpocock": "==Nothing==, text only",
-      "superpowers": "Really ==merges== or pushes"
+      "superpowers": "Really ==merges== or pushes",
+      "addyosmani": "Real ==commits==, branches, tags"
      },
      "details": {
       "pstack": "The commit list and PR text change, but the final code must stay exactly the same. E.g. the file fingerprint matches before and after.",
       "mattpocock": "It only writes the PR text. E.g. no commits or code files change.",
-      "superpowers": "It runs real git commands: option 1 merges, then deletes the branch and its extra work folder; option 2 pushes. E.g. 'git merge', then 'git branch -d'."
+      "superpowers": "It runs real git commands: option 1 merges, then deletes the branch and its extra work folder; option 2 pushes. E.g. 'git merge', then 'git branch -d'.",
+      "addyosmani": "It works with git itself: commits, branches, extra work folders and release tags. A failed change goes back to the last commit. E.g. 'git reset --hard HEAD' also wipes any uncommitted edits of yours."
      }
     },
     {
@@ -1897,12 +2701,14 @@
      "values": {
       "pstack": "Cleaner ==commits==, reviewer notes",
       "mattpocock": "One ==PR text==",
-      "superpowers": "Merged, PR, ==or left== alone"
+      "superpowers": "Merged, PR, ==or left== alone",
+      "addyosmani": "Small commits, ==change summary=="
      },
      "details": {
       "pstack": "Tidier commits, a short summary, and a guide to the files that matter. E.g. 'the main logic is in src/retry.ts, the rest is auto-made'.",
       "mattpocock": "A Summary with a picture, Evidence like screenshots or test runs, and a Merge Danger rating. E.g. 'Blast Radius: checkout page'.",
-      "superpowers": "The branch ends in one of three states. E.g. a PR is open and the work folder stays, so you can fix review comments there."
+      "superpowers": "The branch ends in one of three states. E.g. a PR is open and the work folder stays, so you can fix review comments there.",
+      "addyosmani": "Single-purpose commits that explain why, a three-part change summary, and for releases a tag and changelog. It gives no form for PR text. E.g. 'feat: add email validation to registration endpoint'."
      }
     },
     {
@@ -1910,12 +2716,14 @@
      "values": {
       "pstack": "==Medium== to big, messy",
       "mattpocock": "==Any== size",
-      "superpowers": "==Any== finished branch"
+      "superpowers": "==Any== finished branch",
+      "addyosmani": "About ==100 lines== each"
      },
      "details": {
       "pstack": "Good for big or messy PRs. If one is still too big, it says split it instead of polishing it. E.g. a 900-line PR that mixes a cleanup and a new feature.",
       "mattpocock": "Works for tiny and big PRs, because it picks the smallest picture that makes the point. E.g. a one-file fix gets a three-line sketch of what changed.",
-      "superpowers": "Size does not matter; it only decides how the branch lands. E.g. a feature branch you worked on for one day."
+      "superpowers": "Size does not matter; it only decides how the branch lands. E.g. a feature branch you worked on for one day.",
+      "addyosmani": "It aims for about 100 lines per commit or PR, accepts 300 for one logical change, and says to split at about 1000. E.g. a 1000-line change gets broken into smaller ones before review."
      }
     },
     {
@@ -1923,19 +2731,22 @@
      "values": {
       "pstack": "Never ==hides== real changes",
       "mattpocock": "Pictures plus ==undo== rating",
-      "superpowers": "Cleans only ==its own== folders"
+      "superpowers": "Cleans only ==its own== folders",
+      "addyosmani": "==Releases==, but no merge steps"
      },
      "details": {
       "pstack": "It will not hide a real change in how the app works inside a 'cleanup'. E.g. a logic fix must be called out, not quietly squeezed into a tidy commit.",
       "mattpocock": "It uses small diagrams, and says if the change is a one-way door (hard to undo) or a two-way door (easy to undo). E.g. deleting customer data is a one-way door.",
-      "superpowers": "It only deletes extra work folders it made itself, and never forces a delete on its own. E.g. it leaves alone a folder another tool made."
+      "superpowers": "It only deletes extra work folders it made itself, and never forces a delete on its own. E.g. it leaves alone a folder another tool made.",
+      "addyosmani": "It covers version numbers, tags and changelogs. It gives no steps to open or merge a PR or to resolve a conflict, only advice such as merging branches within 1 to 3 days. E.g. a breaking change must raise the first number."
      }
     }
    ],
    "pick": {
     "pstack": "Make PR readable",
     "mattpocock": "Clear PR body fast",
-    "superpowers": "Choose merge or PR"
+    "superpowers": "Choose merge or PR",
+    "addyosmani": "Clean commits while working"
    },
    "sources": [
     {
@@ -1949,6 +2760,10 @@
     {
      "label": "superpowers finishing-a-development-branch",
      "url": "https://github.com/obra/superpowers/blob/bb92a77741419a4ab5f06e711a283343f1ada0c3/skills/finishing-a-development-branch/SKILL.md"
+    },
+    {
+     "label": "Addy Osmani git-workflow-and-versioning",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/git-workflow-and-versioning/SKILL.md"
     }
    ],
    "best": {
@@ -1979,6 +2794,11 @@
       "case": "Solo project, merge locally",
       "winner": "superpowers",
       "why": "Merges, cleans up, deletes the branch"
+     },
+     {
+      "case": "Mixed changes, not committed yet",
+      "winner": "addyosmani",
+      "why": "Says one commit per purpose, with examples"
      }
     ]
    },
@@ -1994,7 +2814,12 @@
     "Merge Danger": "A section that says how risky a merge is. It says how easy it is to undo and what could break.",
     "blast radius": "How much could break if the change goes wrong. E.g. only the settings page, or every customer.",
     "one-way door": "A change you cannot easily undo. Like deleting customer data.",
-    "two-way door": "A change you can easily undo. Like changing a button color."
+    "two-way door": "A change you can easily undo. Like changing a button color.",
+    "staged": "Changes picked to go into the next commit. Like items placed in the box before you tape it shut.",
+    "lint": "A tool that flags style slips and likely mistakes in code. Like a spell-checker.",
+    "tag": "A name stuck on one commit so you can find it again, like v1.0. Like a bookmark in a book.",
+    "changelog": "A list of what changed in each version, written for users. Like release notes for a phone update.",
+    "git reset --hard": "A command that throws away all uncommitted changes. Like reloading an old save and losing what came after."
    }
   },
   {
@@ -2024,6 +2849,14 @@
      "url": "https://github.com/obra/superpowers/blob/bb92a77741419a4ab5f06e711a283343f1ada0c3/skills/using-superpowers/SKILL.md",
      "onMap": false,
      "strict": 3
+    },
+    {
+     "pack": "addyosmani",
+     "skill": "using-agent-skills",
+     "name": "using-agent-skills",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/using-agent-skills/SKILL.md",
+     "onMap": true,
+     "strict": 2
     }
    ],
    "rows": [
@@ -2032,12 +2865,14 @@
      "values": {
       "pstack": "You say ==poteto==",
       "mattpocock": "You ==ask== which skill",
-      "superpowers": "Start of ==every== chat"
+      "superpowers": "Start of ==every== chat",
+      "addyosmani": "Unsure ==which skill== fits"
      },
      "details": {
       "pstack": "It turns on when you say 'poteto' or type /poteto-mode, then picks a playbook for the job. E.g. 'poteto, fix this bug'.",
       "mattpocock": "You type /ask-matt when you forget which skill to use. E.g. 'I have a vague idea. Where do I start?'",
-      "superpowers": "It loads at the start of every chat and makes the agent look for a skill before it replies. E.g. even a quick question to you comes after that check."
+      "superpowers": "It loads at the start of every chat and makes the agent look for a skill before it replies. E.g. even a quick question to you comes after that check.",
+      "addyosmani": "Its description says to use it at session start or when deciding which skill applies. The docs say to preload it only where the tool cannot pick skills itself. E.g. in a tool with no skill picker, it is loaded at the start."
      }
     },
     {
@@ -2045,12 +2880,14 @@
      "values": {
       "pstack": "Names its ==rules==, copies steps",
       "mattpocock": "==Advice== only",
-      "superpowers": "==1%== chance? Must use"
+      "superpowers": "==1%== chance? Must use",
+      "addyosmani": "Firm habits, ==skills as needed=="
      },
      "details": {
       "pstack": "Its reply must name the rules it followed, and it copies the playbook steps into a to-do list word for word. E.g. 'Laziness Protocol: I kept the change to one file'.",
       "mattpocock": "It reads a skill before it recommends it, and it never forces a step. E.g. it says 'try /tdd next' and you decide.",
-      "superpowers": "If there is even a 1% chance a skill fits, the agent must use it. A list of red flags names the excuses to ignore. E.g. 'this is too simple' is one of them."
+      "superpowers": "If there is even a 1% chance a skill fits, the agent must use it. A list of red flags names the excuses to ignore. E.g. 'this is too simple' is one of them.",
+      "addyosmani": "It says to check for a skill before work and follow its steps in order, and calls its six working habits non-negotiable. It also says not every task needs every skill. E.g. a bug fix might need only three of them."
      }
     },
     {
@@ -2058,12 +2895,14 @@
      "values": {
       "pstack": "Pick ==playbook==, list, hand off",
       "mattpocock": "Read, then ==suggest== path",
-      "superpowers": "Check, ==announce==, follow"
+      "superpowers": "Check, ==announce==, follow",
+      "addyosmani": "Find the ==phase==, pick a skill"
      },
      "details": {
       "pstack": "It picks a playbook, copies its steps into a to-do list, and hands the coding to sub-agents. E.g. 'fix this bug' opens the Bug fix playbook.",
       "mattpocock": "It opens the skills it names, then points you to a path through them. E.g. idea, then grill-with-docs, then to-spec, then implement.",
-      "superpowers": "It looks for a skill that fits, says 'Using X to do Y', then follows it exactly. E.g. 'Using brainstorming to plan the login page'."
+      "superpowers": "It looks for a skill that fits, says 'Using X to do Y', then follows it exactly. E.g. 'Using brainstorming to plan the login page'.",
+      "addyosmani": "It works out which development phase the task is in, then follows a decision tree to the matching skill. Several skills can apply in turn. E.g. 'something broke' leads to the debugging-and-error-recovery skill."
      }
     },
     {
@@ -2071,12 +2910,14 @@
      "values": {
       "pstack": "==Rarely==, just does it",
       "mattpocock": "==You== pick each step",
-      "superpowers": "==Skill== first, questions after"
+      "superpowers": "==Skill== first, questions after",
+      "addyosmani": "==Stops== when things clash"
      },
      "details": {
       "pstack": "It goes ahead on anything that can be undone, and stops only before risky moves. E.g. it pauses before a force-push, a deploy, deleting data or messaging customers.",
       "mattpocock": "It lays out the options and you choose, because you type most of the skills it names yourself. E.g. you type /to-spec when you are ready.",
-      "superpowers": "It checks for a skill before asking you anything, but your own instructions always win. E.g. if you say 'skip skills here', it does."
+      "superpowers": "It checks for a skill before asking you anything, but your own instructions always win. E.g. if you say 'skip skills here', it does.",
+      "addyosmani": "It tells the agent to state its assumptions, and to stop and ask when the spec, the code or the needs disagree. E.g. 'I see X in the spec but Y in the existing code. Which one wins?'"
      }
     },
     {
@@ -2084,12 +2925,14 @@
      "values": {
       "pstack": "==Many== other skills",
       "mattpocock": "==None==, only names",
-      "superpowers": "==Any== skill that fits"
+      "superpowers": "==Any== skill that fits",
+      "addyosmani": "Any of ==25== pack skills"
      },
      "details": {
       "pstack": "It can send work to over 20 playbooks plus helper skills. E.g. the how, architect and interrogate skills.",
       "mattpocock": "It names skills for you to type, like /tdd or /code-review, but does not run them itself. E.g. it tells you '/diagnosing-bugs' and you type it.",
-      "superpowers": "It starts whatever skill fits the job. E.g. brainstorming when you build something, systematic-debugging when you fix a bug."
+      "superpowers": "It starts whatever skill fits the job. E.g. brainstorming when you build something, systematic-debugging when you fix a bug.",
+      "addyosmani": "Its decision tree covers the 25 other skills in the pack and says to apply the one that fits, sometimes several in a row. E.g. a new feature can go spec, then plan, then build, then test and review."
      }
     },
     {
@@ -2097,12 +2940,14 @@
      "values": {
       "pstack": "Whole ==job== gets done",
       "mattpocock": "A ==map== of skills",
-      "superpowers": "Skills ==always== used"
+      "superpowers": "Skills ==always== used",
+      "addyosmani": "A skill choice and an ==order=="
      },
      "details": {
       "pstack": "The agent runs a whole playbook from start to end, then writes a short reply. E.g. the reply ends with a link to the PR it opened.",
       "mattpocock": "A written path through the skills, and where to turn off it. E.g. bugs go to /diagnosing-bugs.",
-      "superpowers": "Using skills becomes a hard rule, so every task follows one. E.g. a bug fix always starts with the debugging skill."
+      "superpowers": "Using skills becomes a hard rule, so every task follows one. E.g. a bug fix always starts with the debugging skill.",
+      "addyosmani": "You get the matching skill and, for a whole feature, a typical order of 16 steps that can be shortened. It writes no file of its own. E.g. a bug fix goes to debugging, then a test, then a code review."
      }
     },
     {
@@ -2110,12 +2955,14 @@
      "values": {
       "pstack": "==Heavy== instructions",
       "mattpocock": "==Zero== until typed",
-      "superpowers": "==Small==, loads every chat"
+      "superpowers": "==Small==, loads every chat",
+      "addyosmani": "About ==11KB==, when loaded"
      },
      "details": {
       "pstack": "The main file is about 27KB and points to many more files, so it fills a lot of the agent's memory (my guess from the file size). E.g. that is about 10 pages of rules before work starts.",
       "mattpocock": "The agent cannot start it by itself, so nothing loads until you type it. E.g. a normal chat pays nothing for it.",
-      "superpowers": "The file is small, about 3KB, but it is read at the start of every chat. E.g. about one page, every single time."
+      "superpowers": "The file is small, about 3KB, but it is read at the start of every chat. E.g. about one page, every single time.",
+      "addyosmani": "The file is about 11KB. The plugin does not load it at every start, and the docs warn against preloading it in tools that already pick skills, such as Codex. E.g. there it stays installed and is read only when chosen."
      }
     },
     {
@@ -2123,19 +2970,22 @@
      "values": {
       "pstack": "Playbooks ==send out== helpers",
       "mattpocock": "Only ==you== start it",
-      "superpowers": "Built-in ==excuse== list"
+      "superpowers": "Built-in ==excuse== list",
+      "addyosmani": "Six ==habits== for every skill"
      },
      "details": {
       "pstack": "Each playbook starts helper sub-agents and reviewers, with a fresh helper for each new round. E.g. a fix after review goes to a new helper, not the old one.",
       "mattpocock": "Only a person can run it, and it also explains when to clear or shrink the chat memory. E.g. clear it between tickets so each one starts fresh.",
-      "superpowers": "A table of excuses tells the agent to check for skills anyway. E.g. 'this is just a simple question' is on it."
+      "superpowers": "A table of excuses tells the agent to check for skills anyway. E.g. 'this is just a simple question' is on it.",
+      "addyosmani": "Besides routing, it sets shared habits: state assumptions, ask when confused, push back, keep it simple, stay in scope and show proof. E.g. the agent objects to a plan with a clear flaw, then accepts your informed call."
      }
     }
    ],
    "pick": {
     "pstack": "One-entry workflow",
     "mattpocock": "Map, you choose",
-    "superpowers": "Skills forced every task"
+    "superpowers": "Skills forced every task",
+    "addyosmani": "Phase-by-phase skill map"
    },
    "sources": [
     {
@@ -2149,6 +2999,10 @@
     {
      "label": "superpowers using-superpowers",
      "url": "https://github.com/obra/superpowers/blob/bb92a77741419a4ab5f06e711a283343f1ada0c3/skills/using-superpowers/SKILL.md"
+    },
+    {
+     "label": "Addy Osmani using-agent-skills",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/using-agent-skills/SKILL.md"
     }
    ],
    "best": {
@@ -2190,7 +3044,11 @@
     "PR": "Pull request: asking to add your changes to the main code, so others can check them first. Like handing in homework to be marked.",
     "force-push": "Overwriting the shared online copy of the code. It can wipe out other people's work.",
     "deploy": "Putting new code live, so real users get it. Like opening the doors after a shop renovation.",
-    "autonomous": "Working alone, without stopping to ask you. Like a robot vacuum cleaning while you are out."
+    "autonomous": "Working alone, without stopping to ask you. Like a robot vacuum cleaning while you are out.",
+    "development phase": "A stage of building software, such as defining, planning, building or reviewing. Like the stages of building a house.",
+    "decision tree": "A chart of yes or no branches that leads to one answer. Like a phone menu that routes your call.",
+    "preload": "To put text into the agent's memory before any task asks for it. Like laying every tool on the desk in advance.",
+    "plugin": "An add-on package that installs skills and commands into an AI tool. Like an app added to a phone."
    }
   },
   {
@@ -2212,6 +3070,14 @@
      "url": "https://github.com/obra/superpowers/blob/bb92a77741419a4ab5f06e711a283343f1ada0c3/skills/writing-skills/SKILL.md",
      "onMap": false,
      "strict": 3
+    },
+    {
+     "pack": "addyosmani",
+     "skill": "context-engineering",
+     "name": "context-engineering",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/context-engineering/SKILL.md",
+     "onMap": true,
+     "strict": 2
     }
    ],
    "rows": [
@@ -2219,94 +3085,111 @@
      "aspect": "When",
      "values": {
       "mattpocock": "Any ==agent== instructions file",
-      "superpowers": "New or ==changed== skill"
+      "superpowers": "New or ==changed== skill",
+      "addyosmani": "Set up what the ==agent reads=="
      },
      "details": {
       "mattpocock": "Use it for any file an agent reads for instructions: skills, AGENTS.md, CLAUDE.md. E.g. making your AGENTS.md shorter.",
-      "superpowers": "Use it whenever you make or change a skill, before you share it. E.g. adding a new skill that saves lessons."
+      "superpowers": "Use it whenever you make or change a skill, before you share it. E.g. adding a new skill that saves lessons.",
+      "addyosmani": "Use it to set up a project for AI work, or when the agent ignores your habits or invents things. It covers rules files like CLAUDE.md, not how to write skills. E.g. the agent keeps using patterns you do not."
      }
     },
     {
      "aspect": "Strict",
      "values": {
       "mattpocock": "Sharpen the ==pointer== words",
-      "superpowers": "No skill without ==failing test=="
+      "superpowers": "No skill without ==failing test==",
+      "addyosmani": "Firm rules, ==no file test=="
      },
      "details": {
       "mattpocock": "The words in a pointer decide when the agent opens the file, so fix those words first. E.g. put the key word first: 'Use when writing a PR'.",
-      "superpowers": "You must first watch an agent fail without the skill, even for small edits. Skill text written before that test gets deleted. E.g. adding one line? Test first, or delete it."
+      "superpowers": "You must first watch an agent fail without the skill, even for small edits. Skill text written before that test gets deleted. E.g. adding one line? Test first, or delete it.",
+      "addyosmani": "It never tests your rules file before use. It does have firm rules for the agent: stop and ask when spec and code clash, and treat outside files as untrusted. E.g. the spec says REST but the code uses GraphQL, so it asks."
      }
     },
     {
      "aspect": "Steps",
      "values": {
       "mattpocock": "==Rule book==, no steps",
-      "superpowers": "Test, write, ==stress-test==, patch"
+      "superpowers": "Test, write, ==stress-test==, patch",
+      "addyosmani": "==Five layers== of context"
      },
      "details": {
       "mattpocock": "There is no fixed order of steps. It is a list of rules on pointers, layout, clear 'done' checks, key words and cutting. E.g. you read the rule on cutting, then trim your file.",
-      "superpowers": "Run an agent without the skill, write the skill, test it under pressure, then block the excuses it found. It copies the test-first loop. E.g. the agent says 'no time to test', so you add a line that answers that excuse."
+      "superpowers": "Run an agent without the skill, write the skill, test it under pressure, then block the excuses it found. It copies the test-first loop. E.g. the agent says 'no time to test', so you add a line that answers that excuse.",
+      "addyosmani": "It sorts context into five layers, from the rules file that always stays to chat history that piles up, and says what to load when. E.g. when working on login, load only the login part of the spec."
      }
     },
     {
      "aspect": "Calls",
      "values": {
       "mattpocock": "One ==extra file==",
-      "superpowers": "==Helpers== and test skill"
+      "superpowers": "==Helpers== and test skill",
+      "addyosmani": "==No== skill, one shared file"
      },
      "details": {
       "mattpocock": "Advice just for skills sits in a second file, SKILL-MECHANICS.md. Nothing else is called. E.g. it covers who can start a skill: you, the agent, or both.",
-      "superpowers": "It requires the test-driven-development skill, and runs helper sub-agents through pressure tests. E.g. a helper is told 'you only have 5 minutes' to see if it skips the rule."
+      "superpowers": "It requires the test-driven-development skill, and runs helper sub-agents through pressure tests. E.g. a helper is told 'you only have 5 minutes' to see if it skips the rule.",
+      "addyosmani": "It starts no other skill or sub-agent. It points to one file on search commands, and lists optional tool servers for richer context. E.g. a tool server that fetches library documents when needed."
      }
     },
     {
      "aspect": "Cost",
      "values": {
       "mattpocock": "==Low==: read and edit",
-      "superpowers": "==High==: runs test agents"
+      "superpowers": "==High==: runs test agents",
+      "addyosmani": "==Low==: write one file"
      },
      "details": {
       "mattpocock": "You read two files and edit, with no test runs (my guess). E.g. a few minutes to trim one file.",
-      "superpowers": "Every skill needs runs without it, then pressure runs with helper agents (my guess). E.g. several helper agents, each run more than once."
+      "superpowers": "Every skill needs runs without it, then pressure runs with helper agents (my guess). E.g. several helper agents, each run more than once.",
+      "addyosmani": "The main work is writing one rules file and picking files for each task, with no test runs (a guess from the steps). The skill says 10 minutes on it saves hours. E.g. drafting a first CLAUDE.md."
      }
     },
     {
      "aspect": "Best size",
      "values": {
       "mattpocock": "==Short== always-loaded lines",
-      "superpowers": "Skills under ==500 words=="
+      "superpowers": "Skills under ==500 words==",
+      "addyosmani": "Under ==2,000 lines== per task"
      },
      "details": {
       "mattpocock": "Every word in a line the agent always sees costs a little on every reply, so cut hard. E.g. one short line that points to a long doc.",
-      "superpowers": "Aim for under 150 words for getting-started skills, under 200 for skills loaded often, and under 500 for the rest. E.g. a skill that fits on one screen."
+      "superpowers": "Aim for under 150 words for getting-started skills, under 200 for skills loaded often, and under 500 for the rest. E.g. a skill that fits on one screen.",
+      "addyosmani": "The limit is on what the agent reads per task, not on one file: aim under 2,000 lines, and over 5,000 off-topic lines lose focus. E.g. show one similar example from the code, not every file."
      }
     },
     {
      "aspect": "Output",
      "values": {
       "mattpocock": "Sharper ==pointers==, shorter doc",
-      "superpowers": "==Tested== skill, excuse table"
+      "superpowers": "==Tested== skill, excuse table",
+      "addyosmani": "==Rules file== and focused context"
      },
      "details": {
       "mattpocock": "Rewritten trigger lines and a trimmed file. E.g. two lines that mean the same thing become one.",
-      "superpowers": "A skill proven against real failed runs, with answers to the usual excuses. E.g. 'Excuse: no time to test. Answer: fixing it later costs more.'"
+      "superpowers": "A skill proven against real failed runs, with answers to the usual excuses. E.g. 'Excuse: no time to test. Answer: fixing it later costs more.'",
+      "addyosmani": "A rules file with tech stack, build commands, code habits and limits, plus a tight set of files per task. It has no method for trimming an old rules file. E.g. 'Build: npm run build' is written into the file."
      }
     },
     {
      "aspect": "Edge",
      "values": {
       "mattpocock": "One trigger per ==case==",
-      "superpowers": "Description says ==when== only"
+      "superpowers": "Description says ==when== only",
+      "addyosmani": "Ready ==CLAUDE.md template=="
      },
      "details": {
       "mattpocock": "Words that name the same case are merged into one, and it says what to do, not what to avoid. E.g. 'write one-line comments' instead of 'no long comments'.",
-      "superpowers": "The description must say when to use the skill, never sum up its steps, because agents follow the summary and skip the rest. E.g. a description saying 'review between tasks' made an agent do one review instead of two."
+      "superpowers": "The description must say when to use the skill, never sum up its steps, because agents follow the summary and skip the rest. E.g. a description saying 'review between tasks' made an agent do one review instead of two.",
+      "addyosmani": "It gives a fill-in template: tech stack, commands, code habits, limits and one code example. It also names the matching file for Cursor, Windsurf, Copilot and Codex. E.g. you swap in your own build command and save the file."
      }
     }
    ],
    "pick": {
     "mattpocock": "Sharp trigger pointers",
-    "superpowers": "Tested against failure"
+    "superpowers": "Tested against failure",
+    "addyosmani": "First rules file setup"
    },
    "sources": [
     {
@@ -2316,6 +3199,10 @@
     {
      "label": "superpowers writing-skills",
      "url": "https://github.com/obra/superpowers/blob/bb92a77741419a4ab5f06e711a283343f1ada0c3/skills/writing-skills/SKILL.md"
+    },
+    {
+     "label": "Addy Osmani context-engineering",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/context-engineering/SKILL.md"
     }
    ],
    "best": {
@@ -2346,6 +3233,11 @@
       "case": "Cleaning stale CLAUDE.md",
       "winner": "mattpocock",
       "why": "Cuts old lines, one home per rule"
+     },
+     {
+      "case": "New project with no rules file",
+      "winner": "addyosmani",
+      "why": "Gives a CLAUDE.md template to fill in"
      }
     ]
    },
@@ -2361,7 +3253,11 @@
     "excuse table": "A list of excuses an agent gives for skipping a rule, each with an answer. Like a parent's replies to 'just five more minutes'.",
     "test-first": "Write the test before the thing it checks. Like deciding what a clean room looks like before you start cleaning.",
     "test-driven-development": "The skill that teaches test-first coding. Write a failing test, make it pass, then tidy up.",
-    "stress-test": "Testing something under tough conditions to see if it breaks. Like shaking a shelf to check it holds."
+    "stress-test": "Testing something under tough conditions to see if it breaks. Like shaking a shelf to check it holds.",
+    "rules file": "A file of standing instructions the agent reads in a project, such as CLAUDE.md. Like house rules on the fridge.",
+    "context": "Everything the agent can see right now: files, rules and chat. Like the papers spread on a desk.",
+    "spec": "The written description of what to build. Like the order slip a waiter brings to the kitchen.",
+    "tool server": "An add-on program that gives the agent extra information or abilities. Like a reference desk it can call."
    }
   },
   {
