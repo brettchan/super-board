@@ -25,6 +25,14 @@
    {
     "label": "Getting started (commands to skills)",
     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/docs/getting-started.md"
+   },
+   {
+    "label": "Codex setup",
+    "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/docs/codex-setup.md"
+   },
+   {
+    "label": "Cursor setup",
+    "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/docs/cursor-setup.md"
    }
   ],
   "countNote": "All 26 skills in skills/ (25 lifecycle skills plus the using-agent-skills meta-skill). Not mapped as nodes: 5 agent personas, 10 slash commands and the shared reference checklists. The /webperf command runs a persona, not a skill. Short commands such as /spec need the Claude Code plugin; with a skills-only install, or in Codex, call the skill by its own name.",
@@ -622,6 +630,10 @@
     "When the direction is already chosen and needs a spec → [[spec-driven-development]]"
    ],
    "whatItIs": "A **guided brainstorm** that widens a rough idea into options, then narrows them to one direction worth building.",
+   "platformNotes": [
+    "**Claude Code:** the skill asks its questions with `AskUserQuestion`, a Claude Code tool.",
+    "**Codex and Cursor:** the skill names no replacement tool. Expect the questions as normal chat messages (our reading, not tested)."
+   ],
    "howItWorks": [
     "It restates your idea as a \"How Might We\" question, a way to frame the problem.",
     "It asks 3 to 5 questions. It does not go on until it knows **who** it is for and what success looks like.",
@@ -691,6 +703,11 @@
     "When you have a rough idea and want options first → [[idea-refine]]"
    ],
    "whatItIs": "It writes down **what to build, why, and how you will know it is done**. You approve it before any code.",
+   "platformNotes": [
+    "**Claude Code:** `/spec` needs the agent-skills plugin.",
+    "**Codex:** no short command. Type `@spec-driven-development`.",
+    "**Cursor:** no short command. Ask for the skill by name: \"Use the spec-driven-development skill\"."
+   ],
    "howItWorks": [
     "It asks questions until requirements are concrete, and lists its assumptions for you to correct.",
     "If one request bundles separately testable parts, you approve a **capability map** (parts and build order) before any spec.",
@@ -773,6 +790,12 @@
     "When you want a CI (automated checks) pipeline built instead → [[ci-cd-and-automation]]"
    ],
    "whatItIs": "It records this project's **quality bar** (minimum standards), with numbers, in `CONSTRAINTS.md`. Its guard step then checks a change for anything that quietly lowers the bar.",
+   "platformNotes": [
+    "**Claude Code:** `/constraints` needs the agent-skills plugin.",
+    "**Codex:** no short command. Type `@constraint-driven-development`.",
+    "**Cursor:** no short command. Ask for the skill by name: \"Use the constraint-driven-development skill\".",
+    "In Codex and Cursor, `/constraints check`, `guard` and `ratchet` do not exist either. Ask for the same check in plain words."
+   ],
    "howItWorks": [
     "It reads your stack, tests, linters and CI first. It does not ask what it can read.",
     "It asks **at most four** questions, one at a time, with defaults. Unattended runs skip them and apply the floor.",
@@ -846,6 +869,11 @@
     "When the spec already has well-defined tasks → [[incremental-implementation]]"
    ],
    "whatItIs": "It breaks a spec into **small, ordered tasks**, each with a way to check that it is done.",
+   "platformNotes": [
+    "**Claude Code:** `/agent-skills:plan` needs the agent-skills plugin.",
+    "**Codex:** no short command. Type `@planning-and-task-breakdown`.",
+    "**Cursor:** no short command. Ask for the skill by name: \"Use the planning-and-task-breakdown skill\"."
+   ],
    "howItWorks": [
     "It reads the spec and code first, and writes **no code** while planning.",
     "It maps what depends on what, and puts foundations first.",
@@ -919,6 +947,12 @@
     "When you want ==the whole plan== built in one approved run → [[incremental-implementation]]"
    ],
    "whatItIs": "A way of **slicing work**: build one thin working piece, check it, commit it, then take the next. It sets the slices; [[test-driven-development]] sets the failing-test-first rule.",
+   "platformNotes": [
+    "**Claude Code:** `/build` needs the agent-skills plugin.",
+    "**Codex:** no short command. Type `@incremental-implementation`.",
+    "**Cursor:** no short command. Ask for the skill by name: \"Use the incremental-implementation skill\".",
+    "In Codex and Cursor, `/build auto` does not exist either. To get what `/build` does, ask for this skill together with [[test-driven-development]]."
+   ],
    "howItWorks": [
     "Cut a thin slice: one full path, the API contract first, or the riskiest part. Then implement, test, verify, commit.",
     "Keep the build and tests passing. Touch only what the task needs, and keep unfinished features behind a flag (off switch).",
@@ -1000,6 +1034,12 @@
     "When you ask to add tests or fix a function, even pasted inline → [[test-driven-development]]"
    ],
    "whatItIs": "**Test-first** working: write a test that fails, write just enough code to pass it, then tidy up. For bugs, the test proves the bug exists.",
+   "platformNotes": [
+    "**Claude Code:** `/test` needs the agent-skills plugin.",
+    "**Codex:** no short command. Type `@test-driven-development`.",
+    "**Cursor:** no short command. Ask for the skill by name: \"Use the test-driven-development skill\".",
+    "For browser issues in Codex or Cursor, also ask for [[browser-testing-with-devtools]]. `/test` adds it for you."
+   ],
    "howItWorks": [
     "Find how this repo tests: its tools, commands and test policy. Never assume a default like `npm test`.",
     "**RED**, then **GREEN**: write a test that fails, then the minimum code to pass it. Refactor and rerun tests.",
@@ -1203,6 +1243,10 @@
     "When a plan needs stress-testing for hidden ways to fail → [[doubt-driven-development]]"
    ],
    "whatItIs": "A **fresh reviewer**, without your chat history, tries to disprove a key decision while it is still cheap to change.",
+   "platformNotes": [
+    "**Claude Code:** the pack's reviewer agents can act as the fresh reviewer.",
+    "**Codex and Cursor:** they do not load those agents. Give the skill's review prompt to a separate agent or a new chat instead."
+   ],
    "howItWorks": [
     "It is for non-trivial decisions, such as new branching logic, crossing module boundaries or irreversible changes. Not for renames.",
     "It writes down the claim and why it matters.",
@@ -1396,6 +1440,11 @@
     "When you must ==prove a fix works== in the browser → [[browser-testing-with-devtools]]"
    ],
    "whatItIs": "It lets the agent inspect a live page through **Chrome DevTools MCP** (a tool link to Chrome's developer tools). It reads page structure, console, network and performance.",
+   "platformNotes": [
+    "**All three** need the `chrome-devtools` MCP server set up first.",
+    "**Claude Code:** the skill shows the setup, in `.mcp.json`.",
+    "**Codex and Cursor:** the skill gives no setup steps for them. Add the same server in that tool's own MCP settings."
+   ],
    "howItWorks": [
     "Needs the `chrome-devtools` MCP server. By default use its own profile or `--isolated` (temporary), not your daily Chrome.",
     "If login is needed, prefer a test-only profile. Before attaching to your real one, close unrelated tabs; detach afterwards.",
@@ -1521,6 +1570,12 @@
     "When a bug fix and its new test need checking → [[code-review-and-quality]]"
    ],
    "whatItIs": "A review of **one change** on five points: correctness, readability, architecture (how it fits the design), security and speed.",
+   "platformNotes": [
+    "**Claude Code:** `/agent-skills:review` needs the agent-skills plugin.",
+    "**Codex:** no short command. Type `@code-review-and-quality`.",
+    "**Cursor:** no short command. Ask for the skill by name: \"Use the code-review-and-quality skill\".",
+    "In Codex or Cursor, also ask for [[security-and-hardening]] and [[performance-optimization]] if you want them. The slash command adds them for you."
+   ],
    "howItWorks": [
     "It first learns what the change is for, then reads the tests before the code.",
     "It tests the tests: on a clean checkout, flip one new condition, run them, restore. Still passing is a finding.",
@@ -1589,6 +1644,12 @@
     "When the code is already clean, or about to be rewritten → leave it alone"
    ],
    "whatItIs": "It makes working code **easier to read and change** without changing what it does. The goal is faster understanding, not fewer lines.",
+   "platformNotes": [
+    "**Claude Code:** `/code-simplify` needs the agent-skills plugin.",
+    "**Codex:** no short command. Type `@code-simplification`.",
+    "**Cursor:** no short command. Ask for the skill by name: \"Use the code-simplification skill\".",
+    "In Codex or Cursor, ask for [[code-review-and-quality]] afterwards. `/code-simplify` adds it for you."
+   ],
    "howItWorks": [
     "It first learns the code's job, callers, edge cases, tests and history, so it knows why the code exists.",
     "==Behavior must stay identical==: outputs, side effects, ordering and errors. If unsure, it does not make the change.",
@@ -1800,6 +1861,12 @@
     "When you need to build new UI from scratch instead → [[frontend-ui-engineering]]"
    ],
    "whatItIs": "It **audits an interface that already exists** and repairs the violations it verifies. The target is WCAG 2.2 AA, level AA of the web accessibility guidelines.",
+   "platformNotes": [
+    "**Claude Code:** `/a11y` needs the agent-skills plugin.",
+    "**Codex:** no short command. Type `@accessibility-engineering`.",
+    "**Cursor:** no short command. Ask for the skill by name: \"Use the accessibility-engineering skill\".",
+    "The `accessibility-auditor` agent is set up for Claude Code only. Codex and Cursor do not load it, so there the skill's own checks run in your chat."
+   ],
    "howItWorks": [
     "It runs pinned axe-core and pa11y tools, then inspects each violation in the browser to rule out false alarms.",
     "**Manual testing is mandatory**: keyboard, screen reader (VoiceOver or NVDA) and visual checks such as contrast and 200% zoom.",
@@ -2216,6 +2283,12 @@
     "When you want a ==go or no-go decision== → [[shipping-and-launch]]"
    ],
    "whatItIs": "A **launch routine**: check readiness, release to a few users first, watch the numbers, and be ready to undo.",
+   "platformNotes": [
+    "**Claude Code:** `/ship` needs the agent-skills plugin.",
+    "**Codex:** no short command. Type `@shipping-and-launch`.",
+    "**Cursor:** no short command. Ask for the skill by name: \"Use the shipping-and-launch skill\".",
+    "The three reviewer agents are set up for Claude Code only. Codex and Cursor do not load them, so there you get the skill's checklist without the parallel review."
+   ],
    "howItWorks": [
     "Run the pre-launch checklist: code quality, security, performance, accessibility, infrastructure and documentation.",
     "Write the rollback plan ==before you deploy==, with triggers, steps and what happens to the database and new data.",

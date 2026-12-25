@@ -369,6 +369,7 @@ window.SMPLAT={"claude-code": "<svg class=\"pi pi-claude-code\" viewBox=\"0 0 24
  function skillModel(id){var s=SK[id],st=PACK.skillStage[id]||'anytime',B=[];
   var tags=[[s.command||s.name,1]];if(s.trigger)tags.push([s.trigger]);tags.push([st==='anytime'?L.anytime:SN[st]]);if(s.sourceStage)tags.push([s.sourceStage]);(s.platforms||[]).forEach(function(p){tags.push([PL[p]||p,0,p])});
   B.push({label:'When to use it',key:'when',type:'when',v:whenList(s.when)});B.push({label:'What it is',key:'is',type:'p',v:s.whatItIs});
+  if(s.platformNotes&&s.platformNotes.length)B.push({label:'Platform differences',key:'grp',type:'ul',v:s.platformNotes});
   if(s.howItWorks)B.push({label:'How it works',key:'how',type:'ol',v:s.howItWorks});
   if(s.example){var e=s.example;B.push({label:'Example',key:'ex',type:'example',note:'Example',v:[['Situation',e.situation],['You type',e.youType,'code'],['What happens',e.whatHappens],['You get',e.youGet]]})}
   if(s.behindTheScenes)B.push({label:'Behind the scenes',key:'bts',type:'flows',v:s.behindTheScenes.map(function(f){return f.filter(function(x){return x!=='→'})})});
