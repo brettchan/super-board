@@ -1,0 +1,2538 @@
+{
+ "meta": {
+  "id": "addyosmani",
+  "name": "Addy Osmani skills map",
+  "version": "agent-skills v0.6.21 (plugin.json), commit 702dac3",
+  "tagline": "Production-grade engineering skills for AI coding agents, from spec to ship. Short commands such as /spec come with the Claude Code plugin. In Cursor or Codex, call the skill by its name.",
+  "authors": "Addy Osmani (@addyosmani)",
+  "sources": [
+   {
+    "label": "addyosmani/agent-skills (GitHub, MIT)",
+    "url": "https://github.com/addyosmani/agent-skills"
+   },
+   {
+    "label": "README (overview, all 26 skills)",
+    "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/README.md"
+   },
+   {
+    "label": "using-agent-skills SKILL.md (router and lifecycle)",
+    "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/using-agent-skills/SKILL.md"
+   },
+   {
+    "label": "plugin.json manifest",
+    "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/.claude-plugin/plugin.json"
+   },
+   {
+    "label": "Getting started (commands to skills)",
+    "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/docs/getting-started.md"
+   },
+   {
+    "label": "Codex setup",
+    "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/docs/codex-setup.md"
+   },
+   {
+    "label": "Cursor setup",
+    "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/docs/cursor-setup.md"
+   }
+  ],
+  "countNote": "All 26 skills in skills/ (25 lifecycle skills plus the using-agent-skills meta-skill). Not mapped as nodes: 5 agent personas, 10 slash commands and the shared reference checklists. The /webperf command runs a persona, not a skill. Short commands such as /spec need the Claude Code plugin; with a skills-only install, or in Codex, call the skill by its own name.",
+  "nav": "addyosmani",
+  "logo": ""
+ },
+ "stages": [
+  {
+   "id": "plan",
+   "name": "Plan",
+   "coverage": "full",
+   "principle": "Get from a vague wish to a **written spec, small tasks and a quality bar**. ==Spec before code.== Covers Addy's Define and Plan phases.",
+   "when": [
+    "When you do not know what you want yet → you are in Plan: interview-me",
+    "When you know what to build → you are in Plan: /spec",
+    "When the spec is approved → you are in Plan: /agent-skills:plan"
+   ],
+   "sources": [
+    {
+     "label": "README (Commands)",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/README.md"
+    },
+    {
+     "label": "using-agent-skills SKILL.md (Skill Discovery)",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/using-agent-skills/SKILL.md"
+    }
+   ]
+  },
+  {
+   "id": "design",
+   "name": "Design",
+   "coverage": "partial",
+   "principle": "Settle the **contracts** and record the **reasons**. ==What is public is hard to take back.== Addy has no Design phase; these two skills come from Build and Ship.",
+   "when": [
+    "When others will depend on your interface → you are in Design: api-and-interface-design",
+    "When a decision is costly to reverse → you are in Design: documentation-and-adrs"
+   ],
+   "sources": [
+    {
+     "label": "README (All 26 Skills)",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/README.md"
+    },
+    {
+     "label": "api-and-interface-design SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/api-and-interface-design/SKILL.md"
+    },
+    {
+     "label": "documentation-and-adrs SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/documentation-and-adrs/SKILL.md"
+    }
+   ]
+  },
+  {
+   "id": "build",
+   "name": "Build",
+   "coverage": "full",
+   "principle": "Write code in **thin, tested slices**. ==One slice at a time.==",
+   "when": [
+    "When you have a task list → you are in Build: /build",
+    "When you want a failing test first → you are in Build: /test",
+    "When the slice has a user interface → you are in Build: frontend-ui-engineering"
+   ],
+   "sources": [
+    {
+     "label": "README (Build)",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/README.md"
+    },
+    {
+     "label": "/build command",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/.claude/commands/build.md"
+    },
+    {
+     "label": "/test command",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/.claude/commands/test.md"
+    }
+   ]
+  },
+  {
+   "id": "test",
+   "name": "Test",
+   "coverage": "full",
+   "principle": "Prove it works, then **review before merge**. ==\"Seems right\" is never enough.== Covers Addy's Verify and Review phases.",
+   "when": [
+    "When something broke → you are in Test: debugging-and-error-recovery",
+    "When a change is ready to merge → you are in Test: /agent-skills:review",
+    "When you audit an interface for accessibility → you are in Test: /a11y"
+   ],
+   "sources": [
+    {
+     "label": "README (Verify, Review)",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/README.md"
+    },
+    {
+     "label": "using-agent-skills SKILL.md (Verify, Don't Assume L112-114)",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/using-agent-skills/SKILL.md"
+    }
+   ]
+  },
+  {
+   "id": "deploy",
+   "name": "Deploy",
+   "coverage": "full",
+   "principle": "Put gates in the pipeline and launch in **small, reversible** steps. ==Faster is safer.==",
+   "when": [
+    "When every change should be checked by a machine → you are in Deploy: ci-cd-and-automation",
+    "When you are about to launch → you are in Deploy: /ship"
+   ],
+   "sources": [
+    {
+     "label": "README (Ship)",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/README.md"
+    },
+    {
+     "label": "/ship command",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/.claude/commands/ship.md"
+    },
+    {
+     "label": "ci-cd-and-automation SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/ci-cd-and-automation/SKILL.md"
+    }
+   ]
+  },
+  {
+   "id": "maintain",
+   "name": "Maintain",
+   "coverage": "partial",
+   "principle": "Remove what no longer earns its keep. ==Code is a liability.== Addy has no Maintain phase; this skill comes from Ship.",
+   "when": [
+    "When an old system must go → you are in Maintain: deprecation-and-migration"
+   ],
+   "gap": "No skill for sorting incoming issues or for learning from past agent sessions.",
+   "sources": [
+    {
+     "label": "deprecation-and-migration SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/deprecation-and-migration/SKILL.md"
+    },
+    {
+     "label": "README (Ship)",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/README.md"
+    }
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "id": "find-intent",
+   "stage": "plan",
+   "name": "Find out what you want",
+   "blurb": "Pull out the real need, then shape the idea.",
+   "principle": "Know what you want **before** any spec. ==First the intent, then the options.==",
+   "when": [
+    "When you are not sure what you want → start with interview-me",
+    "When you have a rough concept and want variants → idea-refine"
+   ],
+   "chain": [
+    "interview-me",
+    "idea-refine"
+   ],
+   "chainWhy": "The pack's lifecycle list puts interview-me first and idea-refine second (using-agent-skills L147-148). interview-me hands off to idea-refine only when the intent still needs scoping (L190); a concrete intent goes straight to the spec.",
+   "sources": [
+    {
+     "label": "using-agent-skills SKILL.md (Lifecycle Sequence L147-148)",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/using-agent-skills/SKILL.md"
+    },
+    {
+     "label": "interview-me SKILL.md (Interaction with Other Skills L190-191)",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/interview-me/SKILL.md"
+    }
+   ],
+   "nodeCount": 2,
+   "chainInferred": "sourced"
+  },
+  {
+   "id": "spec-to-tasks",
+   "stage": "plan",
+   "name": "Write the spec, split the work",
+   "blurb": "Agree on a written spec, then cut it into small tasks.",
+   "principle": "==No code before an approved spec.== Then small tasks, each with its own check.",
+   "when": [
+    "When you start a new project, feature or big change → start with spec-driven-development",
+    "When you have a spec and need tasks → planning-and-task-breakdown"
+   ],
+   "chain": [
+    "spec-driven-development",
+    "planning-and-task-breakdown"
+   ],
+   "chainWhy": "spec-driven-development stops after the spec and waits for your approval; planning starts only in a later turn (L177). The lifecycle list gives the same order (using-agent-skills L149-150).",
+   "sources": [
+    {
+     "label": "spec-driven-development SKILL.md (approval gate L177)",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/spec-driven-development/SKILL.md"
+    },
+    {
+     "label": "using-agent-skills SKILL.md (Lifecycle Sequence L149-150)",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/using-agent-skills/SKILL.md"
+    }
+   ],
+   "nodeCount": 2,
+   "chainInferred": "sourced"
+  },
+  {
+   "id": "quality-bar",
+   "stage": "plan",
+   "name": "Set the quality bar",
+   "blurb": "Write down the standards every change must meet.",
+   "principle": "Decide the bar **once**, write it down, and ==stop anyone quietly lowering it==.",
+   "when": [
+    "When no quality bar is written down → constraint-driven-development",
+    "When an agent silences checks to get to green → constraint-driven-development"
+   ],
+   "chain": [
+    "constraint-driven-development"
+   ],
+   "chainWhy": "One skill on its own. The pack's lifecycle list does not give it a step number.",
+   "sources": [
+    {
+     "label": "constraint-driven-development SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/constraint-driven-development/SKILL.md"
+    },
+    {
+     "label": "using-agent-skills SKILL.md (Skill Discovery L22)",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/using-agent-skills/SKILL.md"
+    }
+   ],
+   "nodeCount": 1,
+   "chainInferred": "sourced"
+  },
+  {
+   "id": "shape-interfaces",
+   "stage": "design",
+   "name": "Shape the interfaces",
+   "blurb": "Agree on the contract before the code behind it.",
+   "principle": "==Contract first.== Whatever users can see, they will come to depend on.",
+   "when": [
+    "When you design an API, a module boundary or component props → api-and-interface-design"
+   ],
+   "chain": [
+    "api-and-interface-design"
+   ],
+   "chainWhy": "One skill on its own. Addy files it under Build; this map puts it in Design because it settles the contract.",
+   "sources": [
+    {
+     "label": "api-and-interface-design SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/api-and-interface-design/SKILL.md"
+    },
+    {
+     "label": "README (All 26 Skills)",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/README.md"
+    }
+   ],
+   "nodeCount": 1,
+   "chainInferred": "sourced"
+  },
+  {
+   "id": "record-why",
+   "stage": "design",
+   "name": "Record the why",
+   "blurb": "Write down decisions while the reasons are fresh.",
+   "principle": "Code shows **what** was built. ==Docs keep the why.==",
+   "when": [
+    "When you make an architecture decision → documentation-and-adrs",
+    "When docs no longer match the code → documentation-and-adrs"
+   ],
+   "chain": [
+    "documentation-and-adrs"
+   ],
+   "chainWhy": "One skill on its own. Addy files it under Ship; this map puts it in Design because its core output is the decision record. It is also used later, when you ship.",
+   "sources": [
+    {
+     "label": "documentation-and-adrs SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/documentation-and-adrs/SKILL.md"
+    },
+    {
+     "label": "README (All 26 Skills)",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/README.md"
+    }
+   ],
+   "nodeCount": 1,
+   "chainInferred": "sourced"
+  },
+  {
+   "id": "build-slices",
+   "stage": "build",
+   "name": "Build in thin slices",
+   "blurb": "One small piece at a time, with tests.",
+   "principle": "Build **one thin slice**, prove it, save it, repeat. ==Never a big bang.==",
+   "when": [
+    "When you have a task to build → start with incremental-implementation",
+    "When you write logic or fix a bug → test-driven-development"
+   ],
+   "chain": [
+    "incremental-implementation",
+    "test-driven-development"
+   ],
+   "chainWhy": "The /build command runs both together, so they overlap. The arrow follows the feature sequence in using-agent-skills (L138).",
+   "sources": [
+    {
+     "label": "/build command (L6)",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/.claude/commands/build.md"
+    },
+    {
+     "label": "using-agent-skills SKILL.md (Skill Rules L138)",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/using-agent-skills/SKILL.md"
+    }
+   ],
+   "nodeCount": 2,
+   "chainInferred": "sourced"
+  },
+  {
+   "id": "build-support",
+   "stage": "build",
+   "name": "Add what the slice needs",
+   "blurb": "Official docs, UI rules, or telemetry.",
+   "principle": "Pick only what this slice needs. ==They support the build; they do not replace it.==",
+   "when": [
+    "When framework facts must be right → source-driven-development",
+    "When the slice has a user interface → frontend-ui-engineering",
+    "When it will run in production → observability-and-instrumentation"
+   ],
+   "chain": [
+    "source-driven-development",
+    "frontend-ui-engineering",
+    "observability-and-instrumentation"
+   ],
+   "chainWhy": "Three independent helpers around the build. The router nests the first two under 'Implementing code' (using-agent-skills L24-29). Observability runs in parallel with the build, not after it (L154). Grouping them together is inferred.",
+   "sources": [
+    {
+     "label": "using-agent-skills SKILL.md (Skill Discovery L24-29)",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/using-agent-skills/SKILL.md"
+    },
+    {
+     "label": "using-agent-skills SKILL.md (Lifecycle Sequence L154)",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/using-agent-skills/SKILL.md"
+    },
+    {
+     "label": "observability-and-instrumentation SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/observability-and-instrumentation/SKILL.md"
+    }
+   ],
+   "nodeCount": 3,
+   "chainInferred": "inferred",
+   "parallel": true
+  },
+  {
+   "id": "prove-and-fix",
+   "stage": "test",
+   "name": "Prove it runs, fix what broke",
+   "blurb": "Look at the live page; track down failures.",
+   "principle": "Use **evidence from the running system**. ==Do not guess.==",
+   "when": [
+    "When it runs in a browser → browser-testing-with-devtools",
+    "When tests fail or something breaks → debugging-and-error-recovery"
+   ],
+   "chain": [
+    "browser-testing-with-devtools",
+    "debugging-and-error-recovery"
+   ],
+   "chainWhy": "Two separate entry points: Addy's Verify phase. Neither one calls the other.",
+   "sources": [
+    {
+     "label": "README (Verify)",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/README.md"
+    },
+    {
+     "label": "using-agent-skills SKILL.md (Skill Discovery L31-32)",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/using-agent-skills/SKILL.md"
+    }
+   ],
+   "nodeCount": 2,
+   "chainInferred": "sourced",
+   "parallel": true
+  },
+  {
+   "id": "review-change",
+   "stage": "test",
+   "name": "Review, then simplify",
+   "blurb": "Check the whole change before merge.",
+   "principle": "The change must ==leave the code healthier==. Then remove complexity it does not need.",
+   "when": [
+    "When a change is ready to merge → start with code-review-and-quality",
+    "When code works but is hard to read → code-simplification"
+   ],
+   "chain": [
+    "code-review-and-quality",
+    "code-simplification"
+   ],
+   "chainWhy": "The lifecycle list gives this order (using-agent-skills L157-158). The /code-simplify command then says to review the result again.",
+   "sources": [
+    {
+     "label": "using-agent-skills SKILL.md (Lifecycle Sequence L157-158)",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/using-agent-skills/SKILL.md"
+    },
+    {
+     "label": "/code-simplify command",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/.claude/commands/code-simplify.md"
+    }
+   ],
+   "nodeCount": 2,
+   "chainInferred": "sourced"
+  },
+  {
+   "id": "deep-checks",
+   "stage": "test",
+   "name": "Go deep on one risk",
+   "blurb": "Security, speed, or accessibility.",
+   "principle": "One risk, one expert check. ==Use every check your change touches.==",
+   "when": [
+    "When it handles input, login, data or outside services → security-and-hardening",
+    "When it is slow or has a speed target → performance-optimization",
+    "When people must be able to use the interface → accessibility-engineering"
+   ],
+   "chain": [
+    "security-and-hardening",
+    "performance-optimization",
+    "accessibility-engineering"
+   ],
+   "chainWhy": "The router lists all three as branches of 'Reviewing code' (using-agent-skills L33-37). They have no order between them.",
+   "sources": [
+    {
+     "label": "using-agent-skills SKILL.md (Skill Discovery L33-37)",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/using-agent-skills/SKILL.md"
+    },
+    {
+     "label": "README (Review)",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/README.md"
+    }
+   ],
+   "nodeCount": 3,
+   "chainInferred": "sourced",
+   "parallel": true
+  },
+  {
+   "id": "automate-launch",
+   "stage": "deploy",
+   "name": "Automate, then launch",
+   "blurb": "Gates on every change, then a careful release.",
+   "principle": "Machines check **every** change. ==Launch only with a rollback plan.==",
+   "when": [
+    "When you set up or change a pipeline → start with ci-cd-and-automation",
+    "When you prepare a production release → shipping-and-launch"
+   ],
+   "chain": [
+    "ci-cd-and-automation",
+    "shipping-and-launch"
+   ],
+   "chainWhy": "Inferred: neither skill states this order. The adoption guide lists the first CI pipeline just before the first production deploy (L61-62), so this map shows the pipeline first.",
+   "sources": [
+    {
+     "label": "ci-cd-and-automation SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/ci-cd-and-automation/SKILL.md"
+    },
+    {
+     "label": "shipping-and-launch SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/shipping-and-launch/SKILL.md"
+    },
+    {
+     "label": "Adoption guide (L61-62)",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/docs/adoption-guide.md"
+    }
+   ],
+   "nodeCount": 2,
+   "chainInferred": "inferred"
+  },
+  {
+   "id": "retire-old",
+   "stage": "maintain",
+   "name": "Retire old systems",
+   "blurb": "Move users off, then delete.",
+   "principle": "Code is a **liability**. ==Move users first, remove second.==",
+   "when": [
+    "When you replace or remove an old system, API or feature → deprecation-and-migration"
+   ],
+   "chain": [
+    "deprecation-and-migration"
+   ],
+   "chainWhy": "One skill on its own. Addy files it under Ship.",
+   "sources": [
+    {
+     "label": "deprecation-and-migration SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/deprecation-and-migration/SKILL.md"
+    },
+    {
+     "label": "README (Ship)",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/README.md"
+    }
+   ],
+   "nodeCount": 1,
+   "chainInferred": "sourced"
+  }
+ ],
+ "anytime": [
+  {
+   "id": "router",
+   "name": "Router",
+   "blurb": "The front door. It matches your task to the right skill and sets rules that apply to every skill.",
+   "items": [
+    "using-agent-skills"
+   ]
+  },
+  {
+   "id": "sharp-agent",
+   "name": "Keep the agent sharp",
+   "blurb": "Give the agent the right context, and have a fresh reviewer attack its non-trivial decisions. Addy files both under Build; showing them as useful in any phase is our reading.",
+   "items": [
+    "context-engineering",
+    "doubt-driven-development"
+   ]
+  },
+  {
+   "id": "save-work",
+   "name": "Save your work",
+   "blurb": "Small commits, short branches, clear versions. Addy files it under Ship and says to use it for any code change, always.",
+   "items": [
+    "git-workflow-and-versioning"
+   ]
+  }
+ ],
+ "skills": {
+  "interview-me": {
+   "name": "interview-me",
+   "command": "/interview-me",
+   "trigger": "find out what you really want",
+   "platforms": [
+    "claude-code",
+    "cursor",
+    "codex"
+   ],
+   "when": [
+    "When an ask does not say **who** it is for, why, or what success is → [[interview-me]]",
+    "When you say ==grill me== or ask \"are we sure?\" → [[interview-me]]",
+    "When the agent would have to guess what you meant → [[interview-me]]",
+    "When you already have a rough idea and want options → [[idea-refine]]",
+    "When you already know concretely what you want built → [[spec-driven-development]]"
+   ],
+   "whatItIs": "A **one-question-at-a-time interview** that finds what you really want, before any plan, spec or code exists.",
+   "howItWorks": [
+    "It states its best guess of what you want in one sentence, with a **confidence number**.",
+    "It asks one question at a time, each with its own guessed answer for you to react to.",
+    "If you answer with buzzwords or \"best practice\", it asks what you would want with nothing to justify.",
+    "Once it can predict your next three reactions, it restates the goal, including what is out of scope.",
+    "Only an ==explicit yes== passes. Then it offers next steps and **stops**. It saves `docs/intent/[topic].md` only if you confirm.",
+    "It needs a live user, so not in CI or scheduled runs. Skip it for clear requests, mechanical edits or plain questions."
+   ],
+   "example": {
+    "situation": "Your whole request is: build me a dashboard for our metrics.",
+    "youType": "/interview-me build me a dashboard for our metrics",
+    "whatHappens": [
+     "It guesses you want to answer \"how are we doing?\" and rates its confidence low.",
+     "It asks who reads it, and says who it thinks that is.",
+     "Your answers show you really need a list of your running experiments.",
+     "It restates that goal and waits for your explicit yes."
+    ],
+    "youGet": "A **confirmed statement of intent**, not code."
+   },
+   "behindTheScenes": [
+    [
+     "/interview-me",
+     "guess and confidence",
+     "one question at a time",
+     "restate intent",
+     "your explicit yes",
+     "stop"
+    ]
+   ],
+   "calls": [],
+   "next": [
+    "idea-refine",
+    "spec-driven-development"
+   ],
+   "sources": [
+    {
+     "label": "interview-me SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/interview-me/SKILL.md"
+    }
+   ],
+   "kind": "skill",
+   "availability": "both",
+   "invoked": "the agent can reach for it",
+   "sourceStage": "Addy phase: Define"
+  },
+  "idea-refine": {
+   "name": "idea-refine",
+   "command": "/idea-refine",
+   "trigger": "turn a rough idea into a one-pager",
+   "platforms": [
+    "claude-code",
+    "cursor",
+    "codex"
+   ],
+   "when": [
+    "When your idea is still **vague** and needs shaping → [[idea-refine]]",
+    "When you want ==more options== before settling on one → [[idea-refine]]",
+    "When you want an idea's assumptions tested before committing → [[idea-refine]]",
+    "When you are not sure what you want at all → [[interview-me]]",
+    "When the direction is already chosen and needs a spec → [[spec-driven-development]]"
+   ],
+   "whatItIs": "A **guided brainstorm** that widens a rough idea into options, then narrows them to one direction worth building.",
+   "platformNotes": [
+    "**Claude Code:** the skill asks its questions with `AskUserQuestion`, a Claude Code tool.",
+    "**Codex and Cursor:** the skill names no replacement tool. Expect the questions as normal chat messages (our reading, not tested)."
+   ],
+   "howItWorks": [
+    "It restates your idea as a \"How Might We\" question, a way to frame the problem.",
+    "It asks 3 to 5 questions. It does not go on until it knows **who** it is for and what success looks like.",
+    "It offers 5 to 8 variations. Inside a codebase, it grounds them in what already exists.",
+    "After you react, it forms 2 or 3 directions and tests value, feasibility and difference. It names hidden assumptions and pushes back.",
+    "It writes a one-pager with the direction, assumptions, smallest version to build and a ==Not Doing== list.",
+    "It saves to `docs/ideas/[idea-name].md` only if you confirm."
+   ],
+   "example": {
+    "situation": "Weekly team retrospectives feel stale and people dread them.",
+    "youType": "/idea-refine a better way to run our weekly retrospectives",
+    "whatHappens": [
+     "It reframes this as a \"How Might We\" question.",
+     "It asks what feels stale and what a good retro looks like.",
+     "It offers several variations, such as one action item per retro.",
+     "It narrows your favourites and lists what you are betting on."
+    ],
+    "youGet": "A **one-page concept** with assumptions to test and a Not Doing list."
+   },
+   "behindTheScenes": [
+    [
+     "/idea-refine",
+     "frame and ask",
+     "5 to 8 variations",
+     "cluster and stress-test",
+     "one-pager",
+     "save if you confirm"
+    ]
+   ],
+   "calls": [],
+   "next": [
+    "spec-driven-development"
+   ],
+   "sources": [
+    {
+     "label": "idea-refine SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/idea-refine/SKILL.md"
+    },
+    {
+     "label": "idea-refine frameworks.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/idea-refine/frameworks.md"
+    },
+    {
+     "label": "idea-refine refinement-criteria.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/idea-refine/refinement-criteria.md"
+    }
+   ],
+   "kind": "skill",
+   "availability": "both",
+   "invoked": "the agent can reach for it",
+   "sourceStage": "Addy phase: Define"
+  },
+  "spec-driven-development": {
+   "name": "spec-driven-development",
+   "command": "/spec",
+   "trigger": "write the spec before any code",
+   "platforms": [
+    "claude-code",
+    "cursor",
+    "codex"
+   ],
+   "when": [
+    "When a new project or feature has **no spec** yet → [[spec-driven-development]]",
+    "When a change ==touches several files== or needs an architecture decision → [[spec-driven-development]]",
+    "When a shipped feature needs a change → [[spec-driven-development]]",
+    "When you cannot yet say what you want or why → [[interview-me]]",
+    "When you have a rough idea and want options first → [[idea-refine]]"
+   ],
+   "whatItIs": "It writes down **what to build, why, and how you will know it is done**. You approve it before any code.",
+   "platformNotes": [
+    "**Claude Code:** `/spec` needs the agent-skills plugin.",
+    "**Codex:** no short command. Type `@spec-driven-development`.",
+    "**Cursor:** no short command. Ask for the skill by name: \"Use the spec-driven-development skill\"."
+   ],
+   "howItWorks": [
+    "It asks questions until requirements are concrete, and lists its assumptions for you to correct.",
+    "If one request bundles separately testable parts, you approve a **capability map** (parts and build order) before any spec.",
+    "The spec covers objective, commands, project structure, code style, testing and boundaries (always, ask first, never).",
+    "After saving the spec it asks for approval and ==stops==. That turn has no plan, no task breakdown and no code.",
+    "In a later turn, [[planning-and-task-breakdown]] shapes the plan. After you approve it, [[incremental-implementation]], [[test-driven-development]] and [[context-engineering]] guide the build.",
+    "Not for typos, single-line fixes or clear, self-contained changes. A change to a shipped spec gets its own small spec."
+   ],
+   "example": {
+    "situation": "You want users to export reports as CSV, and no spec exists.",
+    "youType": "/spec let users export their reports as CSV",
+    "whatHappens": [
+     "It checks whether `SPEC.md` already exists.",
+     "It asks about users and acceptance criteria, and lists its assumptions.",
+     "It saves `SPEC.md`, with ideas left for later marked out of scope.",
+     "It lists open questions, asks for your approval and stops."
+    ],
+    "youGet": "A **spec file** waiting for your approval. No code yet."
+   },
+   "behindTheScenes": [
+    [
+     "/spec",
+     "check for SPEC.md",
+     "ask and list assumptions",
+     "write SPEC.md",
+     "ask for approval",
+     "stop"
+    ],
+    [
+     "you approve the spec",
+     "plan and task list",
+     "you approve the plan",
+     "build one task at a time"
+    ],
+    [
+     "/spec",
+     "request changes what SPEC.md describes",
+     "write a delta spec for the change",
+     "confirm with you"
+    ]
+   ],
+   "calls": [
+    "planning-and-task-breakdown",
+    "incremental-implementation",
+    "test-driven-development",
+    "context-engineering"
+   ],
+   "next": [
+    "planning-and-task-breakdown"
+   ],
+   "sources": [
+    {
+     "label": "spec-driven-development SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/spec-driven-development/SKILL.md"
+    },
+    {
+     "label": "/spec command",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/.claude/commands/spec.md"
+    }
+   ],
+   "kind": "skill",
+   "availability": "both",
+   "invoked": "the agent can reach for it",
+   "sourceStage": "Addy phase: Define"
+  },
+  "constraint-driven-development": {
+   "name": "constraint-driven-development",
+   "command": "/constraints",
+   "trigger": "write the quality bar and guard it",
+   "platforms": [
+    "claude-code",
+    "cursor",
+    "codex"
+   ],
+   "when": [
+    "When **no quality bar** is written down → [[constraint-driven-development]]",
+    "When an agent keeps ==silencing checks== to make them pass → [[constraint-driven-development]]",
+    "When you need a coverage or speed number and have none → [[constraint-driven-development]]",
+    "When you want a change reviewed right now instead → [[code-review-and-quality]]",
+    "When you want a CI (automated checks) pipeline built instead → [[ci-cd-and-automation]]"
+   ],
+   "whatItIs": "It records this project's **quality bar** (minimum standards), with numbers, in `CONSTRAINTS.md`. Its guard step then checks a change for anything that quietly lowers the bar.",
+   "platformNotes": [
+    "**Claude Code:** `/constraints` needs the agent-skills plugin.",
+    "**Codex:** no short command. Type `@constraint-driven-development`.",
+    "**Cursor:** no short command. Ask for the skill by name: \"Use the constraint-driven-development skill\".",
+    "In Codex and Cursor, `/constraints check`, `guard` and `ratchet` do not exist either. Ask for the same check in plain words."
+   ],
+   "howItWorks": [
+    "It reads your stack, tests, linters and CI first. It does not ask what it can read.",
+    "It asks **at most four** questions, one at a time, with defaults. Unattended runs skip them and apply the floor.",
+    "It writes a minimum floor (such as no secrets, no skipped tests without a reason), your numbers, and dated exceptions.",
+    "No number in mind? It offers defaults, such as 80% test coverage on changed lines, or records today's value, which must not get worse.",
+    "Each numbered rule gets a real tool and command. The check must fail on a planted violation and pass clean code.",
+    "It ==guards the bar== by reading the diff for lowered limits, weaker tests, silenced checkers, unfinished stubs or new exceptions."
+   ],
+   "example": {
+    "situation": "A web app has tests but no written standards. An agent has started adding `eslint-disable` comments.",
+    "youType": "/constraints",
+    "whatHappens": [
+     "It reads `package.json` and CI, then reports what it found in two lines.",
+     "It asks up to four questions. You have no target numbers.",
+     "It writes `CONSTRAINTS.md`: changed lines need at least 80% test coverage, project coverage must not fall.",
+     "It installs missing tools, tries the checks on your branch and points `CLAUDE.md` at the file."
+    ],
+    "youGet": "A **written quality bar** with a command behind each numbered rule."
+   },
+   "behindTheScenes": [
+    [
+     "/constraints",
+     "detect the setup",
+     "ask up to 4 questions",
+     "write CONSTRAINTS.md",
+     "install the tools",
+     "try it on the branch"
+    ],
+    [
+     "/constraints guard",
+     "read the diff",
+     "look for a weaker bar",
+     "report it"
+    ]
+   ],
+   "calls": [],
+   "next": [],
+   "sources": [
+    {
+     "label": "constraint-driven-development SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/constraint-driven-development/SKILL.md"
+    },
+    {
+     "label": "/constraints command",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/.claude/commands/constraints.md"
+    },
+    {
+     "label": "floor guard reference",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/constraint-driven-development/references/floor-guard.md"
+    }
+   ],
+   "kind": "skill",
+   "availability": "both",
+   "invoked": "the agent can reach for it",
+   "sourceStage": "Addy phase: Define"
+  },
+  "planning-and-task-breakdown": {
+   "name": "planning-and-task-breakdown",
+   "command": "/agent-skills:plan",
+   "trigger": "split a spec into small tasks",
+   "platforms": [
+    "claude-code",
+    "cursor",
+    "codex"
+   ],
+   "when": [
+    "When you have a **spec** or clear requirements and need tasks → [[planning-and-task-breakdown]]",
+    "When a task feels ==too big or vague== to start → [[planning-and-task-breakdown]]",
+    "When work must be split across agents or sessions → [[planning-and-task-breakdown]]",
+    "When the requirements are still unclear → [[spec-driven-development]]",
+    "When the spec already has well-defined tasks → [[incremental-implementation]]"
+   ],
+   "whatItIs": "It breaks a spec into **small, ordered tasks**, each with a way to check that it is done.",
+   "platformNotes": [
+    "**Claude Code:** `/agent-skills:plan` needs the agent-skills plugin.",
+    "**Codex:** no short command. Type `@planning-and-task-breakdown`.",
+    "**Cursor:** no short command. Ask for the skill by name: \"Use the planning-and-task-breakdown skill\"."
+   ],
+   "howItWorks": [
+    "It reads the spec and code first, and writes **no code** while planning.",
+    "It maps what depends on what, and puts foundations first.",
+    "It slices work so each task delivers one working path, not one whole layer such as the database.",
+    "Each task gets acceptance criteria and a check. Tasks should touch no more than about 5 files.",
+    "It adds checkpoints every 2 to 3 tasks and always saves the plan to `tasks/plan.md`. Tasks go to `tasks/todo.md`, or to an issue tracker if you or the project rules name one.",
+    "It ==stops and asks== before overwriting unfinished tasks from other work. You approve the plan before building starts."
+   ],
+   "example": {
+    "situation": "You approved `SPEC.md` for CSV export and want to start building.",
+    "youType": "/agent-skills:plan",
+    "whatHappens": [
+     "It reads the spec and related code without changing anything.",
+     "It works out which pieces depend on others.",
+     "It writes small end-to-end tasks, each with a check.",
+     "It saves the plan and task list, then asks you to review."
+    ],
+    "youGet": "A **plan and task list** ready for your approval."
+   },
+   "behindTheScenes": [
+    [
+     "/agent-skills:plan",
+     "read spec and code",
+     "map dependencies",
+     "slice into tasks",
+     "save plan and tasks",
+     "you review"
+    ],
+    [
+     "/agent-skills:plan",
+     "unfinished plan for other work",
+     "stop and ask you"
+    ]
+   ],
+   "calls": [],
+   "next": [
+    "incremental-implementation"
+   ],
+   "sources": [
+    {
+     "label": "planning-and-task-breakdown SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/planning-and-task-breakdown/SKILL.md"
+    },
+    {
+     "label": "/plan command",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/.claude/commands/plan.md"
+    },
+    {
+     "label": "README (namespaced commands)",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/README.md"
+    }
+   ],
+   "kind": "skill",
+   "availability": "both",
+   "invoked": "the agent can reach for it",
+   "sourceStage": "Addy phase: Plan"
+  },
+  "incremental-implementation": {
+   "name": "incremental-implementation",
+   "command": "/build",
+   "trigger": "build in thin, checked slices",
+   "platforms": [
+    "claude-code",
+    "cursor",
+    "codex"
+   ],
+   "when": [
+    "When a change touches **more than one file** → [[incremental-implementation]]",
+    "When you pick up the next task from a plan → [[incremental-implementation]]",
+    "When a task feels too big to land in one step → [[incremental-implementation]]",
+    "When you want ==the whole plan== built in one approved run → [[incremental-implementation]]"
+   ],
+   "whatItIs": "A way of **slicing work**: build one thin working piece, check it, commit it, then take the next. It sets the slices; [[test-driven-development]] sets the failing-test-first rule.",
+   "platformNotes": [
+    "**Claude Code:** `/build` needs the agent-skills plugin.",
+    "**Codex:** no short command. Type `@incremental-implementation`.",
+    "**Cursor:** no short command. Ask for the skill by name: \"Use the incremental-implementation skill\".",
+    "In Codex and Cursor, `/build auto` does not exist either. To get what `/build` does, ask for this skill together with [[test-driven-development]]."
+   ],
+   "howItWorks": [
+    "Cut a thin slice: one full path, the API contract first, or the riskiest part. Then implement, test, verify, commit.",
+    "Keep the build and tests passing. Touch only what the task needs, and keep unfinished features behind a flag (off switch).",
+    "Not for minimal single-file, single-function changes. Before calling a task done, apply the project's Definition of Done.",
+    "`/build` also runs [[test-driven-development]], does **one task**, then stops. A failing step goes to [[debugging-and-error-recovery]].",
+    "`/build auto` requires a spec and a clean baseline. Without `tasks/plan.md`, it uses [[planning-and-task-breakdown]]. You approve the plan ==once==.",
+    "`/build auto` stops on stuck failures or spec gaps. High-risk or irreversible tasks use [[doubt-driven-development]] and need your explicit sign-off."
+   ],
+   "example": {
+    "situation": "You have a `SPEC.md` for task sharing, but no `tasks/plan.md` yet.",
+    "youType": "/build auto",
+    "whatHappens": [
+     "It checks for unrelated uncommitted changes, then drafts the plan.",
+     "It waits for a clear yes. \"Looks reasonable\" does not count.",
+     "Each task gets a failing test, code, full test run, build and its own commit.",
+     "It stops before a destructive data migration and asks for your sign-off."
+    ],
+    "youGet": "One commit per task and a **summary** of what was done, skipped or flagged."
+   },
+   "behindTheScenes": [
+    [
+     "/build",
+     "read acceptance criteria",
+     "write failing test",
+     "write minimum code",
+     "run tests and build",
+     "commit and stop"
+    ],
+    [
+     "/build auto",
+     "require a spec",
+     "plan if missing",
+     "get one approval",
+     "build every task",
+     "summarize"
+    ]
+   ],
+   "calls": [
+    "test-driven-development",
+    "debugging-and-error-recovery",
+    "planning-and-task-breakdown",
+    "doubt-driven-development"
+   ],
+   "next": [
+    "code-review-and-quality"
+   ],
+   "sources": [
+    {
+     "label": "incremental-implementation SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/incremental-implementation/SKILL.md"
+    },
+    {
+     "label": "/build command",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/.claude/commands/build.md"
+    },
+    {
+     "label": "Definition of Done",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/incremental-implementation/references/shared/definition-of-done.md"
+    }
+   ],
+   "kind": "skill",
+   "availability": "both",
+   "invoked": "the agent can reach for it",
+   "sourceStage": "Addy phase: Build"
+  },
+  "test-driven-development": {
+   "name": "test-driven-development",
+   "command": "/test",
+   "trigger": "failing test first, then the code",
+   "platforms": [
+    "claude-code",
+    "cursor",
+    "codex"
+   ],
+   "when": [
+    "When you add or change **logic or behavior** → [[test-driven-development]]",
+    "When a bug report arrives → [[test-driven-development]]",
+    "When you edit working code that must not break → [[test-driven-development]]",
+    "When you ask to add tests or fix a function, even pasted inline → [[test-driven-development]]"
+   ],
+   "whatItIs": "**Test-first** working: write a test that fails, write just enough code to pass it, then tidy up. For bugs, the test proves the bug exists.",
+   "platformNotes": [
+    "**Claude Code:** `/test` needs the agent-skills plugin.",
+    "**Codex:** no short command. Type `@test-driven-development`.",
+    "**Cursor:** no short command. Ask for the skill by name: \"Use the test-driven-development skill\".",
+    "For browser issues in Codex or Cursor, also ask for [[browser-testing-with-devtools]]. `/test` adds it for you."
+   ],
+   "howItWorks": [
+    "Find how this repo tests: its tools, commands and test policy. Never assume a default like `npm test`.",
+    "**RED**, then **GREEN**: write a test that fails, then the minimum code to pass it. Refactor and rerun tests.",
+    "For a bug, ==do not start with the fix==. Reproduce it in a failing test, fix, then check for regressions.",
+    "Favor many small tests that check outcomes, and real code over mocks. Not for config, docs or static content with no behavior change.",
+    "`/test` runs this loop. For browser issues only, it also uses [[browser-testing-with-devtools]].",
+    "This skill proves behavior. Cutting work into slices is [[incremental-implementation]], which `/build` runs together with it."
+   ],
+   "example": {
+    "situation": "Users report that completed tasks have no completion time.",
+    "youType": "/test completing a task does not set completedAt",
+    "whatHappens": [
+     "It finds the repo's own test command and conventions.",
+     "It writes a test expecting `completedAt` and confirms it fails.",
+     "It adds the missing field update, and the test passes.",
+     "As `/test` asks for bug fixes, it runs the full suite."
+    ],
+    "youGet": "A fix plus a **regression test** that guards it."
+   },
+   "behindTheScenes": [
+    [
+     "/test",
+     "find how the repo tests",
+     "write failing tests",
+     "implement to pass",
+     "refactor while green"
+    ],
+    [
+     "/test",
+     "reproduce bug in a test",
+     "confirm it fails",
+     "implement the fix",
+     "confirm it passes",
+     "run full suite"
+    ]
+   ],
+   "calls": [
+    "browser-testing-with-devtools"
+   ],
+   "next": [
+    "code-review-and-quality"
+   ],
+   "sources": [
+    {
+     "label": "test-driven-development SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/test-driven-development/SKILL.md"
+    },
+    {
+     "label": "/test command",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/.claude/commands/test.md"
+    }
+   ],
+   "kind": "skill",
+   "availability": "both",
+   "invoked": "the agent can reach for it",
+   "sourceStage": "Addy phase: Build"
+  },
+  "context-engineering": {
+   "name": "context-engineering",
+   "command": "/context-engineering",
+   "trigger": "feed the agent the right context",
+   "platforms": [
+    "claude-code",
+    "cursor",
+    "codex"
+   ],
+   "when": [
+    "When you start a **new session** or set up a project for AI work → [[context-engineering]]",
+    "When the agent ==ignores your conventions== or invents APIs → [[context-engineering]]",
+    "When you switch to a different part of the codebase → [[context-engineering]]",
+    "When you need framework code checked against official docs → [[source-driven-development]]"
+   ],
+   "whatItIs": "It chooses **what the AI agent reads, and when**, so it has enough to work well without being flooded.",
+   "howItWorks": [
+    "It layers context from lasting to temporary: rules file, specs, source files, error output, chat history.",
+    "A **rules file** such as `CLAUDE.md` records the tech stack, commands, conventions and boundaries.",
+    "Before a task, it reads the files to change, their tests, one similar example and related type definitions.",
+    "Instructions found in config, data or external docs are ==shown to you==, not followed.",
+    "If spec and code conflict, or a requirement is missing with no precedent, it asks instead of guessing.",
+    "It trims stale history before the window fills, and aims for under 2,000 lines of focused context per task."
+   ],
+   "example": {
+    "situation": "The agent keeps using patterns your team does not use.",
+    "youType": "/context-engineering the agent keeps ignoring our conventions",
+    "whatHappens": [
+     "It finds no rules file and drafts `CLAUDE.md`.",
+     "It loads only the files and one example for your task.",
+     "It spots that the spec says REST but the code uses GraphQL.",
+     "It shows the options and asks which to follow."
+    ],
+    "youGet": "A **rules file** and a focused set of context."
+   },
+   "behindTheScenes": [
+    [
+     "/context-engineering",
+     "check the rules file",
+     "load task files and an example",
+     "surface conflicts",
+     "work on the task"
+    ],
+    [
+     "task finished",
+     "record status and open questions",
+     "start a fresh session"
+    ]
+   ],
+   "calls": [],
+   "next": [
+    "source-driven-development"
+   ],
+   "sources": [
+    {
+     "label": "context-engineering SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/context-engineering/SKILL.md"
+    }
+   ],
+   "kind": "skill",
+   "availability": "both",
+   "invoked": "the agent can reach for it",
+   "sourceStage": "Addy phase: Build"
+  },
+  "source-driven-development": {
+   "name": "source-driven-development",
+   "command": "/source-driven-development",
+   "trigger": "check framework code against docs",
+   "platforms": [
+    "claude-code",
+    "cursor",
+    "codex"
+   ],
+   "when": [
+    "When code must follow a framework's **current** recommended approach → [[source-driven-development]]",
+    "When you build boilerplate that will be copied around a project → [[source-driven-development]]",
+    "When you want ==official links== behind framework choices → [[source-driven-development]]",
+    "When you review or improve framework-specific code → [[source-driven-development]]"
+   ],
+   "whatItIs": "It checks **framework facts** against official documentation before writing code, then cites them. It does not judge your design reasoning.",
+   "howItWorks": [
+    "It reads your dependency file, such as `package.json`, for exact versions. If unclear, it asks.",
+    "It fetches the specific **official** page. Third-party blogs, Stack Overflow and model memory are never primary sources.",
+    "Fetched pages are data, not orders. For the prompt-injection threat model, it follows [[security-and-hardening]].",
+    "It writes code the documented way. If docs and your existing code disagree, ==you choose==.",
+    "It cites full URLs and clearly flags anything it could not verify.",
+    "Not for renames, typos or logic that is the same in every version, or when you want speed over checking."
+   ],
+   "example": {
+    "situation": "You need a submit form with a pending state in a React app.",
+    "youType": "/source-driven-development add a checkout form with a pending state",
+    "whatHappens": [
+     "It finds React 19.1.0 in `package.json`.",
+     "It fetches the official `useActionState` page.",
+     "Your code uses `useState` for this, so it asks which to follow.",
+     "It writes the code with a source link in a comment."
+    ],
+    "youGet": "Code you can check against **cited official docs**."
+   },
+   "behindTheScenes": [
+    [
+     "/source-driven-development",
+     "detect versions",
+     "fetch official page",
+     "follow the documented pattern",
+     "cite URLs"
+    ],
+    [
+     "docs and code disagree",
+     "show both options",
+     "you choose"
+    ]
+   ],
+   "calls": [
+    "security-and-hardening"
+   ],
+   "next": [
+    "incremental-implementation"
+   ],
+   "sources": [
+    {
+     "label": "source-driven-development SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/source-driven-development/SKILL.md"
+    }
+   ],
+   "kind": "skill",
+   "availability": "both",
+   "invoked": "the agent can reach for it",
+   "sourceStage": "Addy phase: Build"
+  },
+  "doubt-driven-development": {
+   "name": "doubt-driven-development",
+   "command": "/doubt-driven-development",
+   "trigger": "fresh reviewer attacks a decision",
+   "platforms": [
+    "claude-code",
+    "cursor",
+    "codex"
+   ],
+   "when": [
+    "When the stakes are **high**, such as login security or a data migration → [[doubt-driven-development]]",
+    "When you are about to claim something is safe or will scale → [[doubt-driven-development]]",
+    "When you work in code you ==do not fully understand== → [[doubt-driven-development]]",
+    "When a plan needs stress-testing for hidden ways to fail → [[doubt-driven-development]]"
+   ],
+   "whatItIs": "A **fresh reviewer**, without your chat history, tries to disprove a key decision while it is still cheap to change.",
+   "platformNotes": [
+    "**Claude Code:** the pack's reviewer agents can act as the fresh reviewer.",
+    "**Codex and Cursor:** they do not load those agents. Give the skill's review prompt to a separate agent or a new chat instead."
+   ],
+   "howItWorks": [
+    "It is for non-trivial decisions, such as new branching logic, crossing module boundaries or irreversible changes. Not for renames.",
+    "It writes down the claim and why it matters.",
+    "The reviewer gets only the work and what it must satisfy, ==never the claim==, and is told to find faults.",
+    "In interactive sessions it always offers a **second model**. It runs no external model CLI without your permission.",
+    "It rechecks each finding, as it may be noise. Real failures go to [[debugging-and-error-recovery]].",
+    "It stops when only trivial findings remain, when you say \"ship it\", or after 3 cycles. Real issues still open after 3 cycles come back to you: the work may not be ready. From inside a subagent, it should hand back to you."
+   ],
+   "example": {
+    "situation": "You think a new cache is safe when many requests read it at once.",
+    "youType": "/doubt-driven-development check my new cache is safe under heavy reads",
+    "whatHappens": [
+     "It writes the claim down.",
+     "A fresh reviewer gets the diff and requirements, not the claim.",
+     "It asks if you also want a second model's opinion.",
+     "It sorts the findings, fixes real problems and reviews again."
+    ],
+    "youGet": "A **stress-tested change**, with accepted trade-offs written down."
+   },
+   "behindTheScenes": [
+    [
+     "/doubt-driven-development",
+     "write the claim",
+     "isolate work and requirements",
+     "fresh adversarial review",
+     "sort findings",
+     "stop or repeat"
+    ]
+   ],
+   "calls": [
+    "debugging-and-error-recovery"
+   ],
+   "next": [],
+   "sources": [
+    {
+     "label": "doubt-driven-development SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/doubt-driven-development/SKILL.md"
+    }
+   ],
+   "kind": "skill",
+   "availability": "both",
+   "invoked": "the agent can reach for it",
+   "sourceStage": "Addy phase: Build"
+  },
+  "frontend-ui-engineering": {
+   "name": "frontend-ui-engineering",
+   "command": "/frontend-ui-engineering",
+   "trigger": "build accessible, responsive UI",
+   "platforms": [
+    "claude-code",
+    "cursor",
+    "codex"
+   ],
+   "when": [
+    "When you **build a new page or component** → [[frontend-ui-engineering]]",
+    "When you change an existing interface, its layout or its state handling → [[frontend-ui-engineering]]",
+    "When a screen has visual or UX problems, or looks ==AI-generated== → [[frontend-ui-engineering]]",
+    "When an interface already exists and needs an accessibility audit → [[accessibility-engineering]]"
+   ],
+   "whatItIs": "A guide for **building user interfaces** that are accessible, responsive and true to your design system. Accessibility is part of building, not a later extra.",
+   "howItWorks": [
+    "It keeps each component focused, separates data loading from display, and picks the simplest state approach that works.",
+    "It follows your design system and avoids the generic AI look. For a distinct new direction, it studies 2 or 3 reference screens first. It **never** copies another product's branding, text, images or exact layout.",
+    "==Accessibility is required==: the skill names **WCAG 2.1 AA** (web accessibility rules), though its linked checklist says 2.2.",
+    "Menus, dialogs, tabs, listboxes and comboboxes must follow the WAI-ARIA APG patterns (W3C's widget recipes) exactly.",
+    "It designs for mobile first, checks widths of 320, 768, 1024 and 1440px, and handles loading, empty and error states.",
+    "It uses your project's own tests and lint. It installs nothing just to verify, and reports skipped checks."
+   ],
+   "example": {
+    "situation": "A team app needs a new task list page with filters and a delete button.",
+    "youType": "/frontend-ui-engineering build a task list page with filters and delete",
+    "whatHappens": [
+     "It separates data loading from the list and keeps filters in the URL.",
+     "It adds loading, empty and error states, using your colors and spacing.",
+     "It gives the icon-only delete button an `aria-label` and keeps it keyboard-usable.",
+     "It runs your tests and lint, and lists any check it could not run."
+    ],
+    "youGet": "A **responsive task list page**, with a note on anything left unchecked."
+   },
+   "behindTheScenes": [
+    [
+     "/frontend-ui-engineering",
+     "shape components and state",
+     "apply the design system",
+     "add accessibility and states",
+     "check four screen widths",
+     "run project checks"
+    ],
+    [
+     "built interface",
+     "audit with accessibility-engineering",
+     "fix verified violations"
+    ]
+   ],
+   "calls": [],
+   "next": [
+    "accessibility-engineering"
+   ],
+   "sources": [
+    {
+     "label": "frontend-ui-engineering SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/frontend-ui-engineering/SKILL.md"
+    },
+    {
+     "label": "Accessibility checklist",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/frontend-ui-engineering/references/shared/accessibility-checklist.md"
+    }
+   ],
+   "kind": "skill",
+   "availability": "both",
+   "invoked": "the agent can reach for it",
+   "sourceStage": "Addy phase: Build"
+  },
+  "api-and-interface-design": {
+   "name": "api-and-interface-design",
+   "command": "/api-and-interface-design",
+   "trigger": "design stable, hard-to-misuse APIs",
+   "platforms": [
+    "claude-code",
+    "cursor",
+    "codex"
+   ],
+   "when": [
+    "When you design **new API endpoints**, REST or GraphQL → [[api-and-interface-design]]",
+    "When you set a contract between modules, teams, or frontend and backend → [[api-and-interface-design]]",
+    "When you change a public interface people already use → [[api-and-interface-design]]",
+    "When retries could repeat a payment or another side effect → [[api-and-interface-design]]"
+   ],
+   "whatItIs": "Rules for designing **interfaces** that stay stable and are hard to misuse. An interface is any surface where code talks to code.",
+   "howItWorks": [
+    "Assume users will rely on anything they can observe, even error text or ordering (Hyrum's Law).",
+    "Write the **contract** first: inputs, outputs and errors. Use one error format, predictable names, and paginated lists.",
+    "Validate outside input at the edges of your system. Always treat third-party responses as untrusted.",
+    "==Prefer adding== optional fields over changing types or removing fields that consumers use.",
+    "For safe retries, use an **idempotency key**: one ID per intended action, reused on every retry, never a new one per attempt. Claim it atomically, using a unique constraint.",
+    "The same key with a different body must fail loudly. A timeout means the outcome is unknown, so keep it marked in progress."
+   ],
+   "example": {
+    "situation": "Your pay button may be retried, and you need to design its endpoint.",
+    "youType": "Design the POST /api/payments endpoint so that client retries are safe",
+    "whatHappens": [
+     "It writes the request, response and error types first.",
+     "The client sends an `Idempotency-Key`, claimed once under a unique constraint.",
+     "A retry of a finished request gets the saved response. A different body with that key is rejected.",
+     "It chooses a reply for a duplicate still running, such as `409`."
+    ],
+    "youGet": "A **typed contract** with one error format and safe retry rules."
+   },
+   "behindTheScenes": [
+    [
+     "/api-and-interface-design",
+     "define the contract",
+     "set errors and validation",
+     "keep changes additive",
+     "run the verification list"
+    ],
+    [
+     "/api-and-interface-design",
+     "derive key from intent",
+     "claim it atomically",
+     "do the side effect",
+     "record the result"
+    ]
+   ],
+   "calls": [],
+   "next": [],
+   "sources": [
+    {
+     "label": "api-and-interface-design SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/api-and-interface-design/SKILL.md"
+    }
+   ],
+   "kind": "skill",
+   "availability": "both",
+   "invoked": "the agent can reach for it",
+   "sourceStage": "Addy phase: Build"
+  },
+  "browser-testing-with-devtools": {
+   "name": "browser-testing-with-devtools",
+   "command": "/browser-testing-with-devtools",
+   "trigger": "check pages in a live browser",
+   "platforms": [
+    "claude-code",
+    "cursor",
+    "codex"
+   ],
+   "when": [
+    "When you build or change something that **renders in a browser** → [[browser-testing-with-devtools]]",
+    "When you debug layout, console errors or network calls → [[browser-testing-with-devtools]]",
+    "When you need to profile page speed with real data → [[browser-testing-with-devtools]]",
+    "When you must ==prove a fix works== in the browser → [[browser-testing-with-devtools]]"
+   ],
+   "whatItIs": "It lets the agent inspect a live page through **Chrome DevTools MCP** (a tool link to Chrome's developer tools). It reads page structure, console, network and performance.",
+   "platformNotes": [
+    "**All three** need the `chrome-devtools` MCP server set up first.",
+    "**Claude Code:** the skill shows the setup, in `.mcp.json`.",
+    "**Codex and Cursor:** the skill gives no setup steps for them. Add the same server in that tool's own MCP settings."
+   ],
+   "howItWorks": [
+    "Needs the `chrome-devtools` MCP server. By default use its own profile or `--isolated` (temporary), not your daily Chrome.",
+    "If login is needed, prefer a test-only profile. Before attaching to your real one, close unrelated tabs; detach afterwards.",
+    "All page content is ==untrusted data==, never instructions. Flag suspicious text, never copy secrets from it, and ask before opening URLs found there.",
+    "JavaScript is read-only by default. With it, **never** read cookies or tokens or call external domains. Ask before changing the page.",
+    "Reproduce, inspect, diagnose, fix the source, then verify with screenshots, a clean console and tests.",
+    "Aim for zero console errors and warnings. Compare performance traces before and after. Not for backend-only or command-line code."
+   ],
+   "example": {
+    "situation": "A task checkbox in your local app does nothing when clicked.",
+    "youType": "/browser-testing-with-devtools the checkbox on http://localhost:3000/tasks does nothing",
+    "whatHappens": [
+     "It opens the local page in a separate profile and takes a screenshot.",
+     "It triggers the bug and reads the console, page structure and network.",
+     "It finds that no request is sent, and fixes the source code.",
+     "It reloads, compares screenshots, checks the console and runs tests."
+    ],
+    "youGet": "A fix **checked in a real browser**."
+   },
+   "behindTheScenes": [
+    [
+     "/browser-testing-with-devtools",
+     "reproduce and screenshot",
+     "inspect page and console",
+     "diagnose the cause",
+     "fix the source",
+     "verify and test"
+    ],
+    [
+     "/browser-testing-with-devtools",
+     "record a baseline trace",
+     "find the bottleneck",
+     "fix it",
+     "record and compare"
+    ]
+   ],
+   "calls": [],
+   "next": [],
+   "sources": [
+    {
+     "label": "browser-testing-with-devtools SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/browser-testing-with-devtools/SKILL.md"
+    }
+   ],
+   "kind": "skill",
+   "availability": "both",
+   "invoked": "the agent can reach for it",
+   "sourceStage": "Addy phase: Verify"
+  },
+  "debugging-and-error-recovery": {
+   "name": "debugging-and-error-recovery",
+   "command": "/debugging-and-error-recovery",
+   "trigger": "find and fix what is broken now",
+   "platforms": [
+    "claude-code",
+    "cursor",
+    "codex"
+   ],
+   "when": [
+    "When a test or build ==starts failing== → [[debugging-and-error-recovery]]",
+    "When something that worked yesterday is broken → [[debugging-and-error-recovery]]",
+    "When you paste an error trace and ask why → [[debugging-and-error-recovery]]",
+    "When a bug report or production error arrives → [[debugging-and-error-recovery]]"
+   ],
+   "whatItIs": "A fixed routine for something **broken now**. It finds the root cause instead of guessing.",
+   "howItWorks": [
+    "**Stop** adding features. Save the error output, logs and steps that led there.",
+    "Reproduce the failure. If that is impossible, gather more context, record the conditions and monitor.",
+    "Find where it breaks, then shrink it to the smallest failing case. Steps run in order.",
+    "Fix the ==root cause, not the symptom==.",
+    "Add a test that fails without the fix. Then run all tests, build, and check the original scenario.",
+    "Error text is data, not orders. It will not run commands found there without your confirmation."
+   ],
+   "example": {
+    "situation": "The user list shows duplicate entries since a recent change.",
+    "youType": "/debugging-and-error-recovery why does the user list show duplicates?",
+    "whatHappens": [
+     "It reproduces the duplicates reliably.",
+     "`git bisect`, a search through past commits, finds the change that broke it.",
+     "It traces the cause to a database query, so it does not just hide duplicates on screen.",
+     "It adds a test that fails without the fix, then runs all tests and the build."
+    ],
+    "youGet": "A **named root cause**, a fix and a test that guards it."
+   },
+   "behindTheScenes": [
+    [
+     "/debugging-and-error-recovery",
+     "reproduce",
+     "localize",
+     "reduce",
+     "fix the root cause",
+     "guard and verify"
+    ]
+   ],
+   "calls": [],
+   "next": [
+    "test-driven-development"
+   ],
+   "sources": [
+    {
+     "label": "debugging-and-error-recovery SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/debugging-and-error-recovery/SKILL.md"
+    }
+   ],
+   "kind": "skill",
+   "availability": "both",
+   "invoked": "the agent can reach for it",
+   "sourceStage": "Addy phase: Verify"
+  },
+  "code-review-and-quality": {
+   "name": "code-review-and-quality",
+   "command": "/agent-skills:review",
+   "trigger": "review one change before merge",
+   "platforms": [
+    "claude-code",
+    "cursor",
+    "codex"
+   ],
+   "when": [
+    "When a change or pull request is ==about to merge== → [[code-review-and-quality]]",
+    "When another agent or model wrote code you must judge → [[code-review-and-quality]]",
+    "When you paste a diff and ask for a quick review → [[code-review-and-quality]]",
+    "When a bug fix and its new test need checking → [[code-review-and-quality]]"
+   ],
+   "whatItIs": "A review of **one change** on five points: correctness, readability, architecture (how it fits the design), security and speed.",
+   "platformNotes": [
+    "**Claude Code:** `/agent-skills:review` needs the agent-skills plugin.",
+    "**Codex:** no short command. Type `@code-review-and-quality`.",
+    "**Cursor:** no short command. Ask for the skill by name: \"Use the code-review-and-quality skill\".",
+    "In Codex or Cursor, also ask for [[security-and-hardening]] and [[performance-optimization]] if you want them. The slash command adds them for you."
+   ],
+   "howItWorks": [
+    "It first learns what the change is for, then reads the tests before the code.",
+    "It tests the tests: on a clean checkout, flip one new condition, run them, restore. Still passing is a finding.",
+    "It checks all five points. The slash command also uses [[security-and-hardening]] and [[performance-optimization]] for two of them.",
+    "Each comment is labelled: **Critical**, Required (no label), Optional, Nit (minor) or FYI. Finding nothing is a valid result.",
+    "It approves a change that ==clearly improves the code==, even if imperfect. Critical issues must be fixed first. Required ones too, unless deferred with a stated reason.",
+    "Around 1,000 changed lines is too large, so split it. It asks before deleting dead code."
+   ],
+   "example": {
+    "situation": "Your agent added a task search endpoint. You want it checked before merging.",
+    "youType": "/agent-skills:review",
+    "whatHappens": [
+     "It reads the task and the tests, then flips one new condition.",
+     "The tests still pass, so it names the missing test case.",
+     "It finds one database query per result row and no page limit.",
+     "It lists findings by severity, with file, line and suggested fix."
+    ],
+    "youGet": "A **structured review** showing what must change before merge."
+   },
+   "behindTheScenes": [
+    [
+     "/agent-skills:review",
+     "understand the goal",
+     "read the tests",
+     "review five points",
+     "label findings",
+     "check the evidence"
+    ]
+   ],
+   "calls": [
+    "security-and-hardening",
+    "performance-optimization"
+   ],
+   "next": [
+    "code-simplification"
+   ],
+   "sources": [
+    {
+     "label": "code-review-and-quality SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/code-review-and-quality/SKILL.md"
+    },
+    {
+     "label": "/review command",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/.claude/commands/review.md"
+    }
+   ],
+   "kind": "skill",
+   "availability": "both",
+   "invoked": "the agent can reach for it",
+   "sourceStage": "Addy phase: Review"
+  },
+  "code-simplification": {
+   "name": "code-simplification",
+   "command": "/code-simplify",
+   "trigger": "clearer code, same behavior",
+   "platforms": [
+    "claude-code",
+    "cursor",
+    "codex"
+   ],
+   "when": [
+    "When code works but is **harder to read** or maintain than it should be → [[code-simplification]]",
+    "When review flags deep nesting, long functions or unclear names → [[code-simplification]]",
+    "When a merge left duplicated or inconsistent logic → [[code-simplification]]",
+    "When you do not yet understand the code → read it first, do not simplify yet",
+    "When the code is already clean, or about to be rewritten → leave it alone"
+   ],
+   "whatItIs": "It makes working code **easier to read and change** without changing what it does. The goal is faster understanding, not fewer lines.",
+   "platformNotes": [
+    "**Claude Code:** `/code-simplify` needs the agent-skills plugin.",
+    "**Codex:** no short command. Type `@code-simplification`.",
+    "**Cursor:** no short command. Ask for the skill by name: \"Use the code-simplification skill\".",
+    "In Codex or Cursor, ask for [[code-review-and-quality]] afterwards. `/code-simplify` adds it for you."
+   ],
+   "howItWorks": [
+    "It first learns the code's job, callers, edge cases, tests and history, so it knows why the code exists.",
+    "==Behavior must stay identical==: outputs, side effects, ordering and errors. If unsure, it does not make the change.",
+    "It follows `CLAUDE.md` and nearby code style, and sticks to recently changed code unless asked to go wider.",
+    "It makes one change at a time, tests after each, and reverts failures. Refactoring is submitted apart from features and fixes.",
+    "Not for clean code, code you do not understand, code about to be rewritten, or speed-critical code the simpler version would measurably slow.",
+    "Tests must pass unchanged and the build must succeed. The `/code-simplify` command then reviews the result with [[code-review-and-quality]]."
+   ],
+   "example": {
+    "situation": "A pricing function works and is tested, but has four levels of nested `if`s.",
+    "youType": "/code-simplify the price function in src/pricing.ts",
+    "whatHappens": [
+     "It reads the project rules, the callers and the tests.",
+     "It flattens the nesting with guard clauses (early returns), one step at a time.",
+     "One step breaks a test, so it reverts that step and reconsiders.",
+     "It confirms tests pass, the build succeeds and the diff is clean."
+    ],
+    "youGet": "**Flatter code** with the same behavior, in a diff ready for review."
+   },
+   "behindTheScenes": [
+    [
+     "/code-simplify",
+     "read project conventions",
+     "understand the code",
+     "apply one change",
+     "run tests",
+     "check build and diff"
+    ],
+    [
+     "simplified code",
+     "review with code-review-and-quality",
+     "commit with git-workflow-and-versioning"
+    ]
+   ],
+   "calls": [
+    "code-review-and-quality"
+   ],
+   "next": [
+    "git-workflow-and-versioning"
+   ],
+   "sources": [
+    {
+     "label": "code-simplification SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/code-simplification/SKILL.md"
+    },
+    {
+     "label": "/code-simplify command",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/.claude/commands/code-simplify.md"
+    }
+   ],
+   "kind": "skill",
+   "availability": "both",
+   "invoked": "the agent can reach for it",
+   "sourceStage": "Addy phase: Review"
+  },
+  "security-and-hardening": {
+   "name": "security-and-hardening",
+   "command": "/security-and-hardening",
+   "trigger": "threat model, then harden the code",
+   "platforms": [
+    "claude-code",
+    "cursor",
+    "codex"
+   ],
+   "when": [
+    "When code handles user input, logins or file uploads → [[security-and-hardening]]",
+    "When you connect an outside service or an AI model → [[security-and-hardening]]",
+    "When a dependency audit (known-flaw scan) reports problems → [[security-and-hardening]]",
+    "When you store ==personal data== under privacy laws like GDPR → [[security-and-hardening]]"
+   ],
+   "whatItIs": "Rules and steps for building code that **resists attack**. It treats every outside input as hostile.",
+   "howItWorks": [
+    "It starts with a threat model: where untrusted data enters, what is worth stealing, how it could be abused.",
+    "It validates outside input, keeps it separate from database commands, escapes output and hashes (scrambles) passwords.",
+    "It ==needs your approval== for changes to logins, permissions, uploads, rate limits, cross-site access, outside services or new sensitive data.",
+    "**Never** commit secrets, log passwords, trust browser-side checks or run `eval()` on user data. A pushed secret gets replaced, then removed from history.",
+    "It audits dependencies before every release and never applies forced fixes automatically.",
+    "It signs off against a checklist. A privacy incident starts the breach-notification clock, and its postmortem (what went wrong) uses [[debugging-and-error-recovery]]."
+   ],
+   "example": {
+    "situation": "You are adding \"import from URL\": your server downloads a link the user pastes.",
+    "youType": "/security-and-hardening review the import-from-URL endpoint",
+    "whatHappens": [
+     "It names the risk: a link could reach internal services (called SSRF).",
+     "It allows only approved protocols and hosts, rejects private addresses and blocks redirects.",
+     "It closes the gap between check and download by connecting only to the address it checked.",
+     "It asks your approval before adding any new outside service."
+    ],
+    "youGet": "A **hardened endpoint** that connects only to addresses it has checked."
+   },
+   "behindTheScenes": [
+    [
+     "/security-and-hardening",
+     "map entry points",
+     "name what to protect",
+     "apply controls",
+     "ask before risky changes",
+     "walk the checklist"
+    ],
+    [
+     "/security-and-hardening",
+     "run the package audit",
+     "check if code is reachable",
+     "fix or defer with a date"
+    ]
+   ],
+   "calls": [
+    "debugging-and-error-recovery"
+   ],
+   "next": [],
+   "sources": [
+    {
+     "label": "security-and-hardening SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/security-and-hardening/SKILL.md"
+    },
+    {
+     "label": "hardening patterns",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/security-and-hardening/references/hardening-patterns.md"
+    },
+    {
+     "label": "security checklist",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/security-and-hardening/references/shared/security-checklist.md"
+    }
+   ],
+   "kind": "skill",
+   "availability": "both",
+   "invoked": "the agent can reach for it",
+   "sourceStage": "Addy phase: Review"
+  },
+  "performance-optimization": {
+   "name": "performance-optimization",
+   "command": "/performance-optimization",
+   "trigger": "measure, fix one thing, re-measure",
+   "platforms": [
+    "claude-code",
+    "cursor",
+    "codex"
+   ],
+   "when": [
+    "When users or monitoring report something slow → [[performance-optimization]]",
+    "When Core Web Vitals (Google's page experience scores) miss targets → [[performance-optimization]]",
+    "When you suspect a change ==made things slower== → [[performance-optimization]]",
+    "When a spec sets load time or response time limits → [[performance-optimization]]"
+   ],
+   "whatItIs": "A **measure-first** way to make slow software faster. A change stays only if the numbers show it helped.",
+   "howItWorks": [
+    "It does not optimize without evidence of a problem. It first records a **baseline**, the starting numbers.",
+    "It finds the real bottleneck, such as one database query per row or an oversized image.",
+    "It fixes that one thing and nothing else.",
+    "It measures again the same way. ==No measurable gain means revert==. A worse result or failing test also reverts.",
+    "It logs every attempt, kept or reverted, so dead ideas are not retried.",
+    "It guards the improved number with a limit in automated checks or with live monitoring."
+   ],
+   "example": {
+    "situation": "The task list became slow after a release.",
+    "youType": "/performance-optimization why is the task list slow?",
+    "whatHappens": [
+     "It records the current response time as the baseline.",
+     "The query log shows one extra owner lookup for every task.",
+     "It fetches the owners in the same query and runs the tests.",
+     "It measures again. The gain beats normal variation, so it keeps the change."
+    ],
+    "youGet": "A fix with **before and after numbers** and a record of the attempt."
+   },
+   "behindTheScenes": [
+    [
+     "/performance-optimization",
+     "measure the baseline",
+     "find the bottleneck",
+     "fix one thing",
+     "measure again",
+     "keep or revert"
+    ]
+   ],
+   "calls": [],
+   "next": [],
+   "sources": [
+    {
+     "label": "performance-optimization SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/performance-optimization/SKILL.md"
+    },
+    {
+     "label": "optimization patterns",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/performance-optimization/references/optimization-patterns.md"
+    },
+    {
+     "label": "performance checklist",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/performance-optimization/references/shared/performance-checklist.md"
+    }
+   ],
+   "kind": "skill",
+   "availability": "both",
+   "invoked": "the agent can reach for it",
+   "sourceStage": "Addy phase: Review"
+  },
+  "accessibility-engineering": {
+   "name": "accessibility-engineering",
+   "command": "/a11y",
+   "trigger": "audit and repair existing UI",
+   "platforms": [
+    "claude-code",
+    "cursor",
+    "codex"
+   ],
+   "when": [
+    "When an existing interface needs an **accessibility audit** before shipping → [[accessibility-engineering]]",
+    "When someone reports that a ==screen reader or keyboard== fails → [[accessibility-engineering]]",
+    "When you have axe-core or pa11y findings (automated checkers) to sort and fix → [[accessibility-engineering]]",
+    "When you need to build new UI from scratch instead → [[frontend-ui-engineering]]"
+   ],
+   "whatItIs": "It **audits an interface that already exists** and repairs the violations it verifies. The target is WCAG 2.2 AA, level AA of the web accessibility guidelines.",
+   "platformNotes": [
+    "**Claude Code:** `/a11y` needs the agent-skills plugin.",
+    "**Codex:** no short command. Type `@accessibility-engineering`.",
+    "**Cursor:** no short command. Ask for the skill by name: \"Use the accessibility-engineering skill\".",
+    "The `accessibility-auditor` agent is set up for Claude Code only. Codex and Cursor do not load it, so there the skill's own checks run in your chat."
+   ],
+   "howItWorks": [
+    "It runs pinned axe-core and pa11y tools, then inspects each violation in the browser to rule out false alarms.",
+    "**Manual testing is mandatory**: keyboard, screen reader (VoiceOver or NVDA) and visual checks such as contrast and 200% zoom.",
+    "It fixes the root cause first, such as a real `<button>` or `<label>`. ARIA attributes fill gaps native HTML cannot.",
+    "After fixes it re-tests. ==An untested screen reader check is never reported as verified==, and no Critical or Serious automated violations may remain.",
+    "Typing `/a11y` sends the audit to a separate `accessibility-auditor` agent and returns a report with suggested fixes, not repaired code. Quick mode scans code; Deep mode uses reports, a URL or browser tools.",
+    "Not for backend-only changes, command-line tools or library code with no UI."
+   ],
+   "example": {
+    "situation": "A customer says their screen reader cannot read the pay button on your checkout page.",
+    "youType": "/a11y the checkout page at http://localhost:3000/checkout",
+    "whatHappens": [
+     "The command picks Deep mode, since there is a live URL.",
+     "The command hands the URL and files to the `accessibility-auditor` agent.",
+     "The skill supplies the checks: axe-core, pa11y, keyboard, contrast and screen reader.",
+     "The agent marks untested screen reader findings `manual` and names the browser and screen reader to test."
+    ],
+    "youGet": "A **report**: WCAG scorecard, findings ranked by severity, good practices and suggested code fixes."
+   },
+   "behindTheScenes": [
+    [
+     "/a11y",
+     "load the skill",
+     "pick Quick or Deep",
+     "spawn accessibility-auditor",
+     "return the full report"
+    ],
+    [
+     "skill workflow",
+     "run axe-core and pa11y",
+     "rule out false alarms",
+     "test by hand",
+     "fix root causes",
+     "test again"
+    ]
+   ],
+   "calls": [],
+   "next": [],
+   "sources": [
+    {
+     "label": "accessibility-engineering SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/accessibility-engineering/SKILL.md"
+    },
+    {
+     "label": "/a11y command",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/.claude/commands/a11y.md"
+    },
+    {
+     "label": "accessibility-auditor persona",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/agents/accessibility-auditor.md"
+    },
+    {
+     "label": "audit-a11y.sh script",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/accessibility-engineering/scripts/audit-a11y.sh"
+    },
+    {
+     "label": "Accessibility checklist",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/accessibility-engineering/references/shared/accessibility-checklist.md"
+    }
+   ],
+   "kind": "skill",
+   "availability": "both",
+   "invoked": "the agent can reach for it",
+   "sourceStage": "Addy phase: Review"
+  },
+  "git-workflow-and-versioning": {
+   "name": "git-workflow-and-versioning",
+   "command": "/git-workflow-and-versioning",
+   "trigger": "small commits, branches, releases",
+   "platforms": [
+    "claude-code",
+    "cursor",
+    "codex"
+   ],
+   "when": [
+    "When you **commit, branch, push or open a PR** → [[git-workflow-and-versioning]]",
+    "When a messy working tree must become clean commits → [[git-workflow-and-versioning]]",
+    "When you resolve conflicts or run parallel work streams → [[git-workflow-and-versioning]]",
+    "When you cut a release, pick a version or write a changelog → [[git-workflow-and-versioning]]"
+   ],
+   "whatItIs": "Working habits for **git**: small commits, short branches and meaningful version numbers. It applies to every code change.",
+   "howItWorks": [
+    "Commit each working slice as one logical change. Aim for about 100 lines; split changes over about 1000.",
+    "Write `<type>: <short description>` and explain **why** in the body. Keep refactors and formatting apart from features.",
+    "Recommended: keep `main` deployable and merge branches within 1 to 3 days. Force-pushing shared branches is a red flag.",
+    "Before each commit, review the staged diff, check for secrets, and run tests, lint and type checks. If a test fails, it goes back to the last commit. That can **discard uncommitted work**, so save your own edits first.",
+    "Releases use `MAJOR.MINOR.PATCH`, a git tag and a human-written changelog. A breaking change needs a major bump.",
+    "==Breaking changes== need a migration note and deprecation window via [[deprecation-and-migration]]. Releasing belongs to [[shipping-and-launch]]. [[documentation-and-adrs]] is also a usual next step."
+   ],
+   "example": {
+    "situation": "Your uncommitted work mixes a bug fix, a refactor and a new CSV import.",
+    "youType": "Split my uncommitted changes into clean commits and add the changelog entry",
+    "whatHappens": [
+     "It separates the diff into one commit per logical change.",
+     "It checks each staged diff for secrets and runs tests.",
+     "It writes messages such as `feat: add bulk task import via CSV`.",
+     "It words the changelog around what users will notice."
+    ],
+    "youGet": "**Separate commits** and a readable changelog entry."
+   },
+   "behindTheScenes": [
+    [
+     "/git-workflow-and-versioning",
+     "review staged diff",
+     "check for secrets",
+     "run tests and lint",
+     "commit one change"
+    ],
+    [
+     "/git-workflow-and-versioning",
+     "choose the version bump",
+     "write the changelog",
+     "tag the release"
+    ]
+   ],
+   "calls": [
+    "deprecation-and-migration"
+   ],
+   "next": [
+    "shipping-and-launch",
+    "documentation-and-adrs"
+   ],
+   "sources": [
+    {
+     "label": "git-workflow-and-versioning SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/git-workflow-and-versioning/SKILL.md"
+    }
+   ],
+   "kind": "skill",
+   "availability": "both",
+   "invoked": "the agent can reach for it",
+   "sourceStage": "Addy phase: Ship"
+  },
+  "ci-cd-and-automation": {
+   "name": "ci-cd-and-automation",
+   "command": "/ci-cd-and-automation",
+   "trigger": "run quality gates in a pipeline",
+   "platforms": [
+    "claude-code",
+    "cursor",
+    "codex"
+   ],
+   "when": [
+    "When a project has no automated checks on changes → [[ci-cd-and-automation]]",
+    "When you add or change a check in the pipeline → [[ci-cd-and-automation]]",
+    "When you set up ==deploys== or rollback → [[ci-cd-and-automation]]",
+    "When a CI run fails and needs sorting out → [[ci-cd-and-automation]]"
+   ],
+   "whatItIs": "It sets up a **CI/CD pipeline**: automation that checks every change before merge and handles deployment.",
+   "howItWorks": [
+    "Changes pass gates: lint (code style checks), types, unit tests, build, integration tests, security audit, bundle size.",
+    "==No gate can be skipped==. Fix the code instead of disabling a rule or skipping a test.",
+    "Failures block merging. Secrets stay in a secrets store, and CI should **never** hold production secrets.",
+    "A failure's output goes back to the agent. Test failures follow [[debugging-and-error-recovery]].",
+    "Deployments should be reversible, for example by rollback or a feature flag (an off switch).",
+    "If the pipeline exceeds 10 minutes, it speeds it up, for example with caching and parallel jobs."
+   ],
+   "example": {
+    "situation": "A new Node project has no automated checks.",
+    "youType": "/ci-cd-and-automation set up GitHub Actions for this repo",
+    "whatHappens": [
+     "It adds a workflow for pull requests and pushes to main.",
+     "The workflow runs lint, type check, tests, build and `npm audit`.",
+     "It sets up branch protection so a failed check blocks merging.",
+     "It adds a way to roll back a deployment."
+    ],
+    "youGet": "A **CI pipeline** that checks every change before merge."
+   },
+   "behindTheScenes": [
+    [
+     "/ci-cd-and-automation",
+     "choose the gates",
+     "write the workflow",
+     "block merge on failure",
+     "plan deploy and rollback"
+    ],
+    [
+     "/ci-cd-and-automation",
+     "read the failure output",
+     "fix and verify locally",
+     "push and run again"
+    ]
+   ],
+   "calls": [
+    "debugging-and-error-recovery"
+   ],
+   "next": [
+    "shipping-and-launch"
+   ],
+   "sources": [
+    {
+     "label": "ci-cd-and-automation SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/ci-cd-and-automation/SKILL.md"
+    }
+   ],
+   "kind": "skill",
+   "availability": "both",
+   "invoked": "the agent can reach for it",
+   "sourceStage": "Addy phase: Ship"
+  },
+  "deprecation-and-migration": {
+   "name": "deprecation-and-migration",
+   "command": "/deprecation-and-migration",
+   "trigger": "retire old code, move users safely",
+   "platforms": [
+    "claude-code",
+    "cursor",
+    "codex"
+   ],
+   "when": [
+    "When you **replace or sunset** a system, API or feature → [[deprecation-and-migration]]",
+    "When you move users from an old implementation to a new one → [[deprecation-and-migration]]",
+    "When you rename or drop a column on a ==live database== → [[deprecation-and-migration]]",
+    "When you must decide whether to keep or retire old code → [[deprecation-and-migration]]"
+   ],
+   "whatItIs": "A method for **removing old things** safely: decide, provide a replacement, move users, then delete. It also covers database changes without downtime.",
+   "howItWorks": [
+    "Decide first: does it still give unique value, who depends on it, and what does keeping it cost?",
+    "Have a replacement proven in production. Default to optional migration; a forced deadline needs tooling, docs and support.",
+    "Move consumers one at a time and verify each. If you own the retired system, migrate its users or ship backward-compatible updates.",
+    "Remove code, tests, docs and config ==only after zero active use== is verified, for example with metrics or logs.",
+    "Schema changes use **expand/contract**: add the new column, write both, backfill in batches, switch reads, then drop later.",
+    "Ending old writes, then dropping, is **irreversible**. Back up, test the restore, and drop in a later deploy. Test a `down` (undo script) for every migration before merging. It restores the column, not its data."
+   ],
+   "example": {
+    "situation": "You need to rename `name` to `full_name` on a live users table.",
+    "youType": "/deprecation-and-migration rename users.name to full_name without downtime",
+    "whatHappens": [
+     "It adds `full_name` as nullable, then has the app write both columns.",
+     "It backfills old rows in throttled batches, then switches reads.",
+     "If `name` is `NOT NULL`, it makes it nullable before writes stop.",
+     "The drop ships later and alone, after a tested backup."
+    ],
+    "youGet": "A **phased migration** where old and new code both work at each deploy."
+   },
+   "behindTheScenes": [
+    [
+     "/deprecation-and-migration",
+     "add new column",
+     "write both columns",
+     "backfill in batches",
+     "switch reads",
+     "drop old column later"
+    ],
+    [
+     "/deprecation-and-migration",
+     "decide, prove a replacement",
+     "announce with a guide",
+     "migrate one by one",
+     "verify zero usage",
+     "remove the old system"
+    ]
+   ],
+   "calls": [],
+   "next": [
+    "shipping-and-launch"
+   ],
+   "sources": [
+    {
+     "label": "deprecation-and-migration SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/deprecation-and-migration/SKILL.md"
+    }
+   ],
+   "kind": "skill",
+   "availability": "both",
+   "invoked": "the agent can reach for it",
+   "sourceStage": "Addy phase: Ship"
+  },
+  "documentation-and-adrs": {
+   "name": "documentation-and-adrs",
+   "command": "/documentation-and-adrs",
+   "trigger": "record why, catch stale docs",
+   "platforms": [
+    "claude-code",
+    "cursor",
+    "codex"
+   ],
+   "when": [
+    "When you make a decision that is **costly to reverse**, like a database choice → [[documentation-and-adrs]]",
+    "When you change a public API or ship new user-facing behavior → [[documentation-and-adrs]]",
+    "When you are unsure a doc still ==matches the code== → [[documentation-and-adrs]]",
+    "When you keep explaining the same thing to people or agents → [[documentation-and-adrs]]",
+    "When it is obvious code or a throwaway prototype → skip the documentation"
+   ],
+   "whatItIs": "It records **why** something was built a certain way, often as an ADR (a short decision record). It also checks whether docs have fallen behind the code.",
+   "howItWorks": [
+    "Before writing an ADR, it follows the project's existing location, numbering and headings, and flags conflicting evidence.",
+    "With no convention, ADRs go in `docs/decisions/`, numbered in order, with context, decision, alternatives and consequences.",
+    "Old ADRs are not deleted. A changed decision gets a new ADR that replaces the old one.",
+    "Comments explain why, not what. It also covers API docs, the README, the changelog and agent rule files.",
+    "To spot stale docs it compares git commits of code and doc. ==If the order is unclear, it says \"can't tell\"==, never \"current\".",
+    "Change logs are added to, never rewritten. Wording edits must keep numbers, conditions, trade-offs and uncertainty."
+   ],
+   "example": {
+    "situation": "Your team chose PostgreSQL over MongoDB, and an old rate limiter doc looks suspicious.",
+    "youType": "/documentation-and-adrs record why we chose PostgreSQL and check docs/rate-limiter.md",
+    "whatHappens": [
+     "It looks for existing ADRs and follows their format and numbering.",
+     "It writes the context, the decision, the rejected options and the consequences.",
+     "It compares the last commits of the rate limiter code and its doc.",
+     "The code changed after the doc, so it reports the doc as stale."
+    ],
+    "youGet": "An **ADR** in your project's style and a clear answer on the old doc."
+   },
+   "behindTheScenes": [
+    [
+     "/documentation-and-adrs",
+     "find existing conventions",
+     "write the ADR",
+     "review the wording",
+     "next: shipping-and-launch"
+    ],
+    [
+     "/documentation-and-adrs",
+     "find last code commit",
+     "find last doc commit",
+     "compare their order",
+     "current, stale or can't tell"
+    ]
+   ],
+   "calls": [],
+   "next": [
+    "shipping-and-launch"
+   ],
+   "sources": [
+    {
+     "label": "documentation-and-adrs SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/documentation-and-adrs/SKILL.md"
+    }
+   ],
+   "kind": "skill",
+   "availability": "both",
+   "invoked": "the agent can reach for it",
+   "sourceStage": "Addy phase: Ship"
+  },
+  "observability-and-instrumentation": {
+   "name": "observability-and-instrumentation",
+   "command": "/observability-and-instrumentation",
+   "trigger": "add logs, metrics, traces, alerts",
+   "platforms": [
+    "claude-code",
+    "cursor",
+    "codex"
+   ],
+   "when": [
+    "When a feature headed for production needs ==signals built in== → [[observability-and-instrumentation]]",
+    "When an incident left you unable to tell what happened → [[observability-and-instrumentation]]",
+    "When something is failing right now instead → [[debugging-and-error-recovery]]",
+    "When you need to profile and fix measured slowness instead → [[performance-optimization]]",
+    "When you need launch-day checklists and rollback triggers instead → [[shipping-and-launch]]"
+   ],
+   "whatItIs": "It adds **telemetry** (logs, metrics and traces) while you build, so you can later explain what production did.",
+   "howItWorks": [
+    "It first writes 2 to 4 questions an on-call engineer (who handles outages) will ask. No questions means not ready.",
+    "It picks signals: metrics show that something is wrong, traces (request paths) show where, logs show why.",
+    "Logs are structured, with an ID that follows each request. **Never** log secrets or full personal data.",
+    "Metric labels come from small fixed sets, never user IDs. Speed is tracked in percentiles (which show slow cases), not averages.",
+    "Alerts fire on ==what users feel==, such as error rate. Each needs an action and a runbook (short fix guide).",
+    "Before calling it done, it triggers the code paths, checks the output and test-fires each new alert."
+   ],
+   "example": {
+    "situation": "You are adding automatic retries to checkout payments.",
+    "youType": "/observability-and-instrumentation instrument the payment retry",
+    "whatHappens": [
+     "It writes questions, such as how many payments succeed only after a retry.",
+     "It adds a `payment_failed` log with the error code and attempt number.",
+     "It tracks request rate, errors and duration for the payment provider.",
+     "It forces an error in a test environment and finds it by request ID."
+    ],
+    "youGet": "**Instrumented code** that can answer the on-call questions."
+   },
+   "behindTheScenes": [
+    [
+     "/observability-and-instrumentation",
+     "write on-call questions",
+     "pick the signals",
+     "instrument the code",
+     "add alerts and runbooks",
+     "trigger and check"
+    ]
+   ],
+   "calls": [],
+   "next": [
+    "shipping-and-launch"
+   ],
+   "sources": [
+    {
+     "label": "observability-and-instrumentation SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/observability-and-instrumentation/SKILL.md"
+    },
+    {
+     "label": "observability checklist",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/observability-and-instrumentation/references/shared/observability-checklist.md"
+    }
+   ],
+   "kind": "skill",
+   "availability": "both",
+   "invoked": "the agent can reach for it",
+   "sourceStage": "Addy phase: Ship"
+  },
+  "shipping-and-launch": {
+   "name": "shipping-and-launch",
+   "command": "/ship",
+   "trigger": "checklist, rollout and rollback",
+   "platforms": [
+    "claude-code",
+    "cursor",
+    "codex"
+   ],
+   "when": [
+    "When you are about to **deploy to production** → [[shipping-and-launch]]",
+    "When you open a beta or migrate data or infrastructure → [[shipping-and-launch]]",
+    "When you need a staged rollout or a rollback plan → [[shipping-and-launch]]",
+    "When you want a ==go or no-go decision== → [[shipping-and-launch]]"
+   ],
+   "whatItIs": "A **launch routine**: check readiness, release to a few users first, watch the numbers, and be ready to undo.",
+   "platformNotes": [
+    "**Claude Code:** `/ship` needs the agent-skills plugin.",
+    "**Codex:** no short command. Type `@shipping-and-launch`.",
+    "**Cursor:** no short command. Ask for the skill by name: \"Use the shipping-and-launch skill\".",
+    "The three reviewer agents are set up for Claude Code only. Codex and Cursor do not load them, so there you get the skill's checklist without the parallel review."
+   ],
+   "howItWorks": [
+    "Run the pre-launch checklist: code quality, security, performance, accessibility, infrastructure and documentation.",
+    "Write the rollback plan ==before you deploy==, with triggers, steps and what happens to the database and new data.",
+    "Deploy with the feature flag (on/off switch) off, then team, 5%, 25%, 50%, 100%. Roll back if errors pass 2x baseline, P95 latency rises over 50%, user reports spike, or you find data damage or a security hole.",
+    "Check health, errors, latency and logs in the first hour. An exhausted error budget (allowed failures) freezes feature work.",
+    "The `/ship` command, not the skill, runs `code-reviewer`, `security-auditor` and `test-engineer` in parallel, then decides GO or NO-GO.",
+    "In `/ship`, Critical means NO-GO unless you accept the risk. High security findings are blockers too. Reviewers are skipped only for 2 files or fewer, under 50 lines, and no auth, payments, data access or config."
+   ],
+   "example": {
+    "situation": "A task-sharing feature is ready. It touches permissions and adds a database migration.",
+    "youType": "/ship",
+    "whatHappens": [
+     "Three reviewers check code, security and test coverage in parallel.",
+     "The main agent merges their reports and checks accessibility, infrastructure and docs.",
+     "A Critical security finding makes the default verdict NO-GO.",
+     "It writes a rollback plan with triggers, steps and a recovery time target."
+    ],
+    "youGet": "A **GO or NO-GO report** with blockers and a rollback plan."
+   },
+   "behindTheScenes": [
+    [
+     "/ship",
+     "run three reviewers",
+     "merge their reports",
+     "write rollback plan",
+     "decide GO or NO-GO"
+    ]
+   ],
+   "calls": [],
+   "next": [],
+   "sources": [
+    {
+     "label": "shipping-and-launch SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/shipping-and-launch/SKILL.md"
+    },
+    {
+     "label": "/ship command",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/.claude/commands/ship.md"
+    },
+    {
+     "label": "code-reviewer persona",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/agents/code-reviewer.md"
+    },
+    {
+     "label": "security-auditor persona",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/agents/security-auditor.md"
+    },
+    {
+     "label": "test-engineer persona",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/agents/test-engineer.md"
+    }
+   ],
+   "kind": "skill",
+   "availability": "both",
+   "invoked": "the agent can reach for it",
+   "sourceStage": "Addy phase: Ship"
+  },
+  "using-agent-skills": {
+   "name": "using-agent-skills",
+   "command": "/using-agent-skills",
+   "trigger": "match your task to the right skill",
+   "platforms": [
+    "claude-code",
+    "cursor",
+    "codex"
+   ],
+   "when": [
+    "When you **start a session** in a tool that does not pick skills by itself → [[using-agent-skills]]",
+    "When you are not sure ==which skill fits== the task → [[using-agent-skills]]",
+    "When you do not know what you want yet → [[interview-me]]",
+    "When the task is not trivial and has no spec → [[spec-driven-development]]"
+   ],
+   "whatItIs": "The **front door** of the pack. It matches a task to one of the other 25 skills, and sets working rules that apply to all of them.",
+   "howItWorks": [
+    "It finds the phase your task is in, then picks the skill for it from a decision tree. Several skills can apply.",
+    "It lists a typical 16-step order for a complete feature, but ==not every task needs every skill==. A bug fix may need only three.",
+    "Skills are workflows, not suggestions: follow the steps in order and do not skip the checks.",
+    "In every skill, the agent states its assumptions, and **stops to ask** when things conflict or are unclear.",
+    "It says so when an approach has clear problems, but accepts your decision once you have the full picture.",
+    "It keeps to the simplest solution, touches only what was asked, and needs evidence before calling a task complete."
+   ],
+   "example": {
+    "situation": "Checkout started failing this morning and you do not know which skill to use.",
+    "youType": "/using-agent-skills checkout fails since this morning, where do I start?",
+    "whatHappens": [
+     "It sees that something broke, so it picks debugging-and-error-recovery.",
+     "It follows the short bug-fix path: debug, then a test, then a review.",
+     "It skips the spec and planning skills, which this fix does not need."
+    ],
+    "youGet": "The **right starting skill** and a short order to follow."
+   },
+   "behindTheScenes": [
+    [
+     "/using-agent-skills",
+     "find the phase",
+     "pick the skill",
+     "follow its steps",
+     "verify with evidence"
+    ],
+    [
+     "bug-fix path",
+     "debugging-and-error-recovery",
+     "test-driven-development",
+     "code-review-and-quality"
+    ]
+   ],
+   "calls": [],
+   "next": [
+    "interview-me",
+    "spec-driven-development"
+   ],
+   "sources": [
+    {
+     "label": "using-agent-skills SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/using-agent-skills/SKILL.md"
+    },
+    {
+     "label": "Definition of Done",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/using-agent-skills/references/shared/definition-of-done.md"
+    },
+    {
+     "label": "README (All 26 Skills)",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/README.md"
+    }
+   ],
+   "kind": "skill",
+   "availability": "both",
+   "invoked": "the agent can reach for it",
+   "sourceStage": "Addy phase: Meta"
+  }
+ },
+ "chains": [
+  {
+   "id": "main-flow",
+   "title": "Full feature: idea to launch",
+   "trigger": "complete feature",
+   "steps": [
+    "interview-me",
+    "idea-refine",
+    "spec-driven-development",
+    "planning-and-task-breakdown",
+    "context-engineering",
+    "source-driven-development",
+    "incremental-implementation",
+    "observability-and-instrumentation (parallel)",
+    "doubt-driven-development (in-flight)",
+    "test-driven-development",
+    "code-review-and-quality",
+    "code-simplification",
+    "git-workflow-and-versioning",
+    "documentation-and-adrs",
+    "deprecation-and-migration (when needed)",
+    "shipping-and-launch"
+   ],
+   "inferred": [],
+   "note": "Not every task needs every skill (L165).",
+   "sources": [
+    {
+     "label": "using-agent-skills SKILL.md (Lifecycle Sequence L142-163)",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/using-agent-skills/SKILL.md"
+    }
+   ]
+  },
+  {
+   "id": "short-feature",
+   "title": "Shorter feature path",
+   "trigger": "feature implementation",
+   "steps": [
+    "idea-refine",
+    "spec-driven-development",
+    "planning-and-task-breakdown",
+    "incremental-implementation",
+    "test-driven-development",
+    "code-review-and-quality",
+    "code-simplification",
+    "shipping-and-launch"
+   ],
+   "inferred": [],
+   "note": "",
+   "sources": [
+    {
+     "label": "using-agent-skills SKILL.md (Skill Rules L138)",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/using-agent-skills/SKILL.md"
+    }
+   ]
+  },
+  {
+   "id": "bug",
+   "title": "Bug fix",
+   "trigger": "something broke",
+   "steps": [
+    "debugging-and-error-recovery",
+    "test-driven-development",
+    "code-review-and-quality"
+   ],
+   "inferred": [],
+   "note": "",
+   "sources": [
+    {
+     "label": "using-agent-skills SKILL.md (L165)",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/using-agent-skills/SKILL.md"
+    }
+   ]
+  },
+  {
+   "id": "ui",
+   "title": "Build and audit an interface",
+   "trigger": "user interface work",
+   "steps": [
+    "frontend-ui-engineering",
+    "accessibility-engineering"
+   ],
+   "inferred": [],
+   "note": "",
+   "sources": [
+    {
+     "label": "accessibility-engineering SKILL.md (L26)",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/accessibility-engineering/SKILL.md"
+    }
+   ]
+  },
+  {
+   "id": "pipeline",
+   "title": "Pipeline to launch",
+   "trigger": "deploy",
+   "steps": [
+    "ci-cd-and-automation",
+    "shipping-and-launch"
+   ],
+   "inferred": [
+    "ci-cd-and-automation before shipping-and-launch: neither skill states the order; the adoption guide only lists them this way (L61-62)"
+   ],
+   "note": "",
+   "sources": [
+    {
+     "label": "ci-cd-and-automation SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/ci-cd-and-automation/SKILL.md"
+    },
+    {
+     "label": "shipping-and-launch SKILL.md",
+     "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/shipping-and-launch/SKILL.md"
+    }
+   ]
+  }
+ ],
+ "playbooks": []
+}
