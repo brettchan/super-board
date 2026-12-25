@@ -4,6 +4,7 @@
 
 # build artifacts
 /dist/
+_site/
 super-board-v*.zip
 
 # editor / OS noise
