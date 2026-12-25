@@ -128,6 +128,12 @@ Add cards to `Ready`. The board drains on its own.
 
 Each name links to that skill's README. Adding a skill? Write its `SKILL.md` and `README.md`, add a line to `skills/families.json`, and this table updates itself.
 
+## Skill comparison report
+
+The skill maps compare similar skills from several packs. In seven groups, three AI judges looked again at which skill is the best default for a newcomer. They would replace Matt Pocock as the overall winner in all seven: Addy Osmani in four, Superpowers in three. It is a second opinion from reading the skills, not running them, and the maps keep their earlier winners.
+
+[Read the report](docs/skill-comparison-report.md)
+
 ## Commands
 
 ```
